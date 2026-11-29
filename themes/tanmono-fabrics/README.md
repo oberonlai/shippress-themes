@@ -15,3 +15,29 @@ A quiet serif block theme for an independent fabric and haberdashery shop that c
 ## Demo content
 
 Activating the theme imports the pages, three journal posts and the main menu from `demo-content.json`. All names, places and figures are fictional.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/tanmono-fabrics/home-desktop.webp" width="640" alt="Tanmono Fabrics home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/tanmono-fabrics/home-mobile.webp" width="200" alt="Tanmono Fabrics home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/tanmono-fabrics/about-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/about-mobile.webp)
+- Cloths: [desktop](https://shots.codotx.com/tanmono-fabrics/cloths-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/cloths-mobile.webp)
+- Haberdashery: [desktop](https://shots.codotx.com/tanmono-fabrics/haberdashery-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/haberdashery-mobile.webp)
+- Cutting: [desktop](https://shots.codotx.com/tanmono-fabrics/cutting-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/cutting-mobile.webp)
+- Prices: [desktop](https://shots.codotx.com/tanmono-fabrics/prices-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/prices-mobile.webp)
+- Swatches: [desktop](https://shots.codotx.com/tanmono-fabrics/swatches-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/swatches-mobile.webp)
+- Visit: [desktop](https://shots.codotx.com/tanmono-fabrics/visit-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/visit-mobile.webp)
+- News: [desktop](https://shots.codotx.com/tanmono-fabrics/news-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/tanmono-fabrics/article-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/tanmono-fabrics/category-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/tanmono-fabrics/tag-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/tanmono-fabrics/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/tanmono-fabrics/contact-desktop.webp) · [mobile](https://shots.codotx.com/tanmono-fabrics/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/tanmono-fabrics/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/tanmono-fabrics/ja/home-desktop.webp) · [fr](https://shots.codotx.com/tanmono-fabrics/fr/home-desktop.webp) · [de](https://shots.codotx.com/tanmono-fabrics/de/home-desktop.webp)
+<!-- screenshots:end -->
