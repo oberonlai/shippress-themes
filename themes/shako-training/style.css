@@ -92,7 +92,7 @@ body { overflow-wrap: break-word; }
 
 /* ---------- hero: split-photo-left / on-solid-panel / logo-row ---------- */
 .sh-herowrap { padding: 0; }
-.sh-hero { display: grid; grid-template-columns: 58% 42%; height: clamp(500px, calc(100vh - 144px - 112px - 56px), 640px); }
+.sh-hero { display: grid; grid-template-columns: 58% 42%; min-height: 620px; height: clamp(620px, calc(100vh - 144px - 112px - 56px), 680px); }
 .sh-hero__win { position: relative; background: linear-gradient(135deg, var(--sh-wash-d) 0%, var(--sh-wash) 100%); overflow: clip; }
 .sh-hero__win > * { margin: 0; }
 .sh-hero__win img { max-width: none; }
@@ -120,7 +120,7 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-hero__panel > * { margin: 0; max-width: none; }
 .sh-emblem { width: 56px; height: 56px; margin-bottom: 16px; }
 .sh-tagline { font-family: var(--sh-display); font-size: .8125rem; font-weight: 600; letter-spacing: .16em; color: #E6ECE4; margin-bottom: 10px; }
-.sh-h1 { font-family: var(--sh-display); font-size: clamp(2.5rem, .6rem + 2.8vw, 3.2rem); font-weight: 600; line-height: 1.05; letter-spacing: -.01em; color: #fff; margin: 0 0 16px; hyphens: manual; }
+.sh-h1 { font-family: var(--sh-display); font-size: clamp(2.75rem, .8rem + 4vw, 4.25rem); font-weight: 600; line-height: 1.04; letter-spacing: -.01em; color: #fff; margin: 0 0 16px; hyphens: manual; }
 .sh-h1__b { color: var(--sh-straw); }
 .sh-lead { font-size: 1rem; line-height: 1.65; color: #E6ECE4; margin-bottom: 22px; }
 .sh-hero__btns { display: flex; flex-wrap: wrap; gap: 12px; margin: 0; }
@@ -334,7 +334,7 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 	.sh-brand__name { font-size: .9375rem; white-space: normal; line-height: 1.15; }
 	.sh-top__right { flex: none; }
 	.sh-size__lb { min-width: 42px; padding: 0 6px; }
-	.sh-hero { display: block; height: auto; }
+	.sh-hero { display: block; height: auto; min-height: 0; }
 	.sh-hero__win { aspect-ratio: 4 / 3; }
 	.sh-scenes { inset: 0; }
 	.sh-peek { display: none; }
@@ -368,7 +368,9 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 @media (max-width: 480px) {
 	.sh-figures__row { grid-template-columns: 1fr; }
 	.sh-fcols { grid-template-columns: 1fr; }
-	.sh-pause__lb { display: none; }
+	.sh-tl { gap: 10px; }
+	.sh-tick { font-size: .625rem; gap: 6px; }
+	.sh-pause__lb { font-size: .6875rem; padding: 2px 8px; }
 }
 
 /* ---------- stage-1 fixes ---------- */
@@ -377,3 +379,11 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-nav .wp-block-navigation__container > li > a::after, .sh-nav .wp-block-navigation__container > li > .wp-block-navigation-item__content::after { content: ""; display: inline-block; width: 6px; height: 6px; margin-left: 8px; border-right: 1.5px solid #fff; border-bottom: 1.5px solid #fff; transform: translateY(-2px) rotate(45deg); }
 .sh-intake__dates a { white-space: nowrap; }
 .sh-nl__card { max-width: 760px; margin-inline: auto; }
+
+/* ---------- stage-2 fix: inner pages, hero polish ---------- */
+.sh-pagebody .sh-prose { max-width: 760px; margin: 0 auto; padding: 8px 20px 72px; box-sizing: border-box; }
+.sh-pagebody .sh-prose h2 { font-family: var(--sh-display); font-size: clamp(1.5rem, 1.1rem + 1vw, 1.875rem); font-weight: 600; margin: 40px 0 12px; }
+.sh-pagebody .sh-prose p { line-height: 1.75; }
+.sh-lead--page { font-size: 1.1875rem; line-height: 1.7; color: var(--sh-ink); }
+.sh-formbox { margin-top: 32px; padding: 24px; background: var(--sh-wash); border-radius: 6px; }
+.sh-navbar { border-top: 3px solid var(--sh-straw); }
