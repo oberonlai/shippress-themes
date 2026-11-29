@@ -1,0 +1,335 @@
+/*
+Theme Name: Tanmono Fabrics
+Theme URI: https://github.com/oberonlai/shippress-themes/tree/main/themes/tanmono-fabrics
+Author: ShipPress
+Author URI: https://github.com/oberonlai/shippress-themes
+Description: Tanmono Fabrics is a quiet, serif block theme for an independent fabric and haberdashery shop that cuts cloth from the bolt. The first screen is a full-width film-grain photograph of the cutting table with the name and a Scroll down cue on the plain ground beneath it, then a row of cloth cards. Below it: a sharp-cornered tile mosaic on a 252 px module with deliberate holes and dropped tiles and a rose-grey hover mask with a small glyph, a drifting photograph of the table, prose cutting steps and a plain price-per-metre table, in Cormorant Garamond and EB Garamond with gentle scroll effects.
+Version: 1.0.0
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: tanmono-fabrics
+Tags: e-commerce, block-patterns, full-site-editing, blog, custom-colors, editor-style, translation-ready, wide-blocks, block-styles
+*/
+
+:root {
+	--tf-gut: clamp(20px, 4.2vw, 60px);
+	--tf-ink: var(--wp--preset--color--ink);
+	--tf-text: var(--wp--preset--color--text);
+	--tf-line: var(--wp--preset--color--line);
+	--tf-rose: var(--wp--preset--color--rose);
+	--tf-display: var(--wp--preset--font-family--display);
+	--tf-body: var(--wp--preset--font-family--body);
+	--tf-circ: cubic-bezier(.075, .82, .165, 1);
+	--tf-mask: rgba(122, 97, 102, .82);
+	--sp-dist: 24px;
+	--sp-dur: .7s;
+	--sp-ease: cubic-bezier(.075, .82, .165, 1);
+	--sp-par: 8%;
+	--sp-form-accent: var(--wp--preset--color--ink);
+	--sp-form-on-accent: var(--wp--preset--color--surface);
+	--sp-form-radius: 0;
+	--sp-form-focus: var(--wp--preset--color--rose);
+	--sp-form-surface: var(--wp--preset--color--surface);
+	--sp-form-text: var(--wp--preset--color--ink);
+	--sp-form-border: var(--wp--preset--color--line);
+}
+
+/* ---- language stacks (CJK headings in the bundled serif; body in the system serif) ---- */
+:root:lang(zh) {
+	--wp--preset--font-family--display: "Cormorant Garamond", "Noto Serif TC", "Songti TC", "PMingLiU", serif;
+	--wp--preset--font-family--body: "EB Garamond", "Songti TC", "PMingLiU", "MingLiU", serif;
+}
+:root:lang(ja) {
+	--wp--preset--font-family--display: "Cormorant Garamond", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif;
+	--wp--preset--font-family--body: "EB Garamond", "Hiragino Mincho ProN", "Yu Mincho", YuMincho, serif;
+}
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; letter-spacing: .04em; line-break: strict; }
+:is(:lang(zh), :lang(ja)) :is(h1, h2, h3, h4) { font-weight: 400; line-height: 1.4; letter-spacing: .02em; }
+:is(:lang(zh), :lang(ja)) .tf-h1 { font-size: clamp(2.5rem, 3.6vw, 3.25rem); }
+:is(:lang(zh), :lang(ja)) :is(.tf-label, .tf-mask__l, .tf-cue) { letter-spacing: .06em; }
+html:lang(fr) :is(body, .tf-h2, .tf-h3, .tf-body), html:lang(de) :is(body, .tf-h2, .tf-h3, .tf-body) { hyphens: auto; }
+html:lang(fr) .tf-h1, html:lang(de) .tf-h1 { hyphens: manual; }
+
+/* ---- base ---- */
+html { scroll-behavior: auto; scroll-padding-top: 90px; }
+body { -webkit-font-smoothing: antialiased; }
+a { transition: color .3s ease; text-underline-offset: 4px; text-decoration-color: var(--tf-rose); text-decoration-thickness: 1px; }
+img { max-width: 100%; height: auto; }
+.tf-wrap { width: min(1320px, 100% - 2 * var(--tf-gut)); margin-inline: auto; }
+.tf-sec { padding-block: 120px; }
+.tf-h1 { font-family: var(--tf-display); font-weight: 400; color: var(--tf-ink); margin: 0; }
+.tf-h1--inner { font-size: var(--wp--preset--font-size--xx-large); font-weight: 300; line-height: 1.05; letter-spacing: 0; }
+.tf-h2 { font-family: var(--tf-display); font-weight: 400; font-size: var(--wp--preset--font-size--x-large); line-height: 1.2; margin: 0 0 20px; }
+.tf-h3 { font-family: var(--tf-display); font-weight: 500; font-size: var(--wp--preset--font-size--large); line-height: 1.3; margin: 0 0 8px; }
+.tf-body { margin: 0 0 1.1em; font-size: 1.125rem; line-height: 1.7; }
+.tf-lede { margin: 0; max-width: 520px; font-size: 1.125rem; line-height: 1.7; }
+.tf-label { margin: 0 0 6px; font-weight: 500; font-size: .75rem; line-height: 1; letter-spacing: .14em; text-transform: uppercase; color: var(--tf-text); }
+.tf-more { margin: 28px 0 0; font-family: var(--tf-display); font-style: italic; font-size: 1.25rem; }
+.tf-more a { color: var(--tf-ink); text-decoration: none; border-bottom: 1px solid var(--tf-rose); padding-bottom: 2px; }
+.tf-more a:hover { color: var(--wp--preset--color--rose-deep); }
+.wp-block-button__link, .wp-element-button { border-radius: 0; min-height: 48px; padding: 0 28px; display: inline-flex; align-items: center; }
+.wp-element-button:hover { background: var(--wp--preset--color--shadow); }
+:focus-visible { outline: 2px solid var(--tf-rose); outline-offset: 2px; }
+
+/* ---- header: wordmark, one split menu; absent on the landing, a fixed white bar after it (nuno.com #header_landing) ---- */
+.tf-head-part { position: sticky; top: 0; z-index: 60; }
+.tf-head { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 20px; height: 64px; padding-inline: 20px; background: var(--wp--preset--color--surface); color: var(--tf-ink); }
+.tf-head a { color: inherit; text-decoration: none; }
+.tf-logo { flex: 1 1 0; font-family: var(--tf-display); font-size: 1.375rem; line-height: 1; color: var(--tf-ink); white-space: nowrap; }
+.tf-head__end { flex: 1 1 0; display: none; }
+.tf-head .wp-block-navigation { flex: 0 0 auto; font-family: var(--tf-body); }
+.tf-head .wp-block-navigation__container { gap: 30px; }
+.tf-head .wp-block-navigation-item__content { color: inherit; padding-block: 8px; }
+.tf-head .wp-block-navigation-item__content:hover { text-decoration: underline; text-decoration-color: var(--tf-rose); }
+.tf-head .wp-block-navigation__responsive-container-open { color: inherit; }
+.tf-head .wp-block-woocommerce-mini-cart { margin-left: 20px; }
+@media (min-width: 782px) {
+	.tf-head { height: 90px; padding-inline: 36px; }
+	.tf-logo { font-size: 1.75rem; }
+	.tf-head__end { display: block; }
+}
+/* the landing header: only >= 1024 px, and only where CSS scroll timelines exist (otherwise the white bar from the start) */
+@media (min-width: 1024px) {
+	body.home .tf-head-part { position: fixed; left: 0; right: 0; top: 0; }
+}
+@supports (animation-timeline: scroll()) {
+	@media (min-width: 1024px) {
+		body.home .tf-head { background-color: transparent; color: #fff; animation: tf-bar linear both; animation-timeline: scroll(root); animation-range: 520px 590px; }
+		body.home .tf-head::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 150px; background: linear-gradient(rgba(13, 13, 13, .34), rgba(13, 13, 13, 0)); pointer-events: none; animation: tf-scrim linear both; animation-timeline: scroll(root); animation-range: 520px 590px; }
+		body.home .tf-head > * { position: relative; }
+		body.home .tf-logo { animation: tf-logo linear both; animation-timeline: scroll(root); animation-range: 520px 590px; }
+		body.home .tf-nav .wp-block-navigation__container > li:nth-child(3) { animation: tf-gap linear both; animation-timeline: scroll(root); animation-range: 520px 590px; }
+		@keyframes tf-bar { from { background-color: transparent; color: #fff; } to { background-color: #fff; color: #0d0d0d; } }
+		@keyframes tf-scrim { from { opacity: 1; } to { opacity: 0; } }
+		@keyframes tf-logo { from { opacity: 0; } to { opacity: 1; } }
+		@keyframes tf-gap { from { margin-right: 240px; } to { margin-right: 0; } }
+	}
+}
+
+/* ---- hero: photo window (T1) ---- */
+.tf-hero__window { position: relative; height: 300px; background: var(--wp--preset--color--night); --sp-par: 6%; }
+@media (min-width: 782px) { .tf-hero__window { height: 590px; --sp-par: 8%; } }
+.tf-hero__window .sp-parallax__layer, .tf-hero__window figure, .tf-hero__window img { height: 100%; margin: 0; }
+.tf-hero__window img { display: block; width: 100%; object-fit: cover; object-position: 38% 55%; }
+@media (min-width: 782px) { .tf-hero__window img { object-position: 50% 32%; } }
+.tf-hero__text { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 28px var(--tf-gut) 0; text-align: center; }
+@media (min-width: 782px) { .tf-hero__text { padding-top: 32px; } }
+.tf-hero .tf-h1 { font-size: var(--wp--preset--font-size--huge); letter-spacing: .01em; line-height: 1; }
+.tf-desc { margin: 0; max-width: 720px; font-style: italic; font-size: .9375rem; line-height: 1.5; color: var(--tf-text); }
+@media (min-width: 782px) { .tf-desc { font-size: 1.125rem; } }
+.tf-cue { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; font-size: .8125rem; line-height: 14px; letter-spacing: .02em; color: var(--tf-text); text-decoration: none; }
+.tf-chev { display: block; width: 14px; height: 10px; }
+@media (prefers-reduced-motion: no-preference) {
+	html:not(.sp-no-motion) .tf-cue .tf-chev { animation: tf-bob 2.4s ease-in-out infinite; }
+	@keyframes tf-bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(4px); } }
+}
+.tf-cards { padding: 14px 0 40px; }
+.tf-cardrow { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin: 0; padding: 0; list-style: none; }
+.tf-card { margin: 0; }
+.tf-card__a { position: relative; display: flex; height: 84px; background: var(--wp--preset--color--surface); color: var(--tf-ink); text-decoration: none; overflow: hidden; }
+.tf-card__ph { position: relative; flex: 0 0 84px; width: 84px; height: 84px; }
+.tf-card__ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tf-card__tx { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-width: 0; padding: 6px 10px; }
+.tf-card__n { font-family: var(--tf-display); font-weight: 500; font-size: 1.0625rem; line-height: 1.15; color: var(--tf-ink); }
+.tf-card__s { font-size: .8125rem; line-height: 1.3; color: var(--tf-text); }
+.tf-card__p { font-weight: 500; font-size: .875rem; line-height: 1.3; color: var(--tf-rose); font-variant-numeric: lining-nums tabular-nums; }
+.tf-card--all { grid-column: 1 / -1; background: transparent; }
+.tf-card--all a { display: inline-block; margin-top: 6px; font-family: var(--tf-display); font-style: italic; font-size: 1.25rem; line-height: 1.2; color: var(--tf-ink); text-decoration: none; border-bottom: 1px solid var(--tf-rose); }
+@media (min-width: 782px) {
+	.tf-cards { padding-top: 6px; }
+	.tf-cardrow { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; }
+	.tf-card--all { grid-column: 1 / -1; }
+	.tf-card__a { height: 100px; }
+	.tf-card__ph { flex-basis: 100px; width: 100px; height: 100px; }
+	.tf-card__tx { padding: 8px 12px; }
+}
+@media (min-width: 1100px) {
+	.tf-cardrow { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+	.tf-card--all { grid-column: auto; display: flex; align-items: flex-end; padding-bottom: 10px; }
+	.tf-card--all a { margin-top: 0; }
+}
+
+/* ---- hover mask with a glyph top-left (T3; nuno.com tile mask) ---- */
+.tf-tile { position: relative; overflow: hidden; }
+.tf-tile figure { margin: 0; height: 100%; }
+.tf-tile img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tf-mask { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 4px; padding: 20px; background: var(--tf-mask); color: #fff; text-decoration: none; opacity: 0; transition: opacity .7s ease .2s; }
+.tf-mask .tf-glyph { position: absolute; top: 20px; left: 20px; width: 24px; height: 24px; }
+.tf-mask__t { font-family: var(--tf-display); font-weight: 500; font-size: 1.5rem; line-height: 1.2; color: #fff; }
+.tf-mask__l { font-size: .8125rem; line-height: 1.4; color: rgba(255, 255, 255, .85); }
+.tf-mask--sm { padding: 0; }
+@media (prefers-reduced-motion: reduce) { .tf-mask, html.sp-no-motion .tf-mask { transition: none; } }
+html.sp-no-motion .tf-mask { transition: none; }
+.tf-mask--sm .tf-glyph { top: 12px; left: 12px; }
+.tf-tile:hover .tf-mask, .tf-mask:hover, .tf-mask:focus-visible, .tf-card__a:hover .tf-mask, .tf-card__a:focus-visible .tf-mask { opacity: 1; }
+.tf-mask:focus-visible { outline: 2px solid #fff; outline-offset: -6px; }
+
+/* ---- on the table: mosaic on a 252 px module with holes and dropped tiles (T2) ---- */
+.tf-sec--table { padding-bottom: 60px; }
+.tf-sec--table .tf-wrap { container-type: inline-size; }
+.tf-head2 { margin-bottom: 56px; }
+.tf-mosaic { --u: calc((100cqw - 60px) / 5); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); grid-auto-rows: var(--u); gap: 15px; padding-bottom: 110px; overflow-x: clip; --sp-dur: .8s; }
+.tf-mosaic .tf-tile { align-self: start; height: var(--u); }
+.tf-tile--wool { grid-column: 1 / 3; grid-row: 1 / 3; height: calc(var(--u) * 2 + 15px) !important; }
+.tf-tile--linen { grid-column: 3; grid-row: 1; margin-top: 120px; }
+.tf-tile--silk { grid-column: 4 / 6; grid-row: 1; margin-top: 80px; }
+.tf-tile--cot { grid-column: 4; grid-row: 2; margin-top: 100px; }
+.tf-tile--hab { grid-column: 1; grid-row: 3; margin-top: 80px; }
+.tf-tile--ends { grid-column: 2 / 4; grid-row: 3; }
+@media (min-width: 782px) and (max-width: 1099px) {
+	.tf-mosaic { --u: calc((100cqw - 45px) / 4); grid-template-columns: repeat(4, minmax(0, 1fr)); grid-auto-rows: calc(var(--u) + 60px); grid-auto-flow: dense; padding-bottom: 60px; }
+	.tf-mosaic .tf-tile { grid-column: auto; grid-row: auto; }
+	.tf-tile--wool { grid-column: span 2 !important; grid-row: span 2 !important; height: auto !important; margin-top: 0; }
+	.tf-tile--silk, .tf-tile--ends { grid-column: span 2 !important; }
+	.tf-tile--linen { margin-top: 60px; }
+	.tf-tile--silk { margin-top: 40px; }
+	.tf-tile--cot { margin-top: 50px; }
+	.tf-tile--hab { margin-top: 40px; }
+	.tf-tile--ends { margin-top: 0; }
+}
+@media (max-width: 781px) {
+	.tf-mosaic { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: auto; gap: 24px 12px; padding-bottom: 0; align-items: start; }
+	.tf-mosaic .tf-tile { grid-column: auto; grid-row: auto; height: auto; margin-top: 0; overflow: visible; }
+	.tf-mosaic .tf-tile--wool { grid-column: 1 / -1; height: auto !important; }
+	.tf-mosaic .tf-tile--silk, .tf-mosaic .tf-tile--ends { grid-column: 1 / -1; }
+	.tf-mosaic .tf-tile--linen, .tf-mosaic .tf-tile--hab { margin-top: 0; }
+	.tf-mosaic .tf-tile--cot { margin-top: 24px; }
+	.tf-mosaic .tf-tile figure { aspect-ratio: 1; height: auto; }
+	.tf-mosaic .tf-tile--wool figure, .tf-mosaic .tf-tile--silk figure, .tf-mosaic .tf-tile--ends figure { aspect-ratio: 2 / 1; }
+}
+/* below 782 px the mask becomes a caption under the tile */
+@media (max-width: 781px) {
+	.tf-tile .tf-mask { position: static; display: block; padding: 10px 0 0 28px; background: none; opacity: 1; min-height: 24px; color: var(--tf-text); transition: none; }
+	.tf-tile .tf-mask .tf-glyph { position: absolute; top: 12px; left: 0; width: 20px; height: 20px; color: var(--tf-rose); }
+	.tf-tile .tf-mask__t { display: block; font-size: 1.25rem; color: var(--tf-ink); }
+	.tf-tile .tf-mask__l { display: block; color: var(--tf-text); }
+	.tf-tile { position: relative; }
+}
+
+/* ---- how a length is cut ---- */
+.tf-sec--cut { padding-top: 56px; }
+.tf-band { height: 260px; margin: 0; --sp-par: 6%; }
+@media (min-width: 782px) { .tf-band { height: 600px; --sp-par: 10%; } }
+.tf-band .sp-parallax__layer, .tf-band figure, .tf-band img { height: 100%; margin: 0; }
+.tf-band img { display: block; width: 100%; object-fit: cover; }
+.tf-capline { display: flex; flex-direction: column; align-items: center; gap: 6px; padding-top: 24px; text-align: center; }
+.tf-caption { margin: 0; font-size: .8125rem; line-height: 1.4; letter-spacing: .02em; color: var(--tf-text); }
+.tf-chevwrap { color: var(--tf-text); line-height: 0; }
+.tf-cut { display: grid; grid-template-columns: 1fr; gap: 40px; }
+@media (min-width: 900px) { .tf-cut { grid-template-columns: 519fr 771fr; gap: 30px; } }
+.tf-step { display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: baseline; padding: 20px 0; border-bottom: 1px solid var(--tf-line); }
+.tf-step:first-child { border-top: 1px solid var(--tf-line); }
+.tf-num { margin: 0; font-family: var(--tf-display); font-style: italic; font-size: 1.5rem; line-height: 1; color: var(--tf-rose); }
+.tf-step__t { margin: 0; font-size: 1.125rem; line-height: 1.6; }
+.tf-step__t strong { font-weight: 500; color: var(--tf-ink); }
+
+/* ---- who we cut for ---- */
+.tf-who { display: grid; grid-template-columns: 1fr; gap: 40px; }
+@media (min-width: 900px) { .tf-who { grid-template-columns: repeat(5, minmax(0, 1fr)); column-gap: 15px; } .tf-who__l { grid-column: 1 / 4; max-width: 660px; } .tf-who__r { grid-column: 4 / 6; margin-top: 120px; } }
+.tf-who__i { margin-bottom: 30px; }
+.tf-who__r figure { margin: 0; aspect-ratio: 4 / 5; }
+.tf-who__r img { display: block; width: 100%; height: 100%; object-fit: cover; }
+@media (max-width: 899px) { .tf-who__r { order: -1; } }
+
+/* ---- price per metre (spec-catalogue) ---- */
+.tf-sec--prices { background: var(--wp--preset--color--surface); }
+.tf-prices { margin: 36px 0 0; }
+.tf-prices table, .tf-prices th, .tf-prices td { border: 0; }
+.tf-prices table { width: 100%; table-layout: fixed; border-collapse: collapse; font-size: 1.0625rem; line-height: 1.5; }
+.tf-prices th { padding: 0 16px 12px 0; text-align: left; font-weight: 500; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--tf-text); border-bottom: 1px solid var(--tf-ink); }
+.tf-prices td { padding: 16px 16px 16px 0; border-bottom: 1px solid var(--tf-line); vertical-align: baseline; color: var(--tf-ink); }
+.tf-prices th:nth-child(2), .tf-prices td:nth-child(2) { width: 12rem; color: var(--tf-text); }
+.tf-prices th.tf-price, .tf-prices td.tf-price { width: 11rem; padding-right: 0; text-align: right; white-space: nowrap; font-weight: 500; font-variant-numeric: lining-nums tabular-nums; }
+.tf-prices td.tf-price { color: var(--tf-rose); }
+.tf-cell-label { display: none; }
+.wp-block-table.tf-prices { overflow: visible; }
+.tf-notes { max-width: 760px; margin-top: 28px; }
+.tf-note { margin: 0 0 .6em; font-size: 1rem; line-height: 1.6; }
+@media (max-width: 781px) {
+	.tf-prices thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+	.tf-prices table, .tf-prices tbody { display: block; }
+	.tf-prices tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 16px; padding: 14px 0; border-bottom: 1px solid var(--tf-line); }
+	.tf-prices td { display: block; padding: 0; border: 0; width: auto !important; }
+	.tf-prices td:first-child { grid-column: 1 / -1; }
+	.tf-prices td.tf-price { text-align: right; }
+	.tf-cell-label { display: inline; margin-right: 6px; font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; color: var(--tf-text); font-weight: 400; }
+}
+
+/* ---- the counter ---- */
+.tf-counter { display: grid; grid-template-columns: 1fr; gap: 36px; align-items: start; }
+@media (min-width: 900px) { .tf-counter { grid-template-columns: 771fr 519fr; gap: 30px; } }
+.tf-counter__ph figure { margin: 0; aspect-ratio: 2 / 1; }
+.tf-counter__ph img { display: block; width: 100%; height: 100%; object-fit: cover; }
+.tf-dl { margin: 24px 0 0; }
+.tf-dl > div { padding: 12px 0; border-top: 1px solid var(--tf-line); }
+.tf-dl dt { margin: 0 0 4px; font-weight: 500; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: var(--tf-text); }
+.tf-dl dd { margin: 0; font-size: 1.0625rem; line-height: 1.6; color: var(--tf-ink); }
+.tf-dl dd span { display: block; }
+.tf-dl dd b { font-weight: 500; }
+
+/* ---- journal ---- */
+.tf-posts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 12px; margin-top: 48px; align-items: start; }
+.tf-post--1 { grid-column: 1 / -1; }
+.tf-post--1 .tf-tile, .tf-post--3 .tf-tile { aspect-ratio: 2 / 1; }
+.tf-post--2 .tf-tile { aspect-ratio: 1; }
+.tf-post--3 { grid-column: 1 / -1; }
+@media (min-width: 782px) {
+	.tf-posts { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 15px; }
+	.tf-post--1 { grid-column: 1 / 3; }
+	.tf-post--2 { grid-column: 3; margin-top: 80px; }
+	.tf-post--3 { grid-column: 4 / 6; margin-top: 40px; }
+}
+@media (max-width: 781px) { .tf-post .tf-tile { overflow: visible; } .tf-post .tf-tile figure { aspect-ratio: inherit; } .tf-post--1 .tf-tile figure, .tf-post--3 .tf-tile figure { aspect-ratio: 2 / 1; } .tf-post--2 .tf-tile figure { aspect-ratio: 1; } .tf-post .tf-tile { aspect-ratio: auto !important; } }
+.tf-post .tf-tile figure { height: 100%; }
+.tf-post__d { margin: 14px 0 2px; font-size: .8125rem; line-height: 1.4; letter-spacing: .02em; color: var(--tf-text); }
+.tf-post__t { margin: 0; font-family: var(--tf-display); font-weight: 500; font-size: 1.375rem; line-height: 1.25; }
+.tf-post__t a { color: var(--tf-ink); text-decoration: none; }
+.tf-post__t a:hover { color: var(--wp--preset--color--rose-deep); }
+
+/* ---- the Cloth Letter ---- */
+.tf-sec--letter { padding-block: 96px; background: var(--wp--preset--color--rose-tint); }
+.tf-letter { width: min(660px, 100% - 2 * var(--tf-gut)); margin-inline: auto; text-align: center; }
+.tf-letter .tf-body { margin-bottom: 28px; }
+.tf-form-wrap { text-align: left; }
+.tf-form-wrap .sp-newsletter-fallback { display: flex; flex-wrap: wrap; gap: 10px; align-items: flex-end; }
+.tf-form-wrap .sp-newsletter-fallback label { flex: 1 0 100%; margin: 0; font-weight: 500; font-size: .8125rem; color: var(--tf-text); }
+.tf-form-wrap .sp-newsletter-fallback input[type="email"] { flex: 1 1 260px; width: auto; height: 48px; padding: 0 14px; font-family: var(--tf-body); font-size: 1.0625rem; }
+.tf-form-wrap .sp-newsletter-fallback button[type="submit"] { flex: 0 0 auto; height: 48px; padding: 0 28px; border: 0; font-family: var(--tf-body); font-weight: 500; font-size: 1rem; letter-spacing: .04em; }
+.tf-form-wrap .sp-newsletter-fallback button[type="submit"]:hover { background: var(--wp--preset--color--shadow); }
+.tf-form-wrap .sp-newsletter-fallback p { flex: 1 0 100%; margin: 6px 0 0; font-size: .875rem; line-height: 1.5; color: var(--tf-text); }
+.tf-dark { --sp-form-surface: #2b2b2b; --sp-form-text: #fff; --sp-form-accent: #fff; --sp-form-on-accent: #202020; --sp-form-focus: #d9c5c9; --sp-form-border: rgba(255, 255, 255, .4); }
+
+/* ---- footer ---- */
+.tf-foot { background: var(--wp--preset--color--night); color: #cfcfcf; padding-block: 72px 40px; }
+.tf-foot a { color: #fff; text-decoration: none; }
+.tf-foot a:hover { text-decoration: underline; text-decoration-color: #d9c5c9; }
+.tf-foot__in { display: grid; grid-template-columns: 1fr; gap: 40px; }
+@media (min-width: 900px) { .tf-foot__in { grid-template-columns: 1fr 2.4fr; } }
+.tf-foot__logo { margin: 0 0 8px; font-family: var(--tf-display); font-size: 2rem; line-height: 1.1; color: #fff; }
+.tf-foot__tag { margin: 0; font-size: 1rem; }
+.tf-foot__cols { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 24px; }
+@media (min-width: 900px) { .tf-foot__cols { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.tf-fcol p { margin: 0 0 10px; font-size: 1rem; line-height: 1.6; }
+.tf-fh { margin: 0 0 12px; font-family: var(--tf-body); font-weight: 500; font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; color: #fff; }
+.tf-flist { margin: 0; padding: 0; list-style: none; }
+.tf-flist li { margin: 0 0 8px; font-size: 1rem; line-height: 1.5; }
+.tf-foot__base { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--wp--preset--color--shadow); }
+.tf-copy { margin: 0; font-size: .875rem; color: #bdbdbd; }
+
+/* ---- inner (journal list, 404, search) ---- */
+.tf-inner { padding-block: 72px 96px; }
+.tf-inner .tf-h1 { margin-bottom: 20px; }
+.tf-posts-q .wp-block-post-template { gap: 40px 15px; margin-top: 40px; }
+.tf-post__img img { width: 100%; object-fit: cover; }
+.tf-article { padding-block: 72px 96px; }
+.tf-article__head, .tf-article__body { width: min(660px, 100% - 2 * var(--tf-gut)); margin-inline: auto; }
+.tf-article__img { width: min(1320px, 100% - 2 * var(--tf-gut)); margin: 32px auto; }
+.tf-kicker { font-size: .75rem; letter-spacing: .14em; text-transform: uppercase; }
+.tf-kicker a { color: var(--tf-text); text-decoration: none; }
+.tf-tags a { color: var(--tf-text); }
+.tf-main--front { padding: 0; }
+
+@media (max-width: 781px) { .tf-sec { padding-block: 64px; } .tf-sec--letter { padding-block: 64px; } .tf-sec--prices .tf-prices { margin-top: 24px; } .tf-head2 { margin-bottom: 32px; } .tf-sec--table { padding-bottom: 32px; } .tf-sec--cut { padding-top: 40px; } }
