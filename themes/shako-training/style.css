@@ -484,3 +484,21 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-ib--narrow > .sh-lead--page { max-width: 800px; padding-right: 0; }
 @media (max-width: 900px) { .sh-ib > .sh-lead--page { padding-right: 0; } }
 .sh-table + .sh-ib__p { margin-top: 20px; }
+
+/* ===== Languages: Chinese and Japanese use a bundled Noto Sans subset (CJK characters only; Latin and figures stay in Instrument Sans / Hanken Grotesk) ===== */
+:root:lang(zh) {
+	--wp--preset--font-family--display: "Instrument Sans", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+	--wp--preset--font-family--body: "Hanken Grotesk", "PingFang TC", "Microsoft JhengHei", sans-serif;
+}
+:root:lang(ja) {
+	--wp--preset--font-family--display: "Instrument Sans", "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", sans-serif;
+	--wp--preset--font-family--body: "Hanken Grotesk", "Hiragino Sans", "Yu Gothic", sans-serif;
+}
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; letter-spacing: .03em; line-break: strict; }
+:is(:lang(zh), :lang(ja)) :is(h1, h2, h3, h4) { line-height: 1.4; letter-spacing: .04em; }
+:is(:lang(zh), :lang(ja)) .sh-h1 { font-size: clamp(2.1rem, .6rem + 3vw, 3.2rem); line-height: 1.3; letter-spacing: .02em; }
+:is(:lang(zh), :lang(ja)) .sh-title { font-size: 1.5rem; }
+:is(:lang(zh), :lang(ja)) .sh-day__h { font-size: 1.25rem; }
+:is(:lang(zh), :lang(ja)) .sh-label, :is(:lang(zh), :lang(ja)) .sh-logos__label, :is(:lang(zh), :lang(ja)) .sh-tagline { text-transform: none; letter-spacing: .1em; }
+:is(:lang(zh), :lang(ja)) :is(.sh-card__t, .sh-fig__t, .sh-day__t, .sh-body, .sh-lead) { line-height: 1.85; }
+:lang(ja) :is(h1, h2, h3, p) { word-break: auto-phrase; }

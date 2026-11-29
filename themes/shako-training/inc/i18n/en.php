@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_p01' => 'Instructor with a clipboard beside the mast as a trainee lifts a pallet',
 	'alt_p04' => 'Small group at a table as the instructor gestures toward a load chart',
@@ -51,6 +51,7 @@ return array(
 	'd5_n' => 'DAY 5',
 	'd5_t' => 'Day 5 is the assessment. The afternoon is a 25-question theory paper and a practical test. The assessor keeps a clipboard and a stopwatch while you stack a pallet on the 3 m rack. Your certificate is issued the same day.',
 	'd_time' => '08:00–15:30',
+	'date_fmt' => 'j F Y',
 	'day_1' => 'Day 1',
 	'day_2' => 'Day 2',
 	'day_3' => 'Day 3',
@@ -108,8 +109,6 @@ return array(
 	'forms_book_btn' => 'Email a place request',
 	'forms_contact_btn' => 'Email the centre',
 	'forms_contact_subject' => 'Place request - Shako Training Centre',
-	'nt_label' => 'Reception notice',
-	'nt_text' => 'Reception is closed from 24 December to 1 January.',
 	'forms_email' => 'Your email address',
 	'forms_mail_notice' => 'This opens your mail app to send the request; you are not subscribed yet.',
 	'forms_mail_subject' => 'Intake dates request - Shako Training Centre',
@@ -155,9 +154,12 @@ return array(
 	'nl_b' => 'Intake dates by email, about two messages a month from Shako. We use your email only to send those intake notes.',
 	'nl_t' => 'Intake dates by email',
 	'no_results' => 'Nothing here yet.',
+	'nt_label' => 'Reception notice',
+	'nt_text' => 'Reception is closed from 24 December to 1 January.',
 	'older' => 'Older',
 	's_btn' => 'Search',
 	's_label' => 'SEARCH',
+	'search_results' => 'Search results for: %s',
 	'size_label' => 'Text size',
 	'size_large' => 'Large',
 	'size_std' => 'Standard',

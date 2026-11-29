@@ -12,7 +12,7 @@ Shako Training Centre is a training yard in Eastmoor for forklift, reach-truck a
 
 A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See README.md for the design notes, templates and patterns.
 
-Fonts: Instrument Sans (headings) and Hanken Grotesk (reading text), both under the SIL Open Font License 1.1.
+Fonts: Instrument Sans (headings) and Hanken Grotesk (reading text), plus Noto Sans TC and Noto Sans JP subsets for the Traditional Chinese and Japanese texts, all under the SIL Open Font License 1.1.
 
 == Installation ==
 
