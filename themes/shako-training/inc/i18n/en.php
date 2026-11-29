@@ -2,8 +2,6 @@
 /** en strings of the theme's patterns. */
 return array(
 	'alt_p01' => 'Instructor with a clipboard beside the mast as a trainee lifts a pallet',
-	'alt_p02' => 'Trainee on a reach truck between low racking as the instructor points upward',
-	'alt_p03' => 'Three trainees walk around a forklift while an instructor kneels by the tyre',
 	'alt_p04' => 'Small group at a table as the instructor gestures toward a load chart',
 	'alt_p05' => 'Trainee checks forks and chains while an instructor watches with a checklist',
 	'alt_p06' => 'Forklift carries a pallet through cones with the instructor standing at the side',

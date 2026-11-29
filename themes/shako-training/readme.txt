@@ -46,6 +46,10 @@ All illustrations are AI-generated for this theme and licensed GPL-2.0-or-later 
 - assets/images/yard-wide.webp (parallax yard band); GPL-2.0-or-later / CC0
 - assets/images/certificate.webp (story card); GPL-2.0-or-later / CC0
 - assets/images/reception.webp (visit block); GPL-2.0-or-later / CC0
+- assets/images/demo/post-intakes.webp (copy of day-checks.webp imported as a news post image); GPL-2.0-or-later / CC0
+- assets/images/demo/post-callum.webp (copy of refresher.webp imported as a news post image); GPL-2.0-or-later / CC0
+- assets/images/demo/post-amara.webp (copy of card-counterbalance.webp imported as a news post image); GPL-2.0-or-later / CC0
+- assets/images/demo/post-northgate.webp (copy of reception.webp imported as a news post image); GPL-2.0-or-later / CC0
 
 == Copyright ==
 

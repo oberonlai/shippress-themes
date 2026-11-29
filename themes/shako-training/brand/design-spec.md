@@ -182,7 +182,7 @@ Pages that carry S1 / S3 beyond the home page: About, Courses, Counterbalance, I
 | Rule / frame | `#D5DAD3` | 2px grey frame | - |
 
 **Why the hue changed:**
-- The industry fits a green fine. But the plan row fixes 松葉色 `#556656`, the note asks for a quiet palette, and the script caps the first screen's saturated share at 15 %. Reference `#00873C` (S ≈ 1.0) as a 42 % panel would break that cap.
+- The industry fits a green fine. But the plan row fixes pine (matsuba-iro) `#556656`, the note asks for a quiet palette, and the script caps the first screen's saturated share at 15 %. Reference `#00873C` (S ≈ 1.0) as a 42 % panel would break that cap.
 - Pine has S ≈ 0.17, so it does not count as saturated. What we keep is the relationship: one green primary on white, a pale green wash, a flat yellow notice and small orange accents.
 - **Saturation cap on the first screen:** at most 12 % of pixels with S > 0.5 (only the straw H1 line, the straw button, the terracotta vests and the bar's top edge). Check it with `scripts/check-first-screen.py`.
 - **Contrast:**

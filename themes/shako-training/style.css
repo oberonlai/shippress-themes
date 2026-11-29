@@ -46,6 +46,7 @@ Tags: business, block-patterns, full-site-editing, custom-colors, editor-style, 
 :root :where(.wp-block-post-content.is-layout-flow) > * { margin-block: 0; }
 .wp-site-blocks img { display: block; max-width: 100%; height: auto; }
 .wp-site-blocks a { text-underline-offset: 0.18em; }
+html, body { overflow-x: clip; }
 html { scroll-behavior: auto; }
 html:has(#shako-size-large:checked) { font-size: 112.5%; }
 [id] { scroll-margin-top: 72px; }
@@ -67,7 +68,7 @@ body { overflow-wrap: break-word; }
 .sh-brand__name { font-family: var(--sh-display); font-size: 1.25rem; font-weight: 600; letter-spacing: -.005em; white-space: nowrap; }
 .sh-top__right { display: flex; align-items: center; gap: 20px; flex-wrap: nowrap; }
 .sh-util { display: flex; gap: 20px; }
-.sh-util__a { margin: 0; font-size: .9375rem; white-space: nowrap; }
+.sh-util__a { font-family: var(--sh-display); margin: 0; font-size: .9375rem; white-space: nowrap; }
 .sh-util__a a { color: var(--sh-ink); text-decoration: underline; display: inline-flex; align-items: center; gap: 8px; }
 .sh-util__a a::before { content: ""; width: 6px; height: 6px; border: solid var(--sh-pine); border-width: 2px 2px 0 0; transform: rotate(45deg); flex: none; }
 .sh-top__btns { display: flex; gap: 10px; margin: 0; }
@@ -96,25 +97,25 @@ body { overflow-wrap: break-word; }
 .sh-hero__win > * { margin: 0; }
 .sh-hero__win img { max-width: none; }
 .sh-scenes { position: absolute; inset: 0 56px 0 0; margin: 0; }
-.sh-scenes .sh-scene { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 60%; }
-.sh-scenes .sh-scene--2, .sh-scenes .sh-scene--3 { opacity: 0; }
+.sh-scenes .sh-scene--1 { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 40% 60%; }
+.sh-scenes .sh-scene--2, .sh-scenes .sh-scene--3 { position: absolute; inset: 0; background-size: cover; background-position: 40% 60%; opacity: 0; }
 .sh-peek { position: absolute; top: 0; bottom: 0; right: 0; width: 56px; margin: 0; border-left: 2px solid var(--sh-line); overflow: clip; }
 .sh-peek img.sh-x, .sh-peek > img { width: 140px; max-width: none; height: 100%; object-fit: cover; object-position: 0 60%; }
 @media (prefers-reduced-motion: no-preference) {
-	html:not(.sp-no-motion) .sh-scene { animation: sh-fade 15s ease infinite; }
-	html:not(.sp-no-motion) .sh-scene--2 { animation-delay: -10s; }
-	html:not(.sp-no-motion) .sh-scene--3 { animation-delay: -5s; }
+	html:not(.sp-no-motion) .sh-scenes .sh-scene--2 { animation: sh-fade2 15s ease infinite; }
+	html:not(.sp-no-motion) .sh-scenes .sh-scene--3 { animation: sh-fade3 15s ease infinite; }
 	html:not(.sp-no-motion) .sh-tick i { animation: sh-tick 15s ease infinite; }
 	html:not(.sp-no-motion) .sh-tick--2 i { animation-delay: 3s; }
 	html:not(.sp-no-motion) .sh-tick--3 i { animation-delay: 6s; }
 	html:not(.sp-no-motion) .sh-tick--4 i { animation-delay: 9s; }
 	html:not(.sp-no-motion) .sh-tick--5 i { animation-delay: 12s; }
-	@keyframes sh-fade { 0% { opacity: 1; } 30% { opacity: 1; } 33.33% { opacity: 0; } 96.67% { opacity: 0; } 100% { opacity: 1; } }
+	@keyframes sh-fade2 { 0%, 30% { opacity: 0; } 33.33%, 96.67% { opacity: 1; } 100% { opacity: 0; } }
+	@keyframes sh-fade3 { 0%, 63.33% { opacity: 0; } 66.67%, 96.67% { opacity: 1; } 100% { opacity: 0; } }
 	@keyframes sh-tick { 0% { background: transparent; } 1% { background: var(--sh-straw); } 20% { background: var(--sh-straw); } 21%, 100% { background: transparent; } }
-	.sh-herowrap:has(#sh-pause:checked) :is(.sh-scene, .sh-tick i) { animation-play-state: paused !important; }
+	.sh-herowrap:has(#sh-pause:checked) :is(.sh-scene--2, .sh-scene--3, .sh-tick i) { animation-play-state: paused !important; }
 }
 html.sp-no-motion .sh-scene, .editor-styles-wrapper .sh-scene { animation: none; }
-html.sp-no-motion .sh-scene--2, html.sp-no-motion .sh-scene--3, .editor-styles-wrapper .sh-scene--2, .editor-styles-wrapper .sh-scene--3 { opacity: 0; }
+html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scene--3, .editor-styles-wrapper .sh-scenes .sh-scene--2, .editor-styles-wrapper .sh-scenes .sh-scene--3 { opacity: 0; }
 .sh-hero__panel { background: var(--sh-pine); color: #fff; padding: clamp(28px, 3.2vw, 48px) clamp(28px, 3.4vw, 56px); display: flex; flex-direction: column; justify-content: center; gap: 0; box-sizing: border-box; min-width: 0; }
 .sh-hero__panel > * { margin: 0; max-width: none; }
 .sh-emblem { width: 56px; height: 56px; margin-bottom: 16px; }
@@ -144,7 +145,7 @@ html.sp-no-motion .sh-scene--2, html.sp-no-motion .sh-scene--3, .editor-styles-w
 .sh-pause__in:focus-visible + .sh-tl .sh-pause__lb { outline: 2px solid var(--sh-ink); outline-offset: 2px; }
 .sh-logos__label { margin: 0; font-size: .75rem; font-weight: 600; text-transform: uppercase; letter-spacing: .08em; color: var(--sh-muted); }
 .sh-logos__list { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 24px; }
-.sh-logos__list li { margin: 0; font-family: var(--sh-display); font-size: .9375rem; font-weight: 600; color: var(--sh-pine); opacity: .78; white-space: nowrap; }
+.sh-logos__list li { margin: 0; font-family: var(--sh-display); font-size: .9375rem; font-weight: 600; color: #6E7D6F; white-space: nowrap; }
 
 /* ---------- next-intake straw bar ---------- */
 .sh-intake { padding: 40px 20px 0; box-sizing: border-box; }
@@ -314,7 +315,7 @@ html.sp-no-motion .sh-scene--2, html.sp-no-motion .sh-scene--3, .editor-styles-w
 
 /* ---------- responsive ---------- */
 @media (max-width: 1100px) {
-	.sh-util { display: none; }
+	.sh-top .sh-util { display: none; }
 	.sh-herofoot__r { padding: 0 20px; }
 	.sh-logos__list li { font-size: .875rem; }
 }
@@ -327,8 +328,12 @@ html.sp-no-motion .sh-scene--2, html.sp-no-motion .sh-scene--3, .editor-styles-w
 }
 @media (max-width: 781px) {
 	.sh-top__in { min-height: 72px; }
-	.sh-top__btns { display: none; }
-	.sh-brand__name { font-size: 1.0625rem; }
+	.sh-top .sh-top__btns, .sh-top .sh-util { display: none; }
+	.sh-top__in { gap: 12px; padding: 0 16px; }
+	.sh-brand { min-width: 0; gap: 10px; }
+	.sh-brand__name { font-size: .9375rem; white-space: normal; line-height: 1.15; }
+	.sh-top__right { flex: none; }
+	.sh-size__lb { min-width: 42px; padding: 0 6px; }
 	.sh-hero { display: block; height: auto; }
 	.sh-hero__win { aspect-ratio: 4 / 3; }
 	.sh-scenes { inset: 0; }

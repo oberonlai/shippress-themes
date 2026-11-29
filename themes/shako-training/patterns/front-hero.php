@@ -12,7 +12,7 @@
 <section id="top" class="wp-block-group alignfull sh-herowrap"><!-- wp:group {"className":"sh-hero","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-hero"><!-- wp:group {"className":"sh-hero__win","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-hero__win"><!-- wp:html -->
-<figure class="sh-scenes"><img class="sh-scene sh-scene--1" src="<?php echo shako_training_img( 'hero-yard-mast.webp' ); ?>" alt="<?php echo esc_attr( shako_training_t( 'alt_p01' ) ); ?>" decoding="async"/><img class="sh-scene sh-scene--2" src="<?php echo shako_training_img( 'hero-yard-reach.webp' ); ?>" alt="<?php echo esc_attr( shako_training_t( 'alt_p02' ) ); ?>" decoding="async"/><img class="sh-scene sh-scene--3" src="<?php echo shako_training_img( 'hero-yard-checks.webp' ); ?>" alt="<?php echo esc_attr( shako_training_t( 'alt_p03' ) ); ?>" decoding="async"/></figure><figure class="sh-peek" aria-hidden="true"><img src="<?php echo shako_training_img( 'hero-yard-reach.webp' ); ?>" alt="" decoding="async"/></figure>
+<figure class="sh-scenes"><img class="sh-scene sh-scene--1" src="<?php echo shako_training_img( 'hero-yard-mast.webp' ); ?>" alt="<?php echo esc_attr( shako_training_t( 'alt_p01' ) ); ?>" decoding="async"/><div class="sh-scene sh-scene--2" style="background-image:url(<?php echo shako_training_img( 'hero-yard-reach.webp' ); ?>)" aria-hidden="true"></div><div class="sh-scene sh-scene--3" style="background-image:url(<?php echo shako_training_img( 'hero-yard-checks.webp' ); ?>)" aria-hidden="true"></div></figure><figure class="sh-peek" aria-hidden="true"><img src="<?php echo shako_training_img( 'hero-yard-reach.webp' ); ?>" alt="" decoding="async"/></figure>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
