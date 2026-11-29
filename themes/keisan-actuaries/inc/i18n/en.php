@@ -18,7 +18,6 @@ return array(
 	'alt_hero' => 'Two actuaries at a long pale table, one pointing at a printed loss column',
 	'alt_letter' => 'Person writing a letter-style brief at a desk beside a closed laptop',
 	'alt_room' => 'Wide morning view of an empty long table room with chairs pushed in',
-	'alt_team' => 'Seven colleagues standing casually near a window, small in the frame',
 	'alt_triangle' => 'Printed loss triangle sheet with a pencil and ruler on pale wood',
 	'archive' => 'ARCHIVE',
 	'brief_eyebrow' => 'What a brief contains',

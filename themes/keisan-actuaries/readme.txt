@@ -41,7 +41,13 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/trustees.webp; GPL-2.0-or-later / CC0
 - assets/images/loss-triangle.webp; GPL-2.0-or-later / CC0
 - assets/images/long-table-room.webp; GPL-2.0-or-later / CC0
-- assets/images/team-window.webp; GPL-2.0-or-later / CC0
+- assets/images/person-1.webp; GPL-2.0-or-later / CC0
+- assets/images/person-2.webp; GPL-2.0-or-later / CC0
+- assets/images/person-3.webp; GPL-2.0-or-later / CC0
+- assets/images/person-4.webp; GPL-2.0-or-later / CC0
+- assets/images/person-5.webp; GPL-2.0-or-later / CC0
+- assets/images/person-6.webp; GPL-2.0-or-later / CC0
+- assets/images/person-7.webp; GPL-2.0-or-later / CC0
 - assets/images/window-bench.webp; GPL-2.0-or-later / CC0
 - assets/images/letter-desk.webp; GPL-2.0-or-later / CC0
 

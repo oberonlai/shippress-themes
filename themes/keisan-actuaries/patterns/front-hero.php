@@ -54,7 +54,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"kz-frost__more"} -->
-<p class="kz-frost__more"><a href="<?php echo keisan_actuaries_url( '/#brief' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'card_more' ) ); ?></a></p>
+<p class="kz-frost__more"><a href="<?php echo keisan_actuaries_url( '/engagements/' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'card_more' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -74,7 +74,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"kz-frost__more"} -->
-<p class="kz-frost__more"><a href="<?php echo keisan_actuaries_url( '/#brief' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'card_more' ) ); ?></a></p>
+<p class="kz-frost__more"><a href="<?php echo keisan_actuaries_url( '/engagements/' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'card_more' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -94,7 +94,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"kz-frost__more"} -->
-<p class="kz-frost__more"><a href="<?php echo keisan_actuaries_url( '/#brief' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'card_more' ) ); ?></a></p>
+<p class="kz-frost__more"><a href="<?php echo keisan_actuaries_url( '/fees/' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'card_more' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

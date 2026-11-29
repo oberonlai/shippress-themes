@@ -14,11 +14,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:group {"className":"kz-team__intro","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-team__intro"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-team__photo"} -->
-<figure class="wp-block-image size-full kz-team__photo"><img src="<?php echo keisan_actuaries_img( 'team-window.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'alt_team' ) ); ?>"/></figure>
-<!-- /wp:image -->
-
-<!-- wp:group {"className":"kz-team__text","layout":{"type":"default"}} -->
+<div class="wp-block-group kz-team__intro"><!-- wp:group {"className":"kz-team__text","layout":{"type":"default"}} -->
 <div class="wp-block-group kz-team__text"><!-- wp:paragraph {"className":"kz-body"} -->
 <p class="kz-body"><?php echo esc_html( keisan_actuaries_t( 'team_p1' ) ); ?></p>
 <!-- /wp:paragraph -->
@@ -31,9 +27,9 @@
 
 <!-- wp:group {"className":"kz-people","layout":{"type":"default"}} -->
 <div class="wp-block-group kz-people"><!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p1_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-1.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p1_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p1_n' ) ); ?></h3>
@@ -45,9 +41,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p2_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-2.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p2_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p2_n' ) ); ?></h3>
@@ -59,9 +55,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p3_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-3.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p3_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p3_n' ) ); ?></h3>
@@ -73,9 +69,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p4_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-4.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p4_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p4_n' ) ); ?></h3>
@@ -87,9 +83,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p5_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-5.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p5_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p5_n' ) ); ?></h3>
@@ -101,9 +97,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p6_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-6.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p6_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p6_n' ) ); ?></h3>
@@ -115,9 +111,9 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-person","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-person"><!-- wp:paragraph {"className":"kz-person__mono"} -->
-<p class="kz-person__mono" aria-hidden="true"><?php echo esc_html( keisan_actuaries_t( 'p7_i' ) ); ?></p>
-<!-- /wp:paragraph -->
+<div class="wp-block-group kz-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kz-person__ph"} -->
+<figure class="wp-block-image size-full kz-person__ph"><img src="<?php echo keisan_actuaries_img( 'person-7.webp' ); ?>" alt="<?php echo esc_attr( keisan_actuaries_t( 'p7_n' ) ); ?>"/></figure>
+<!-- /wp:image -->
 
 <!-- wp:heading {"level":3,"className":"kz-person__n"} -->
 <h3 class="wp-block-heading kz-person__n"><?php echo esc_html( keisan_actuaries_t( 'p7_n' ) ); ?></h3>
