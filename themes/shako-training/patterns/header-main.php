@@ -12,7 +12,7 @@
 <!-- wp:group {"align":"full","className":"sh-top","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull sh-top"><!-- wp:group {"className":"sh-top__in","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-top__in"><!-- wp:html -->
-<a class="sh-brand" href="<?php echo shako_training_url( '/' ); ?>"><svg class="sh-mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false"><rect width="40" height="40" fill="#556656"/><path d="M18.5 7h3v26h-3z M12 14h16v3H12z" fill="#fff"/></svg><span class="sh-brand__name"><?php echo esc_html( shako_training_t( 'wm_name' ) ); ?></span></a>
+<a class="sh-brand" href="<?php echo shako_training_url( '/' ); ?>"><svg class="sh-mark" viewBox="0 0 40 40" width="40" height="40" aria-hidden="true" focusable="false"><rect width="40" height="40" fill="#556656"/><path d="M18.5 7h3v26h-3z M13.5 18.5h13v3h-13z" fill="#fff"/></svg><span class="sh-brand__name"><?php echo esc_html( shako_training_t( 'wm_name' ) ); ?></span></a>
 <!-- /wp:html -->
 
 <!-- wp:group {"className":"sh-top__right","layout":{"type":"default"}} -->

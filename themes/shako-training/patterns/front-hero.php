@@ -18,7 +18,7 @@
 
 <!-- wp:group {"className":"sh-hero__panel","layout":{"type":"default"}} -->
 <div class="wp-block-group sh-hero__panel"><!-- wp:html -->
-<svg class="sh-emblem" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false"><rect width="64" height="64" fill="#556656"/><rect x="3.5" y="3.5" width="57" height="57" fill="none" stroke="#fff" stroke-width="1"/><path d="M29.5 12h5v40h-5z M19 22h26v5H19z" fill="#fff"/></svg>
+<svg class="sh-emblem" viewBox="0 0 64 64" width="64" height="64" aria-hidden="true" focusable="false"><rect width="64" height="64" fill="#556656"/><rect x="3.5" y="3.5" width="57" height="57" fill="none" stroke="#fff" stroke-width="1"/><path d="M29.5 12h5v40h-5z M22 29.5h20v5H22z" fill="#fff"/></svg>
 <!-- /wp:html -->
 
 <!-- wp:paragraph {"className":"sh-tagline"} -->
