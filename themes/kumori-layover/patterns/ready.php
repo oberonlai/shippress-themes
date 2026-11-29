@@ -11,12 +11,12 @@
 <section id="ready" class="wp-block-group kl-sec kl-ready"><!-- wp:group {"className":"kl-ready__in","layout":{"type":"default"}} -->
 <div class="wp-block-group kl-ready__in"><!-- wp:group {"className":"kl-ready__slider sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group kl-ready__slider sp-reveal sp-reveal--up"><!-- wp:group {"className":"kl-fade kl-fade--room","layout":{"type":"default"}} -->
-<div class="wp-block-group kl-fade kl-fade--room"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f"} -->
-<figure class="wp-block-image size-full kl-fade__f"><img src="<?php echo kumori_layover_img( 'p10-door-seal.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p10' ); ?>"/></figure>
+<div class="wp-block-group kl-fade kl-fade--room"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f kl-fade__f--alt"} -->
+<figure class="wp-block-image size-full kl-fade__f kl-fade__f--alt"><img src="<?php echo kumori_layover_img( 'p10-door-seal.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p10' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f"} -->
-<figure class="wp-block-image size-full kl-fade__f"><img src="<?php echo kumori_layover_img( 'p11-valet-stand.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p11' ); ?>"/></figure>
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f kl-fade__f--alt"} -->
+<figure class="wp-block-image size-full kl-fade__f kl-fade__f--alt"><img src="<?php echo kumori_layover_img( 'p11-valet-stand.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p11' ); ?>"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f"} -->

@@ -33,6 +33,9 @@ Kumori Layover Hotel, (C) ShipPress, GPL-2.0-or-later. Fraunces, Newsreader, Not
 == Images ==
 
 All photographs are generated for this theme and licensed GPL-2.0-or-later with the theme:
+* assets/images/demo/p14-diverted-lobby.webp: GPL-2.0-or-later
+* assets/images/demo/p15-crew-breakfast.webp: GPL-2.0-or-later
+* assets/images/demo/p16-rest-day.webp: GPL-2.0-or-later
 * assets/images/p01-night-desk.webp: GPL-2.0-or-later
 * assets/images/p02-lobby-arrival.webp: GPL-2.0-or-later
 * assets/images/p03-ready-room.webp: GPL-2.0-or-later
@@ -42,3 +45,10 @@ All photographs are generated for this theme and licensed GPL-2.0-or-later with 
 * assets/images/p07-pilot-window.webp: GPL-2.0-or-later
 * assets/images/p08-engineers.webp: GPL-2.0-or-later
 * assets/images/p09-block-desk.webp: GPL-2.0-or-later
+* assets/images/p10-door-seal.webp: GPL-2.0-or-later
+* assets/images/p11-valet-stand.webp: GPL-2.0-or-later
+* assets/images/p12-bedside.webp: GPL-2.0-or-later
+* assets/images/p13-shuttle-dawn.webp: GPL-2.0-or-later
+* assets/images/p14-diverted-lobby.webp: GPL-2.0-or-later
+* assets/images/p15-crew-breakfast.webp: GPL-2.0-or-later
+* assets/images/p16-rest-day.webp: GPL-2.0-or-later

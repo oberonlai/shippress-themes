@@ -12,12 +12,12 @@
 <div class="wp-block-group kl-hero__photo"><!-- wp:group {"className":"kl-hero__par sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group kl-hero__par sp-parallax"><!-- wp:group {"className":"sp-parallax__layer","layout":{"type":"default"}} -->
 <div class="wp-block-group sp-parallax__layer"><!-- wp:group {"className":"kl-fade","layout":{"type":"default"}} -->
-<div class="wp-block-group kl-fade"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f"} -->
-<figure class="wp-block-image size-full kl-fade__f"><img src="<?php echo kumori_layover_img( 'p02-lobby-arrival.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p02' ); ?>"/></figure>
+<div class="wp-block-group kl-fade"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f kl-fade__f--alt"} -->
+<figure class="wp-block-image size-full kl-fade__f kl-fade__f--alt"><img src="<?php echo kumori_layover_img( 'p02-lobby-arrival.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p02' ); ?>"/></figure>
 <!-- /wp:image -->
 
-<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f"} -->
-<figure class="wp-block-image size-full kl-fade__f"><img src="<?php echo kumori_layover_img( 'p03-ready-room.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p03' ); ?>"/></figure>
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f kl-fade__f--alt"} -->
+<figure class="wp-block-image size-full kl-fade__f kl-fade__f--alt"><img src="<?php echo kumori_layover_img( 'p03-ready-room.webp' ); ?>" alt="<?php echo kumori_layover_a( 'alt_p03' ); ?>"/></figure>
 <!-- /wp:image -->
 
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kl-fade__f"} -->

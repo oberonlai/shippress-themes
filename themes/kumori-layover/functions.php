@@ -54,3 +54,18 @@ function kumori_layover_pattern_categories() {
 	);
 }
 add_action( 'init', 'kumori_layover_pattern_categories' );
+
+// The extra cross-fade frames (the photos that fade in and out behind the static one) are decorative duplicates of the
+// scene: they are hidden from assistive technology at render time, because core/image's block markup cannot carry
+// aria-hidden without failing editor block validation.
+add_filter( 'render_block_core/image', function ( $html, $block ) {
+	if ( false === strpos( (string) ( $block['attrs']['className'] ?? '' ), 'kl-fade__f--alt' ) || ! class_exists( 'WP_HTML_Tag_Processor' ) ) {
+		return $html;
+	}
+	$p = new WP_HTML_Tag_Processor( $html );
+	if ( $p->next_tag( array( 'class_name' => 'kl-fade__f--alt' ) ) ) {
+		$p->set_attribute( 'aria-hidden', 'true' );
+		return $p->get_updated_html();
+	}
+	return $html;
+}, 10, 2 );
