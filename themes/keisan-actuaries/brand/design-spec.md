@@ -116,7 +116,7 @@ Signature continuity: T1 on About, Engagements, Fees, Newsletter; T2 on About, E
 ## 5. Colour
 
 Reference relation (tokens §a): white ground 55 %, pale blue haze ~70 % of first screen, deep navy `#00196E` as the only ink-colour mass (~6 % first screen), saturated share 1.8 %.
-**Hue decision**: we keep the reference's exact relations, shares and lightness steps but shift the hue from navy to the plan's purple family (`#62586A`, 紫鼠). Reason: the catalogue plan assigns palette families per theme to avoid repeats; a navy corporate palette would collide with existing blue themes and with NRI's identity. Lightness of each role is within ±5 % of the reference role.
+**Hue decision**: we keep the reference's exact relations, shares and lightness steps but shift the hue from navy to the plan's purple family (`#62586A`,  ). Reason: the catalogue plan assigns palette families per theme to avoid repeats; a navy corporate palette would collide with existing blue themes and with NRI's identity. Lightness of each role is within ±5 % of the reference role.
 
 | Role | Ours | Reference token | Share (page) | Use |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ Button contrast: white on `#62586A` = 6.6:1.
 
 ## 6. Type (font_direction: **sans**)
 
-Latin headings and body sans; CJK Noto Sans TC / Noto Sans JP (黑體). No serif / 明體 anywhere.
+Latin headings and body sans; CJK Noto Sans TC / Noto Sans JP ( ). No serif /   anywhere.
 - Display: `"Onest", "Noto Sans TC", "Noto Sans JP", system-ui, sans-serif` (zh-TW: `:root:lang(zh*)` display stack starts `"Onest", "Noto Sans TC", …`; ja: `"Onest", "Noto Sans JP", …`).
 - Body: `"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif`; zh-TW body: `"Public Sans", "PingFang TC", "Microsoft JhengHei", sans-serif` (no bundled zh/ja font in body, per repo gate); ja body `"Public Sans", "Hiragino Sans", "Yu Gothic", sans-serif`.
 - Load all via theme.json `fontFamilies` + `fontFace` (Onest 400/500/700 woff2, Public Sans 400/600/700 woff2, Noto Sans TC & Noto Sans JP subset woff2 for headings — use the Hokuto/Hada substitute subset method); editor and front end must render the same faces; copy `shared/inc/editor-lang.php` if any `:lang(` rule exists. List every file in theme-meta `fonts[].files` with licence (OFL).
