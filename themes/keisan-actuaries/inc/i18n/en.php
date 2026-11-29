@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'adv1_p' => 'We read printed claim tables with your underwriters and price one line of business, or sign an annual reserve opinion when the triangles will bear it. A regional motor insurer’s reserve opinion was completed in 8 weeks.',
 	'adv1_t' => 'General insurers',
@@ -43,6 +43,7 @@ return array(
 	'contact_subject' => 'Engagement brief request',
 	'cta' => 'Request an engagement brief',
 	'cta_top' => 'Request a brief',
+	'date_fmt' => 'j F Y',
 	'earlier' => 'Earlier',
 	'f_about' => 'About the firm',
 	'f_addr' => 'Level 4, 12 Harbour Row, Northgate',
@@ -94,8 +95,16 @@ return array(
 	'lede_p2' => 'Independence here is a working rule, not a slogan. The brief names the line of business, the data period and the method before anyone starts. If the data will not support the opinion asked for, we say so in writing and we narrow the scope.',
 	'lede_t' => 'Independent by design',
 	'newer' => 'Newer',
+	'news_arr_h' => 'How the archive is arranged',
+	'news_arr_p' => 'Each row in the archive shows a date, a tag and a title, in that order, so you can scan without opening every piece. Category and tag archives use the same list and the same order. The reserving category holds notes on reserves and opinions. One note in that category is “What a reserve opinion is, and what it is not”, tagged reserves and opinions. Further notes appear on the same rows as they are published across the four issues of the year. We do not pin a note out of date order, and we do not label a note as advice to a named client. The anonymised engagements we discuss elsewhere, including the regional motor insurer, stay anonymised here as well. Open a title to read the full piece.',
 	'news_h' => 'Keisan Notes',
+	'news_join' => 'Join the quarterly notes',
 	'news_label' => 'NOTES',
+	'news_lead' => 'Keisan Notes is the firm’s quarterly writing on reserving and pricing, four issues a year. This archive lists those notes by date, tag and title.',
+	'news_use_eyebrow' => 'KEISAN NOTES',
+	'news_use_h' => 'Using a note beside an engagement',
+	'news_use_p' => 'Read a note when you want the firm’s general account of a method or a document. Commission a brief when you want that method applied to your own papers. The note will not know your line of business, your data period or your deadline. Those three facts belong on the request for an engagement brief, which we answer within 5 working days at no charge. If a note and a later opinion seem to touch the same subject, the opinion is the document that was scoped, reviewed by 3 actuaries and signed. The note remains general reading. Quarterly issues can be requested from the newsletter page, and the office can be reached at hello@keisan-actuaries.example, Level 4, 12 Harbour Row, Northgate, Monday to Friday, 09:00–17:30.',
+	'news_what' => 'Keisan Notes is a quarterly series from Keisan Actuaries, four issues a year, written for people who commission reserving and pricing work or who oversee it. A note explains how we read a piece of actuarial work. It is not a signed opinion, and it is not a substitute for an engagement brief. Opinions are prepared only under a brief, at the fixed fee for that engagement, and they are reviewed by 3 actuaries before signature. The notes are the public explanation around that practice: what a reserve opinion contains, how a pricing review is scoped to one line of business, and how a brief sets method and timetable before anyone starts. The firm has published the series as part of its independent practice, founded in 2014.',
 	'nf_home' => 'Back to the home page',
 	'nf_label' => '404',
 	'nf_text' => 'The address may have changed, or the page was never written. The home page lists everything we publish.',
@@ -138,6 +147,7 @@ return array(
 	'room_t' => 'The long table',
 	's_btn' => 'Search',
 	's_label' => 'SEARCH',
+	'search_results' => 'Search results for: %s',
 	'st_1' => 'We',
 	'st_2' => 'the risk,',
 	'st_3' => 'and',
@@ -150,12 +160,4 @@ return array(
 	'team_p3' => 'Notes are published as Keisan Notes, four issues a year, on reserving and pricing. Recent titles sit below as date, tag and title. The archive is open to anyone who wants the written version of how we work.',
 	'team_t' => 'The people who sign, and the notes they write',
 	'wm_name' => 'Keisan Actuaries',
-	'news_lead' => 'Keisan Notes is the firm’s quarterly writing on reserving and pricing, four issues a year. This archive lists those notes by date, tag and title.',
-	'news_what' => 'Keisan Notes is a quarterly series from Keisan Actuaries, four issues a year, written for people who commission reserving and pricing work or who oversee it. A note explains how we read a piece of actuarial work. It is not a signed opinion, and it is not a substitute for an engagement brief. Opinions are prepared only under a brief, at the fixed fee for that engagement, and they are reviewed by 3 actuaries before signature. The notes are the public explanation around that practice: what a reserve opinion contains, how a pricing review is scoped to one line of business, and how a brief sets method and timetable before anyone starts. The firm has published the series as part of its independent practice, founded in 2014.',
-	'news_arr_h' => 'How the archive is arranged',
-	'news_arr_p' => 'Each row in the archive shows a date, a tag and a title, in that order, so you can scan without opening every piece. Category and tag archives use the same list and the same order. The reserving category holds notes on reserves and opinions. One note in that category is “What a reserve opinion is, and what it is not”, tagged reserves and opinions. Further notes appear on the same rows as they are published across the four issues of the year. We do not pin a note out of date order, and we do not label a note as advice to a named client. The anonymised engagements we discuss elsewhere, including the regional motor insurer, stay anonymised here as well. Open a title to read the full piece.',
-	'news_use_eyebrow' => 'KEISAN NOTES',
-	'news_use_h' => 'Using a note beside an engagement',
-	'news_use_p' => 'Read a note when you want the firm’s general account of a method or a document. Commission a brief when you want that method applied to your own papers. The note will not know your line of business, your data period or your deadline. Those three facts belong on the request for an engagement brief, which we answer within 5 working days at no charge. If a note and a later opinion seem to touch the same subject, the opinion is the document that was scoped, reviewed by 3 actuaries and signed. The note remains general reading. Quarterly issues can be requested from the newsletter page, and the office can be reached at hello@keisan-actuaries.example, Level 4, 12 Harbour Row, Northgate, Monday to Friday, 09:00–17:30.',
-	'news_join' => 'Join the quarterly notes',
 );
