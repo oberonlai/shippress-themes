@@ -13,7 +13,7 @@
 ob_start();
 ?>
 <!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"className":"sh-btn--straw"} -->
+<div class="wp-block-buttons"><!-- wp:button -->
 <div class="wp-block-button sh-btn--straw"><a class="wp-block-button__link wp-element-button" href="mailto:hello@shako-training.example?subject=<?php echo rawurlencode( shako_training_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( shako_training_t( 'forms_contact_btn' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
