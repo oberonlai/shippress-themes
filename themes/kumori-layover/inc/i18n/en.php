@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_p01' => 'Night manager hands a grey key wallet across a dim desk, trolley behind.',
 	'alt_p02' => 'Four crew members with trolleys walk into the lobby through glass doors at night.',
