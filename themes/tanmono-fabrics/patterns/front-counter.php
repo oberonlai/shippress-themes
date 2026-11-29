@@ -29,7 +29,7 @@
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<p class="tf-more"><a href="<?php echo esc_url( home_url( '/#counter' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ct_link' ) ); ?></a></p>
+<p class="tf-more"><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ct_link' ) ); ?></a></p>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>

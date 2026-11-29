@@ -21,15 +21,15 @@
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_cloth_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_wool' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_linen' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_silk' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_cotton' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_bolt' ) ); ?></a></li></ul></div>
+<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_cloth_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_wool' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_linen' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_silk' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_cotton' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_bolt' ) ); ?></a></li></ul></div>
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_shop_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/#cutting' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_cut' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#prices' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_price' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#counter' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_counter' ) ); ?></a></li></ul></div>
+<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_shop_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/#cutting' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_cut' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#prices' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_price' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_counter' ) ); ?></a></li></ul></div>
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_jr_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/journal/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_all' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#letter' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_letter' ) ); ?></a></li></ul></div>
+<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_jr_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/journal/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_all' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/newsletter/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_letter' ) ); ?></a></li></ul></div>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

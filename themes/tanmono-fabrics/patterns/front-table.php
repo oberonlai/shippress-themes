@@ -26,7 +26,7 @@
 <!-- /wp:image -->
 
 <!-- wp:html -->
-<a class="tf-mask" href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo tanmono_fabrics_icon( 'selvedge', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_wool_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_wool_l' ) ); ?></span></a>
+<a class="tf-mask" href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo tanmono_fabrics_icon( 'selvedge', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_wool_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_wool_l' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
@@ -36,7 +36,7 @@
 <!-- /wp:image -->
 
 <!-- wp:html -->
-<a class="tf-mask" href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo tanmono_fabrics_icon( 'thread', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_linen_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_linen_l' ) ); ?></span></a>
+<a class="tf-mask" href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo tanmono_fabrics_icon( 'thread', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_linen_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_linen_l' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
@@ -46,7 +46,7 @@
 <!-- /wp:image -->
 
 <!-- wp:html -->
-<a class="tf-mask" href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo tanmono_fabrics_icon( 'fold', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_silk_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_silk_l' ) ); ?></span></a>
+<a class="tf-mask" href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo tanmono_fabrics_icon( 'fold', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_silk_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_silk_l' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
@@ -56,7 +56,7 @@
 <!-- /wp:image -->
 
 <!-- wp:html -->
-<a class="tf-mask" href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo tanmono_fabrics_icon( 'stripe', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_cot_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_cot_l' ) ); ?></span></a>
+<a class="tf-mask" href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo tanmono_fabrics_icon( 'stripe', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_cot_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_cot_l' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
@@ -66,7 +66,7 @@
 <!-- /wp:image -->
 
 <!-- wp:html -->
-<a class="tf-mask" href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo tanmono_fabrics_icon( 'button', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_hab_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_hab_l' ) ); ?></span></a>
+<a class="tf-mask" href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo tanmono_fabrics_icon( 'button', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_hab_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_hab_l' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 
@@ -76,7 +76,7 @@
 <!-- /wp:image -->
 
 <!-- wp:html -->
-<a class="tf-mask" href="<?php echo esc_url( home_url( '/#on-the-table' ) ); ?>"><?php echo tanmono_fabrics_icon( 'roll', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_ends_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_ends_l' ) ); ?></span></a>
+<a class="tf-mask" href="<?php echo esc_url( home_url( '/cloths/' ) ); ?>"><?php echo tanmono_fabrics_icon( 'roll', 'tf-glyph' ); ?><span class="tf-mask__t"><?php echo esc_html( tanmono_fabrics_t( 'tile_ends_t' ) ); ?></span><span class="tf-mask__l"><?php echo esc_html( tanmono_fabrics_t( 'tile_ends_l' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
