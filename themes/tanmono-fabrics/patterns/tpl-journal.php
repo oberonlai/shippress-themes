@@ -36,6 +36,38 @@
 
 <!-- wp:query-pagination-next /-->
 <!-- /wp:query-pagination --></div>
-<!-- /wp:query --></div>
+<!-- /wp:query -->
+
+<!-- wp:heading {"level":2,"className":"tf-h2"} -->
+<h2 class="wp-block-heading tf-h2"><?php echo esc_html( tanmono_fabrics_t( 'journal_h1' ) ); ?></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"tf-body"} -->
+<p class="tf-body"><?php echo esc_html( tanmono_fabrics_t( 'journal_b1_1' ) ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"tf-body"} -->
+<p class="tf-body"><?php echo esc_html( tanmono_fabrics_t( 'journal_b1_2' ) ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"tf-body"} -->
+<p class="tf-body"><?php echo esc_html( tanmono_fabrics_t( 'journal_b1_3' ) ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2,"className":"tf-h2"} -->
+<h2 class="wp-block-heading tf-h2"><?php echo esc_html( tanmono_fabrics_t( 'journal_h2' ) ); ?></h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"tf-body"} -->
+<p class="tf-body"><?php echo esc_html( tanmono_fabrics_t( 'journal_b2_1' ) ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"tf-body"} -->
+<p class="tf-body"><?php echo esc_html( tanmono_fabrics_t( 'journal_b2_2' ) ); ?></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"tf-body"} -->
+<p class="tf-body"><?php echo esc_html( tanmono_fabrics_t( 'journal_b2_3' ) ); ?></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

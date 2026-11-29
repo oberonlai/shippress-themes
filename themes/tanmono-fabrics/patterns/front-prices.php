@@ -27,7 +27,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:html -->
-<p class="tf-more"><a href="<?php echo esc_url( home_url( '/#prices' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'pr_link' ) ); ?></a></p>
+<p class="tf-more"><a href="<?php echo esc_url( home_url( '/prices/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'pr_link' ) ); ?></a></p>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>

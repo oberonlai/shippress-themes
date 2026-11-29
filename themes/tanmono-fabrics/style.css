@@ -373,3 +373,36 @@ html.sp-no-motion .tf-mask::before, html.sp-no-motion .tf-mask .tf-glyph, html.s
 .tf-list { max-width: 760px; margin: 0 0 32px; padding: 0 0 0 1.2em; font-size: 1.125rem; line-height: 1.7; }
 .tf-inner .tf-prices { max-width: none; }
 .tf-inner .tf-prices { margin-bottom: 24px; }
+
+/* ---- inner pages: tile grids, step rows, night panel ---- */
+.tf-tiles { --tf-drop: 0px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; margin: 8px 0 56px; align-items: start; }
+.tf-tiles .tf-fig figure { aspect-ratio: 1; margin: 0; }
+.tf-tiles .tf-fig figure, .tf-trio .tf-tile figure { height: auto; }
+.tf-trio .tf-tile figure { aspect-ratio: 3 / 2; }
+@media (min-width: 782px) {
+	.tf-tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 15px; padding-bottom: 70px; }
+	.tf-tiles--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); padding-bottom: 80px; }
+	.tf-tiles > :nth-child(4n+2) { margin-top: 80px; }
+	.tf-tiles > :nth-child(4n+3) { margin-top: 40px; }
+	.tf-tiles > :nth-child(4n+4) { margin-top: 120px; }
+	.tf-tiles--3 > :nth-child(n) { margin-top: 0; grid-column-start: auto; }
+	.tf-tiles--3 > :nth-child(3n+2) { margin-top: 60px; }
+	.tf-tiles--3 > :nth-child(3n+3) { margin-top: 30px; }
+	.tf-tiles--3 .tf-fig figure { aspect-ratio: 4 / 3; }
+}
+.tf-duo--one { grid-template-columns: 1fr; margin: 40px 0 8px; }
+.tf-duo--one .tf-fig figure { aspect-ratio: 2 / 1; }
+.tf-steps--page { max-width: 860px; margin-bottom: 8px; }
+.tf-step__c { min-width: 0; }
+.tf-step__c .tf-step__t + .tf-step__t { margin-top: .8em; }
+.tf-fig-one { margin: 32px 0 0; }
+.tf-fig-one .tf-fig figure { aspect-ratio: 3 / 2; }
+.tf-panel { margin-top: 40px; padding: 64px; background: var(--wp--preset--color--night); color: #fff; }
+.tf-panel .tf-form-wrap .sp-newsletter-fallback label, .tf-panel .tf-form-wrap .sp-newsletter-fallback p { color: #cfcfcf; }
+.tf-panel .tf-form-wrap .sp-newsletter-fallback input[type="email"] { background: #2b2b2b; color: #fff; border: 1px solid rgba(255, 255, 255, .4); }
+.tf-panel .tf-form-wrap .sp-newsletter-fallback button[type="submit"] { background: #fff; color: #202020; }
+.tf-panel .tf-form-wrap .sp-newsletter-fallback button[type="submit"]:hover { background: #d9c5c9; }
+.tf-panel .tf-form-wrap .sp-newsletter-fallback :focus-visible { outline: 2px solid #d9c5c9; outline-offset: 2px; }
+@media (max-width: 781px) { .tf-panel { padding: 32px 20px; } }
+.tf-note + .tf-note { margin-top: .4em; }
+.tf-inner .tf-note { max-width: 760px; }

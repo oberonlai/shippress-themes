@@ -25,7 +25,7 @@
 <!-- /wp:html -->
 
 <!-- wp:html -->
-<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_shop_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/#cutting' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_cut' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#prices' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_price' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/contact/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_counter' ) ); ?></a></li></ul></div>
+<div class="tf-fcol"><h2 class="tf-fh"><?php echo esc_html( tanmono_fabrics_t( 'ft_shop_h' ) ); ?></h2><ul class="tf-flist"><li><a href="<?php echo esc_url( home_url( '/cutting/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_cut' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/prices/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_price' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/haberdashery/' ) ); ?>"><?php echo esc_html( tanmono_fabrics_t( 'ft_l_counter' ) ); ?></a></li></ul></div>
 <!-- /wp:html -->
 
 <!-- wp:html -->
