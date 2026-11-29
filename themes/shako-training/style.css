@@ -93,7 +93,7 @@ body { overflow-wrap: break-word; }
 /* ---------- hero: split-photo-left / on-solid-panel / logo-row ---------- */
 .sh-herowrap { padding: 0; }
 .sh-hero { display: grid; grid-template-columns: 58% 42%; min-height: 620px; height: clamp(620px, calc(100vh - 144px - 112px - 56px), 680px); }
-.sh-hero__win { position: relative; background: linear-gradient(135deg, var(--sh-wash-d) 0%, var(--sh-wash) 100%); overflow: clip; }
+.sh-hero__win { position: relative; background: linear-gradient(135deg, var(--sh-wash-d) 40%, var(--sh-wash) 100%); overflow: clip; }
 .sh-hero__win > * { margin: 0; }
 .sh-hero__win img { max-width: none; }
 .sh-scenes { position: absolute; inset: 0 56px 0 0; margin: 0; }
@@ -128,7 +128,7 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-btn--straw .wp-block-button__link:hover { background: #F2E391; color: var(--sh-ink); }
 .sh-btn--line .wp-block-button__link { background: transparent; color: #fff; border: 1px solid #fff; border-radius: 160px; }
 .sh-btn--line .wp-block-button__link:hover { background: rgba(255,255,255,.12); color: #fff; }
-.sh-herofoot { height: 112px; display: grid; grid-template-columns: 58% 42%; background: var(--sh-wash); }
+.sh-herofoot { height: 112px; display: grid; grid-template-columns: 58% 42%; background: var(--sh-wash-d); }
 .sh-herofoot > * { min-width: 0; }
 .sh-herofoot__l { display: flex; align-items: center; padding: 0 28px; box-sizing: border-box; position: relative; }
 .sh-herofoot__r { display: flex; flex-direction: column; justify-content: center; gap: 8px; padding: 0 clamp(20px, 3.4vw, 56px); box-sizing: border-box; }
@@ -138,8 +138,8 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-tl__ticks::before { content: ""; position: absolute; left: 6px; right: 6px; top: 6px; height: 1px; background: var(--sh-pine); opacity: .55; }
 .sh-tick { position: relative; display: flex; flex-direction: column; align-items: center; gap: 8px; font-size: .75rem; font-weight: 600; color: var(--sh-pine-d); line-height: 1.2; white-space: nowrap; }
 .sh-tick i { display: block; width: 12px; height: 12px; border: 2px solid var(--sh-pine); background: var(--sh-wash); box-sizing: border-box; }
-.sh-tick--end i { background: var(--sh-straw); }
-.sh-tick--1 i { background: var(--sh-straw); }
+.sh-tick--end i { background: #E39A4A; border-color: #E39A4A; }
+.sh-tick--1 i { background: #E39A4A; border-color: #E39A4A; }
 .sh-pause__lb { flex: none; font-size: .8125rem; font-weight: 600; color: var(--sh-pine-d); border: 1px solid var(--sh-pine); padding: 3px 12px; cursor: pointer; border-radius: 2px; }
 .sh-pause__in:checked + .sh-tl .sh-pause__lb { background: var(--sh-pine); color: #fff; }
 .sh-pause__in:focus-visible + .sh-tl .sh-pause__lb { outline: 2px solid var(--sh-ink); outline-offset: 2px; }
@@ -187,12 +187,12 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-day__thumb img { width: 160px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 6px; background: var(--sh-wash); }
 .sh-chip { display: inline-block; font-size: .8125rem; font-weight: 600; line-height: 1.4; padding: 2px 10px; border-radius: 2px; background: #D7E8DC; color: var(--sh-ink); }
 .sh-chip a { color: inherit; text-decoration: none; }
-.sh-chip--time { background: var(--sh-wash); border: 1px solid var(--sh-wash-d); }
+.sh-chip--time { background: #F9E3C6; color: var(--sh-ink); border: 1px solid #E39A4A; }
 .sh-chip:has(a[href*="/stories"]) { background: #EFE6C8; }
 .sh-chip:has(a[href*="/employers"]) { background: #F1DCD3; }
 
 /* ---------- figures ---------- */
-.sh-figures { background: linear-gradient(135deg, var(--sh-wash-d) 0%, var(--sh-wash) 100%); }
+.sh-figures { background: linear-gradient(135deg, var(--sh-wash-d) 40%, var(--sh-wash) 100%); }
 .sh-figures__row { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
 .sh-fig > * { margin: 0; }
 .sh-fig { border-top: 2px solid var(--sh-pine); padding-top: 16px; }
@@ -201,7 +201,7 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 .sh-fig__t { font-size: .9375rem; line-height: 1.6; color: var(--sh-muted); margin-top: 12px; }
 
 /* ---------- pickup row ---------- */
-.sh-pickup { background: var(--sh-wash); }
+.sh-pickup { background: var(--sh-wash-d); }
 .sh-pickup__row { display: flex; gap: 20px; overflow-x: auto; scroll-snap-type: x proximity; padding-bottom: 8px; max-width: 1100px; }
 .sh-card { flex: 0 0 max(250px, calc((100% - 60px) / 4)); scroll-snap-align: start; background: #fff; border-radius: 6px; overflow: clip; display: flex; flex-direction: column; }
 .sh-card > * { margin: 0; }
@@ -502,3 +502,6 @@ html.sp-no-motion .sh-scenes .sh-scene--2, html.sp-no-motion .sh-scenes .sh-scen
 :is(:lang(zh), :lang(ja)) .sh-label, :is(:lang(zh), :lang(ja)) .sh-logos__label, :is(:lang(zh), :lang(ja)) .sh-tagline { text-transform: none; letter-spacing: .1em; }
 :is(:lang(zh), :lang(ja)) :is(.sh-card__t, .sh-fig__t, .sh-day__t, .sh-body, .sh-lead) { line-height: 1.85; }
 :lang(ja) :is(h1, h2, h3, p) { word-break: auto-phrase; }
+
+/* redo: news/archive heads reuse the split page head; no extra spacing under it */
+.sh-phead + .sh-intake { margin-top: 0; }
