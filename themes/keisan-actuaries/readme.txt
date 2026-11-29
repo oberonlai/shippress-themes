@@ -40,6 +40,7 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/quiet-room.webp; GPL-2.0-or-later / CC0
 - assets/images/trustees.webp; GPL-2.0-or-later / CC0
 - assets/images/loss-triangle.webp; GPL-2.0-or-later / CC0
+- assets/images/demo/reserve-opinion.webp; GPL-2.0-or-later / CC0 (sample-post copy of loss-triangle.webp)
 - assets/images/long-table-room.webp; GPL-2.0-or-later / CC0
 - assets/images/person-1.webp; GPL-2.0-or-later / CC0
 - assets/images/person-2.webp; GPL-2.0-or-later / CC0
