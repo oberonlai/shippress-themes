@@ -74,16 +74,9 @@
 <p class="kz-fhead"><?php echo esc_html( keisan_actuaries_t( 'f_nl_h' ) ); ?></p>
 <!-- /wp:paragraph -->
 
-<!-- wp:group {"className":"kz-fnl","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-fnl"><?php echo shippress_form_slot( array(
-	'kind'    => 'newsletter',
-	'email'   => 'hello@keisan-actuaries.example',
-	'label'   => keisan_actuaries_t( 'forms_email' ),
-	'submit'  => keisan_actuaries_t( 'forms_subscribe' ),
-	'notice'  => keisan_actuaries_t( 'forms_mail_notice' ),
-	'subject' => keisan_actuaries_t( 'forms_mail_subject' ),
-) ); ?></div>
-<!-- /wp:group --></div>
+<!-- wp:paragraph {"className":"kz-flink"} -->
+<p class="kz-flink"><a href="<?php echo keisan_actuaries_url( '/newsletter/' ); ?>"><?php echo esc_html( keisan_actuaries_t( 'f_nl_link' ) ); ?></a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 

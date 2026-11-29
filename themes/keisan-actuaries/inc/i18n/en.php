@@ -55,6 +55,7 @@ return array(
 	'f_h2' => 'Request',
 	'f_hours' => 'Mon–Fri 09:00–17:30, closed weekends and public holidays',
 	'f_nl_h' => 'Keisan Notes',
+	'f_nl_link' => 'Read the notes and subscribe',
 	'f_notes' => 'Notes',
 	'f_privacy' => 'Privacy',
 	'f_request' => 'Request a brief',
