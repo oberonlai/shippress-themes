@@ -45,6 +45,15 @@ All photographs are generated for this theme and licensed GPL-2.0-or-later with 
 * assets/images/p10-bolt-ends.webp: GPL-2.0-or-later
 * assets/images/p11-buttons.webp: GPL-2.0-or-later
 * assets/images/p12-shop-interior.webp: GPL-2.0-or-later
+* assets/images/p13-pinning-pattern.webp: GPL-2.0-or-later
+* assets/images/p14-thread-drawers.webp: GPL-2.0-or-later
+* assets/images/p15-wrapped-coating.webp: GPL-2.0-or-later
+* assets/images/p16-bolt-end-thursday.webp: GPL-2.0-or-later
+* assets/images/p17-pulled-thread.webp: GPL-2.0-or-later
+* assets/images/p18-shop-front.webp: GPL-2.0-or-later
+* assets/images/demo/p15-wrapped-coating.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p16-bolt-end-thursday.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p17-pulled-thread.webp: GPL-2.0-or-later (copy imported into the Media Library)
 
 == Changelog ==
 = 1.0.0 =
