@@ -14,3 +14,23 @@ Navigation: one top menu of anchors plus a single request button. Fonts: Onest (
 Design notes: `brand.md`, `brand/design-spec.md`, `brand/reference.md`.
 
 License: GPL-2.0-or-later.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/keisan-actuaries/home-desktop.webp" width="640" alt="Keisan Actuaries home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/keisan-actuaries/home-mobile.webp" width="200" alt="Keisan Actuaries home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/keisan-actuaries/about-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/keisan-actuaries/news-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/keisan-actuaries/article-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/keisan-actuaries/category-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/keisan-actuaries/tag-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/keisan-actuaries/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/keisan-actuaries/contact-desktop.webp) · [mobile](https://shots.codotx.com/keisan-actuaries/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/keisan-actuaries/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/keisan-actuaries/ja/home-desktop.webp) · [fr](https://shots.codotx.com/keisan-actuaries/fr/home-desktop.webp) · [de](https://shots.codotx.com/keisan-actuaries/de/home-desktop.webp)
+<!-- screenshots:end -->
