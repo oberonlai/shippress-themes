@@ -51,6 +51,14 @@ All photographs are generated for this theme and licensed GPL-2.0-or-later with 
 * assets/images/p16-bolt-end-thursday.webp: GPL-2.0-or-later
 * assets/images/p17-pulled-thread.webp: GPL-2.0-or-later
 * assets/images/p18-shop-front.webp: GPL-2.0-or-later
+* assets/images/demo/p10-bolt-ends.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p09-cotton-stack.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p08-silk-crepe.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p06-melton-bolts.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p05-blue-stripe.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p04-rose-crepe.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p03-oatmeal-linen.webp: GPL-2.0-or-later (copy imported into the Media Library)
+* assets/images/demo/p02-ash-herringbone.webp: GPL-2.0-or-later (copy imported into the Media Library)
 * assets/images/demo/p15-wrapped-coating.webp: GPL-2.0-or-later (copy imported into the Media Library)
 * assets/images/demo/p16-bolt-end-thursday.webp: GPL-2.0-or-later (copy imported into the Media Library)
 * assets/images/demo/p17-pulled-thread.webp: GPL-2.0-or-later (copy imported into the Media Library)
