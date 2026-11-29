@@ -292,7 +292,7 @@ Demo `screens`: news → journal, newsletter → newsletter, contact → contact
 | `ink` | #2B2F38 | headings on white | stage-a (deep ink, kept dark next to #4C4948) |
 | `navy` | #055F8C | ≈ 5 % / ≈ 3 %: reserve cell, bar button, links, rules under the header, numerals | RT(a) #055f8c |
 | `navy-hover` | #006595 | hover | RT(a) #006595 |
-| `slate` | #3E4656 | ≈ 15 % / ≈ 40 %: hero panel, page heads, close band | row hex (藍鉄) |
+| `slate` | #3E4656 | ≈ 15 % / ≈ 40 %: hero panel, page heads, close band | row hex ("indigo iron") |
 | `slate-deep` | #2C323E | footer, scrim | slate −8 % L |
 | `muted` | #6B707B | labels, captions, bar labels (4.9:1 on white) | derived from text/slate |
 | `signal` | #F1C71D | < 0.5 %: notice-card dot only | RT(a) #f1c71d (rare yellow) |
