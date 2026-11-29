@@ -133,7 +133,7 @@ return array(
 	'rt6_n' => 'Late check-out to 18:00',
 	'rt6_p' => '€24',
 	'rt_h1' => 'Item',
-	'rt_h2' => 'Per night, breakfast included',
+	'rt_h2' => 'Per night',
 	'rt_price' => 'Price',
 	's1_b' => 'Send the roster or a request by email or the form, with the dates, how many rooms and crew, and the pickup times. Use blocks@kumori-layover.example if you are not using the form.',
 	's1_l' => 'The crewing office sends the roster.',
