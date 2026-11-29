@@ -51,12 +51,14 @@ html { scroll-behavior: auto; }
 [id] { scroll-margin-top: 24px; }
 body { overflow-wrap: break-word; }
 :lang(fr) :is(body, h2, h3, p), :lang(de) :is(body, h2, h3, p) { hyphens: auto; }
-:root:lang(zh-TW), :root:lang(zh) { --kz-display: "Onest", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; }
-:root:lang(ja) { --kz-display: "Onest", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif; }
-:root:lang(zh-TW) body, :root:lang(zh) body { font-family: "Public Sans", "PingFang TC", "Microsoft JhengHei", sans-serif; line-height: 1.85; }
-:root:lang(ja) body { font-family: "Public Sans", "Hiragino Sans", "Yu Gothic", sans-serif; line-height: 1.85; }
-:root:lang(zh-TW) :is(h1, h2, h3, .wp-block-button__link), :root:lang(zh) :is(h1, h2, h3, .wp-block-button__link) { font-family: var(--kz-display); }
-:root:lang(ja) :is(h1, h2, h3, .wp-block-button__link) { font-family: var(--kz-display); }
+:root:lang(zh) { --wp--preset--font-family--display: "Onest", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif; --wp--preset--font-family--body: "Public Sans", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif; --kz-display: var(--wp--preset--font-family--display); }
+:root:lang(ja) { --wp--preset--font-family--display: "Onest", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif; --wp--preset--font-family--body: "Public Sans", "Hiragino Sans", "Yu Gothic", system-ui, sans-serif; --kz-display: var(--wp--preset--font-family--display); }
+:root:lang(zh) body, :root:lang(ja) body { line-height: 1.85; }
+:root:lang(zh) :is(h1, h2, h3, .wp-block-button__link), :root:lang(ja) :is(h1, h2, h3, .wp-block-button__link) { font-family: var(--kz-display); }
+:lang(zh) :is(h1, h2, h3), :lang(ja) :is(h1, h2, h3) { line-height: 1.4; word-break: auto-phrase; line-break: strict; text-wrap: balance; }
+:lang(zh) :is(p, li, td), :lang(ja) :is(p, li, td) { line-break: strict; overflow-wrap: anywhere; }
+:root:lang(zh), :root:lang(ja) { --wp--preset--font-size--giant: clamp(2.1rem, 0.9rem + 3.3vw, 3.375rem); --wp--preset--font-size--wedge: clamp(1.9rem, 0.8rem + 3vw, 3.2rem); --wp--preset--font-size--x-large: 1.75rem; --wp--preset--font-size--xx-large: clamp(1.9rem, 1.3rem + 1.4vw, 2.4rem); }
+:lang(de) :is(h1, h2, h3) { overflow-wrap: break-word; }
 .kz-sec { padding: calc(var(--kz-rhythm) * .5) 20px; box-sizing: border-box; }
 .kz-sec > * { max-width: 1120px; margin-inline: auto; }
 .kz-main { display: block; }
