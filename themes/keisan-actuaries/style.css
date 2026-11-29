@@ -57,14 +57,14 @@ body { overflow-wrap: break-word; }
 :root:lang(ja) body { font-family: "Public Sans", "Hiragino Sans", "Yu Gothic", sans-serif; line-height: 1.85; }
 :root:lang(zh-TW) :is(h1, h2, h3, .wp-block-button__link), :root:lang(zh) :is(h1, h2, h3, .wp-block-button__link) { font-family: var(--kz-display); }
 :root:lang(ja) :is(h1, h2, h3, .wp-block-button__link) { font-family: var(--kz-display); }
-.kz-sec { padding: var(--kz-rhythm) 20px; box-sizing: border-box; }
+.kz-sec { padding: calc(var(--kz-rhythm) * .5) 20px; box-sizing: border-box; }
 .kz-sec > * { max-width: 1120px; margin-inline: auto; }
 .kz-main { display: block; }
-.kz-title { font-family: var(--kz-display); font-size: 2.25rem; font-weight: 500; letter-spacing: 2px; line-height: 1.3; margin: 0; }
-.kz-body { font-size: 1rem; line-height: 1.5; margin: 0; }
+.kz-title { font-family: var(--kz-display); font-size: 2.25rem; font-weight: 500; letter-spacing: 2px; line-height: 1.3; margin-block: 0; }
+.kz-body { font-size: 1rem; line-height: 1.5; margin-block: 0; }
 .kz-eyebrow { font-family: var(--kz-display); font-size: .875rem; line-height: 1.5; font-weight: 500; letter-spacing: .04em; color: var(--kz-plum); margin: 0; }
 .kz-lead { font-size: 1.125rem; line-height: 1.69; font-weight: 600; letter-spacing: .2px; margin: 0; }
-.kz-label { font-family: var(--kz-display); font-size: .875rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--kz-plum); margin: 0; }
+.kz-label { font-family: var(--kz-display); font-size: .875rem; font-weight: 500; letter-spacing: .08em; text-transform: uppercase; color: var(--kz-plum); margin-block: 0; }
 
 /* ---------- buttons ---------- */
 .kz-btn .wp-block-button__link, .kz-btn .wp-element-button {
@@ -127,6 +127,8 @@ body { overflow-wrap: break-word; }
 .kz-dots i.is-on { background: var(--kz-plum); }
 
 /* ---------- lede ---------- */
+.kz-lede { padding-top: var(--kz-rhythm); }
+.kz-fees-sec { padding-top: var(--kz-rhythm); }
 .kz-lede__grid { display: grid; grid-template-columns: 5fr 7fr; gap: 64px; align-items: start; }
 .kz-lede__text { display: grid; gap: 20px; }
 
@@ -144,7 +146,6 @@ body { overflow-wrap: break-word; }
 .kz-row__p { margin: 0; font-size: .9375rem; line-height: 1.55; color: #3D3645; max-width: 70ch; }
 
 /* ---------- four facts ---------- */
-.kz-figures { padding-block: calc(var(--kz-rhythm) * .5); }
 .kz-figures .kz-title { margin-bottom: 40px; }
 .kz-figures__row { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 32px; }
 .kz-fig { border-top: 1px solid var(--kz-line); padding-top: 20px; }
@@ -152,7 +153,7 @@ body { overflow-wrap: break-word; }
 .kz-fig__t { margin: 0; font-size: .9375rem; line-height: 1.5; color: var(--kz-muted); }
 
 /* ---------- plum wedge band (nri.com/en Services & Solutions band) ---------- */
-.kz-brief { background: var(--kz-ground); padding-top: var(--kz-rhythm); position: relative; }
+.kz-brief { background: var(--kz-ground); padding-top: calc(var(--kz-rhythm) * .5); position: relative; }
 .kz-brief__head { max-width: 1280px; margin: 0 auto; box-sizing: border-box; padding: 0 20px; display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 64px; align-items: end; position: relative; z-index: 2; }
 .kz-brief__lead { align-self: start; display: grid; gap: 20px; max-width: 480px; padding-bottom: 8px; }
 .kz-brief__fig { position: relative; justify-self: end; width: min(100%, 520px); }
@@ -161,10 +162,10 @@ body { overflow-wrap: break-word; }
 .kz-pills { position: absolute; left: -36px; top: 36px; display: flex; flex-direction: column; gap: 10px; align-items: flex-start; }
 .kz-pill { margin: 0; display: inline-flex; align-items: center; gap: 8px; padding: 7px 16px 7px 8px; border-radius: 999px; background: var(--kz-plum); color: #fff; font-family: var(--kz-display); font-size: .8125rem; line-height: 1.2; font-weight: 600; box-shadow: var(--kz-shadow); }
 .kz-pill__n { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; background: #fff; color: var(--kz-plum); font-size: .75rem; font-weight: 700; }
-.kz-brief__band { position: relative; margin-top: -200px; padding: 280px 20px 96px; box-sizing: border-box; }
+.kz-brief__band { position: relative; margin-top: -260px; padding: calc(min(25vw, 380px) + 50px) 20px 96px; box-sizing: border-box; }
 .kz-brief__bg { position: absolute; inset: 0; background: var(--wp--preset--gradient--wedge); clip-path: polygon(0 min(25vw, 380px), 100% 0, 100% 100%, 0 100%); }
-.kz-brief__in { position: relative; max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 760px); gap: 48px; align-items: end; color: #fff; }
-.kz-parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 14px; font-size: 1rem; line-height: 1.75; color: #fff; max-width: 380px; }
+.kz-brief__in { position: relative; max-width: 1280px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 700px); gap: 48px; align-items: center; color: #fff; }
+.kz-parts { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; font-size: 1rem; line-height: 1.6; color: #fff; max-width: 520px; }
 .kz-parts li { margin: 0; padding: 0 0 0 22px; position: relative; }
 .kz-parts li::before { content: ""; position: absolute; left: 0; top: .72em; width: 8px; height: 8px; border-radius: 50%; background: var(--kz-accent); }
 .kz-parts strong { font-family: var(--kz-display); font-weight: 700; }
@@ -174,7 +175,7 @@ body { overflow-wrap: break-word; }
 
 /* ---------- parallax room band ---------- */
 .kz-room { --sp-par: 10%; min-height: 520px; align-items: flex-end; justify-content: flex-start; padding: 0; box-sizing: border-box; }
-.kz-room .wp-block-cover__inner-container { width: 100%; max-width: 1280px; box-sizing: border-box; padding: 0 20px 48px; }
+.kz-room .wp-block-cover__inner-container { width: 100%; max-width: 1280px; margin-inline: auto; box-sizing: border-box; padding: 0 20px 48px; }
 .kz-room__card { background: #fff; border-radius: 16px; padding: 28px; max-width: 420px; box-sizing: border-box; box-shadow: var(--kz-shadow); }
 .kz-room__card > * { margin: 0; }
 .kz-room__h { font-size: 1.25rem; font-weight: 700; letter-spacing: 0; margin-bottom: 12px !important; }
@@ -183,7 +184,8 @@ body { overflow-wrap: break-word; }
 
 /* ---------- fixed fees ---------- */
 .kz-fees-sec .kz-title { margin-bottom: 16px; }
-.kz-fees-intro { max-width: 70ch; margin-bottom: 32px; }
+.kz-fees-intro { max-width: 70ch; margin-bottom: 32px; margin-inline: auto; }
+.kz-fees-sec .kz-fees-intro { max-width: 1120px; padding-right: 30%; box-sizing: border-box; }
 .kz-fees { margin: 0 auto 40px; max-width: 1120px; }
 .kz-fees table { width: 100%; border-collapse: collapse; table-layout: auto; border: 0; font-size: 1rem; }
 .kz-fees th { text-align: left; font-family: var(--kz-display); font-size: .8125rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--kz-muted); padding: 0 0 12px; border: 0; }
@@ -191,10 +193,9 @@ body { overflow-wrap: break-word; }
 .kz-fees tbody tr:last-child td { border-bottom: 1px solid var(--kz-line); }
 .kz-fees :is(th, td).kz-price { white-space: nowrap; text-align: right; width: 1%; padding-left: 32px; }
 .kz-fees td.kz-price { font-family: var(--kz-display); font-size: 1.25rem; font-weight: 500; color: var(--kz-plum); }
-.kz-fees__btns { margin: 0; }
+.kz-fees__btns { margin-block: 0; }
 
 /* ---------- team: one snap row ---------- */
-.kz-team { padding-bottom: calc(var(--kz-rhythm) * .5); }
 .kz-team .kz-title { margin-bottom: 40px; }
 .kz-team__intro { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 56px; align-items: center; margin-bottom: 48px; }
 .kz-team__photo { margin: 0; }
@@ -207,7 +208,6 @@ body { overflow-wrap: break-word; }
 .kz-person__r { margin: 0; font-size: .875rem; line-height: 1.43; color: var(--kz-muted); }
 
 /* ---------- notes: dated hairline rows ---------- */
-.kz-notes { padding-top: calc(var(--kz-rhythm) * .5); }
 .kz-notes__head { display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 56px; align-items: center; margin-bottom: 32px; }
 .kz-notes__lead { display: grid; gap: 20px; }
 .kz-notes__img { margin: 0; }
@@ -224,7 +224,7 @@ body { overflow-wrap: break-word; }
 .kz-nrow__t a:hover { color: var(--kz-plum); text-decoration: underline; }
 
 /* ---------- aurora request panel (nri.com/en owned-media panel) ---------- */
-.kz-request { padding-top: calc(var(--kz-rhythm) * .5); }
+.kz-request { padding-bottom: var(--kz-rhythm); }
 .kz-aurora { position: relative; max-width: 1120px; margin-inline: auto; border-radius: 24px; overflow: hidden; background: var(--kz-ground); border: 1px solid var(--kz-line); box-sizing: border-box; padding: 56px; isolation: isolate; }
 .kz-aurora__blobs { position: absolute; inset: 0; z-index: -1; pointer-events: none; overflow: hidden; }
 .kz-blob { position: absolute; width: 420px; height: 420px; border-radius: 50%; filter: blur(60px); }
@@ -241,7 +241,7 @@ body { overflow-wrap: break-word; }
 .kz-fcard__img img { width: 100%; aspect-ratio: 400 / 210; object-fit: cover; border-radius: 8px; }
 .kz-fcard__t { font-family: var(--kz-display); font-size: 1.125rem; font-weight: 700; line-height: 1.4; padding: 0 8px; }
 .kz-fcard__d { padding: 4px 8px 8px; font-size: .875rem; color: var(--kz-muted); line-height: 1.5; }
-.kz-nl { max-width: 1120px; margin: 40px auto 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 48px; align-items: center; padding: 0 4px; }
+.kz-nl { max-width: 1120px; margin: 40px auto 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 520px); gap: 48px; align-items: center; }
 .kz-nl__text > * { margin: 0; }
 .kz-nl__t { font-family: var(--kz-display); font-size: 1.25rem; font-weight: 700; line-height: 1.4; margin-bottom: 6px !important; }
 .kz-nl__p { font-size: .9375rem; line-height: 1.55; color: var(--kz-muted); }
@@ -310,7 +310,7 @@ body :is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form) :is(.wpcf7-mai
 }
 @media (max-width: 900px) {
 	.kz-top__in { gap: 16px; }
-	.kz-top__btn { display: none; }
+	.kz-top .kz-top__btn { display: none; }
 	.kz-lede__grid, .kz-team__intro, .kz-notes__head { grid-template-columns: minmax(0, 1fr); gap: 24px; }
 	.kz-figures__row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 	.kz-brief__head { grid-template-columns: minmax(0, 1fr); gap: 40px; }
@@ -340,7 +340,7 @@ body :is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form) :is(.wpcf7-mai
 	.kz-row__p { font-size: .875rem; }
 	.kz-figures__row { gap: 24px; }
 	.kz-fig__n { font-size: 2.5rem; }
-	.kz-brief__band { padding: 220px 20px 64px; margin-top: -160px; }
+	.kz-brief__band { padding: calc(min(25vw, 380px) + 40px) 20px 64px; margin-top: -120px; }
 	.kz-brief__bg { clip-path: polygon(0 min(25vw, 380px), 100% 0, 100% 100%, 0 100%); }
 	.kz-pills { position: static; flex-direction: row; flex-wrap: wrap; margin-top: 14px; }
 	.kz-statement .kz-c { font-size: 1.25rem; }
@@ -352,7 +352,8 @@ body :is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form) :is(.wpcf7-mai
 	.kz-fees thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 	.kz-fees tr { padding: 16px 0; border-top: 1px solid var(--kz-line); }
 	.kz-fees tbody tr:last-child { border-bottom: 1px solid var(--kz-line); }
-	.kz-fees td { padding: 0; border: 0 !important; }
+	.kz-fees td { padding: 0; border: 0 !important; min-height: 0; }
+	.kz-fees-sec .kz-fees-intro { padding-right: 0; }
 	.kz-fees :is(th, td).kz-price { text-align: left; white-space: normal; width: auto; padding: 6px 0 0; }
 	.kz-person { flex-basis: 180px; }
 	.kz-nrow { grid-template-columns: minmax(0, 1fr); gap: 4px; min-height: 0; }
