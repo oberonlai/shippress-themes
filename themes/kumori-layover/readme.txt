@@ -52,3 +52,5 @@ All photographs are generated for this theme and licensed GPL-2.0-or-later with 
 * assets/images/p14-diverted-lobby.webp: GPL-2.0-or-later
 * assets/images/p15-crew-breakfast.webp: GPL-2.0-or-later
 * assets/images/p16-rest-day.webp: GPL-2.0-or-later
+* assets/images/p17-exterior.webp: GPL-2.0-or-later
+* assets/images/p18-kitchenette.webp: GPL-2.0-or-later
