@@ -51,7 +51,7 @@
 
 <!-- wp:group {"className":"kz-brief__band","layout":{"type":"default"}} -->
 <div class="wp-block-group kz-brief__band"><!-- wp:group {"className":"kz-brief__bg","layout":{"type":"default"}} -->
-<div class="wp-block-group kz-brief__bg" aria-hidden="true"></div>
+<div class="wp-block-group kz-brief__bg"></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"kz-brief__in","layout":{"type":"default"}} -->
