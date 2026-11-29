@@ -12,7 +12,7 @@ Keisan Actuaries is an independent actuarial consultancy theme for a single conv
 
 A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See README.md for the design notes, templates and patterns.
 
-Fonts: Onest (headings) and Public Sans (reading text) under the SIL Open Font License 1.1. Traditional Chinese and Japanese texts use Noto Sans TC and Noto Sans JP.
+Fonts: Onest (headings) and Public Sans (reading text) under the SIL Open Font License 1.1. Traditional Chinese and Japanese headings use Noto Sans TC and Noto Sans JP (subset).
 
 == Installation ==
 
