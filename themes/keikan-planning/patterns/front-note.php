@@ -18,7 +18,7 @@
 <h2 class="wp-block-heading kp-h2"><?php echo esc_html( keikan_planning_t( 'note_h2' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"kp-chev"} -->
-<p class="kp-chev"><a href="#note"><span class="kp-chev__t"><?php echo esc_html( keikan_planning_t( 'note_more' ) ); ?></span><span class="kp-chev__c" aria-hidden="true"></span></a></p>
+<p class="kp-chev"><a href="<?php echo keikan_planning_url( '/pre-application-note/' ); ?>"><span class="kp-chev__t"><?php echo esc_html( keikan_planning_t( 'note_more' ) ); ?></span><span class="kp-chev__c" aria-hidden="true"></span></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kp-t3 sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group kp-t3 sp-stagger"><!-- wp:group {"className":"kp-card sp-reveal sp-reveal--up","layout":{"type":"default"}} -->

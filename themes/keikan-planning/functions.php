@@ -65,3 +65,15 @@ function keikan_planning_pattern_categories() {
 	);
 }
 add_action( 'init', 'keikan_planning_pattern_categories' );
+
+/**
+ * Field notes, category and tag archives show six notes per page (a flat card and two boxed cells per row).
+ *
+ * @param WP_Query $query The query.
+ */
+function keikan_planning_archive_size( $query ) {
+	if ( ! is_admin() && $query->is_main_query() && ( $query->is_home() || $query->is_category() || $query->is_tag() ) ) {
+		$query->set( 'posts_per_page', 6 );
+	}
+}
+add_action( 'pre_get_posts', 'keikan_planning_archive_size' );
