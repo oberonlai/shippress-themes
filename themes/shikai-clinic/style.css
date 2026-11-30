@@ -251,7 +251,7 @@ a.sk-pill--white svg { flex: none; }
 .sk-hours td { padding: 14px 4px; border: 0; border-bottom: 1px solid #fff; font: 400 1.125rem/1.3 var(--sk-display); color: var(--sk-night); }
 .sk-hours :is(th, td):first-child { width: 28%; text-align: left; padding-left: 12px; font-size: .8125rem; font-weight: 600; }
 .sk-hours td:first-child .sk-cell-label { display: inline; }
-.sk-hourscard__legend { margin: 0; padding: 10px 12px; font-size: .75rem; line-height: 1.5; color: var(--sk-night); }
+.sk-hourscard__key { margin: 0; padding: 10px 12px; font-size: .75rem; line-height: 1.5; color: var(--sk-night); }
 
 /* ---------- plain templates ---------- */
 .sk-plain { padding-block: 96px; }
@@ -380,3 +380,6 @@ a.sk-pill--white svg { flex: none; }
 @media (min-width: 782px) {
 	.sk-nav .wp-block-navigation__container > .wp-block-navigation-item:last-child { display: none; }
 }
+/* the giant word overlaps the top of a bleed photo: a pale veil keeps its lower third readable */
+.sk-photo--bleed, .sk-photo--who { position: relative; }
+.sk-photo--bleed::before, .sk-photo--who::before { content: ""; position: absolute; z-index: 1; top: 0; left: 0; right: 0; height: 120px; border-radius: inherit; background: linear-gradient(to bottom, rgba(252, 250, 250, .72), rgba(252, 250, 250, 0)); pointer-events: none; }
