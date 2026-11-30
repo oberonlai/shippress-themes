@@ -74,3 +74,6 @@ A letter to your own doctor is included. Itemised receipt for your insurer; the 
 
 ## Pages
 Home · Symptoms · First Visit · Tests & Care · Clinicians · Fees & Hours · Book a First Visit · Access · FAQ · About · Contact · Field Notes (newsletter) · Case Notes (posts). Stage 1 builds Home and the Case Notes list; the inner pages follow in stage 2.
+
+## Inner pages (stage 2, en)
+About, Symptoms, First Visit, Tests & Care, Clinicians, Fees & Hours, Book a First Visit, Access, FAQ, Contact, Field Notes (newsletter), Case Notes (posts page), Privacy, and one post ("Halos on the ring road"). Each opens on a mini case-file head (framed window with a vertical tag, a tilted print on six pages); giant light words over numbered rows run through Symptoms, First Visit, Tests, About, Clinicians, Book and FAQ; the quiet-room parallax band sits on Tests & Care. Fees, hours, people and times match the home page and the footer.

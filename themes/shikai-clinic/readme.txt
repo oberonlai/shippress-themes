@@ -49,6 +49,7 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p15-talking.webp (case note 2); GPL-2.0-or-later / CC0
 - assets/images/p16-sisters.webp (case note 3); GPL-2.0-or-later / CC0
 - assets/images/p17-child-check.webp (footer); GPL-2.0-or-later / CC0
+- assets/images/p18-entrance.webp (access and about); GPL-2.0-or-later / CC0
 - assets/images/demo/post-halos.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
 - assets/images/demo/post-first-visit.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
 - assets/images/demo/post-pressure.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
