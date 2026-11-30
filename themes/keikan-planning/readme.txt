@@ -47,7 +47,9 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p12-rear-extension.webp (case 2); GPL-2.0-or-later / CC0
 - assets/images/p13-warehouse.webp (case 3); GPL-2.0-or-later / CC0
 - assets/images/p14-client-table.webp (how a request runs); GPL-2.0-or-later / CC0
-- assets/images/demo/post-corner.webp, post-rear.webp, post-warehouse.webp (featured images of the sample posts, copies of home photographs); GPL-2.0-or-later / CC0
+- assets/images/demo/post-corner.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-rear.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-warehouse.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
 
 == Copyright ==
 Keikan Planning WordPress Theme, (C) ShipPress
