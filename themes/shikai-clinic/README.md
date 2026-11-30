@@ -9,6 +9,8 @@ Shikai Eye Clinic is the site of an eye clinic on the second floor of 31 Orchard
 - `assets/shippress-forms.css`, `inc/shippress-forms.php`: optional newsletter and contact forms (mailto fallback without plugins).
 - `inc/i18n/<lang>.php`: theme strings; `demo-content.json`: sample content.
 
+Inner pages: demo content includes short real pages for every menu, pill and footer link (Symptoms with #blurred/#dry/#halos/#floaters anchors, First Visit, Clinicians, Fees & Hours, Access, Book, About, Tests & Care, FAQ, Contact, Field Notes, Privacy); stage 2 expands them.
+
 Navigation: one top menu in the hairline bar; the "Book a first visit" item only shows in the mobile menu. Fonts: Figtree (display) and Nunito Sans (text), both OFL-1.1, listed in `theme-meta.json`.
 
 Design notes: `brand.md`, `brand/design-spec.md`, `brand/reference.md`, `brand/reference-tokens.md`.
