@@ -47,11 +47,9 @@
 <div class="wp-block-group sk-window"><!-- wp:group {"className":"sk-window__ph","layout":{"type":"default"}} -->
 <div class="wp-block-group sk-window__ph"><!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"sk-win sk-win--1"} -->
 <figure class="wp-block-image size-large sk-win sk-win--1"><img src="<?php echo shikai_clinic_img( 'p01-slit-lamp.webp' ); ?>" alt="<?php echo shikai_clinic_a( 'alt_p01' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"sk-win sk-win--2"} -->
-<figure class="wp-block-image size-large sk-win sk-win--2"><img src="<?php echo shikai_clinic_img( 'p02-quiet-room.webp' ); ?>" alt="<?php echo shikai_clinic_a( 'alt_p02' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:image {"sizeSlug":"large","linkDestination":"none","className":"sk-win sk-win--3"} -->
-<figure class="wp-block-image size-large sk-win sk-win--3"><img src="<?php echo shikai_clinic_img( 'p03-oct.webp' ); ?>" alt="<?php echo shikai_clinic_a( 'alt_p03' ); ?>"/></figure>
-<!-- /wp:image --></div>
+<!-- /wp:image --><!-- wp:html -->
+<div class="sk-win-cycle" aria-hidden="true"><figure class="sk-win sk-win--2"><img src="<?php echo shikai_clinic_img( 'p02-quiet-room.webp' ); ?>" alt=""/></figure><figure class="sk-win sk-win--3"><img src="<?php echo shikai_clinic_img( 'p03-oct.webp' ); ?>" alt=""/></figure></div>
+<!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"sk-hero__cap"} -->
 <p class="sk-hero__cap"><?php echo esc_html( shikai_clinic_t( 'hero_cap' ) ); ?></p>

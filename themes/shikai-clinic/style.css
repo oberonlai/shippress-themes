@@ -13,7 +13,7 @@ License URI: https://www.gnu.org/licenses/gpl-2.0.html
 Text Domain: shikai-clinic
 */
 
-:root {
+:root, body, .editor-styles-wrapper {
 	--sk-main: var(--wp--preset--color--main);
 	--sk-deep: var(--wp--preset--color--main-deep);
 	--sk-night: var(--wp--preset--color--night);
@@ -116,6 +116,7 @@ a.sk-pill--white:hover, .sk-foot a.sk-pill--white:hover { background: transparen
 .sk-window__ph { position: relative; aspect-ratio: 5 / 7; overflow: hidden; }
 .sk-win { position: absolute; inset: 0; margin: 0; }
 .sk-win img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; }
+.sk-win-cycle { position: absolute; inset: 0; }
 .sk-win--2, .sk-win--3 { opacity: 0; }
 .sk-tag { position: absolute; z-index: 2; top: 28px; right: 28px; display: flex; align-items: center; justify-content: center; width: 28px; height: 96px; margin: 0; background: #fff; color: var(--sk-ink); font: 600 .6875rem/1 var(--sk-display); letter-spacing: .2em; text-transform: uppercase; writing-mode: vertical-rl; }
 .sk-hero__cap { margin: 12px 0 0; font: 500 .75rem/1.4 var(--sk-display); letter-spacing: .12em; text-transform: uppercase; color: var(--sk-grey); }
@@ -283,15 +284,13 @@ a.sk-pill--white svg { flex: none; }
 	html.sp-js:not(.sp-no-motion) .sk-line:nth-of-type(2) > span { animation-delay: .08s; }
 	html.sp-js:not(.sp-no-motion) .sk-line:nth-of-type(3) > span { animation-delay: .16s; }
 	html.sp-js:not(.sp-no-motion) .sk-line:nth-of-type(4) > span { animation-delay: .24s; }
-	html.sp-js:not(.sp-no-motion) .sk-win--1 { animation: sk-w1 12s ease infinite; }
 	html.sp-js:not(.sp-no-motion) .sk-win--2 { animation: sk-w2 12s ease infinite; }
 	html.sp-js:not(.sp-no-motion) .sk-win--3 { animation: sk-w3 12s ease infinite; }
 	html.sp-js:not(.sp-no-motion) .sk-ticks__list li:nth-child(1)::after { animation: sk-t1 12s ease infinite; }
 	html.sp-js:not(.sp-no-motion) .sk-ticks__list li:nth-child(2)::after { animation: sk-t2 12s ease infinite; }
 	html.sp-js:not(.sp-no-motion) .sk-ticks__list li:nth-child(4)::after { animation: sk-t3 12s ease infinite; }
 	@keyframes sk-rise { from { transform: translateY(100%); } to { transform: none; } }
-	@keyframes sk-w1 { 0%, 30% { opacity: 1; } 33.4%, 96.6% { opacity: 0; } 100% { opacity: 1; } }
-	@keyframes sk-w2 { 0%, 30% { opacity: 0; } 33.4%, 63.3% { opacity: 1; } 66.7%, 100% { opacity: 0; } }
+	@keyframes sk-w2 { 0%, 30% { opacity: 0; } 33.4%, 96.6% { opacity: 1; } 100% { opacity: 0; } }
 	@keyframes sk-w3 { 0%, 63.3% { opacity: 0; } 66.7%, 96.6% { opacity: 1; } 100% { opacity: 0; } }
 	@keyframes sk-t1 { 0%, 30% { opacity: 1; } 33.4%, 96.6% { opacity: 0; } 100% { opacity: 1; } }
 	@keyframes sk-t2 { 0%, 30% { opacity: 0; } 33.4%, 63.3% { opacity: 1; } 66.7%, 100% { opacity: 0; } }
