@@ -40,3 +40,12 @@ All photographs are generated for this theme and licensed GPL-2.0-or-later with 
 * assets/images/p05-saloon-table.webp: GPL-2.0-or-later
 * assets/images/p06-rope-cleat.webp: GPL-2.0-or-later
 * assets/images/p07-mugs-rail.webp: GPL-2.0-or-later
+* assets/images/p08-wool-blanket.webp: GPL-2.0-or-later
+* assets/images/p09-rain-window.webp: GPL-2.0-or-later
+* assets/images/p10-boarding.webp: GPL-2.0-or-later
+* assets/images/p11-supper.webp: GPL-2.0-or-later
+* assets/images/p12-leaving.webp: GPL-2.0-or-later
+* assets/images/p13-first-light-tray.webp: GPL-2.0-or-later
+* assets/images/p14-breakfast-deck.webp: GPL-2.0-or-later
+* assets/images/p15-quiet-hours.webp: GPL-2.0-or-later
+* assets/images/p16-night-boats.webp: GPL-2.0-or-later
