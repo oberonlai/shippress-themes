@@ -310,8 +310,9 @@ html.sp-no-motion .kp-still--b, .editor-styles-wrapper .kp-still--b { opacity: 0
 	.kp-cell--cta::after { right: 15px; }
 	.kp-h2, h2 { font-size: clamp(1.75rem, 7vw, 2.25rem); }
 	.kp-row { flex-direction: column; align-items: flex-start; margin-bottom: 32px; }
-	.kp-band { height: 380px; --sp-par: 6%; }
-	.kp-band__cap { left: 24px; right: 24px; width: auto; bottom: 24px; padding: 22px 22px 24px; }
+	.kp-band { height: auto; --sp-par: 6%; overflow: visible; background: transparent; padding-bottom: 8px; }
+	.kp-band__photo { position: relative; inset: auto; height: 300px; overflow: clip; background: var(--kp-pale); }
+	.kp-band__cap { position: relative; left: auto; right: auto; bottom: auto; width: auto; margin: -48px 24px 0; padding: 22px 22px 24px; }
 	.kp-who__row { grid-template-columns: 1fr; gap: 8px; }
 	.kp-bleed { margin-left: 24px; }
 	.kp-case { flex-basis: 85vw; }
@@ -338,4 +339,15 @@ html.sp-no-motion .kp-still--b, .editor-styles-wrapper .kp-still--b { opacity: 0
 .kp-fees thead { border: 0; }
 .kp-fees :is(table, td, th, thead, tbody) { border-left: 0; border-right: 0; }
 @media (max-width: 781px) { .kp-sec .kp-row { margin-bottom: 32px; } .kp-sec .kp-pstrip { margin: 32px 0 48px; } }
+/* hide the back-to-top tab on the first screen (CSS scroll-driven; unsupported browsers keep it visible) */
+@supports (animation-timeline: scroll()) {
+	.kp-top { animation: kp-top-in linear both; animation-timeline: scroll(root block); animation-range: 0 100vh; }
+	@keyframes kp-top-in { from { opacity: 0; pointer-events: none; } to { opacity: 1; pointer-events: auto; } }
+}
+/* case photos: unify the cool grey tone */
+.kp-case__photo img { filter: saturate(.72) brightness(1.02); }
+/* mobile menu button: visible "Menu" word beside the icon */
+@media (max-width: 599px) { .kp-header .wp-block-navigation__responsive-container-open { display: inline-flex; align-items: center; gap: 8px; } }
+.kp-header .wp-block-navigation__responsive-container-open::after { content: "Menu"; font: 500 .75rem/1 var(--kp-display); letter-spacing: .1em; text-transform: uppercase; }
+.kp-header .wp-block-navigation__responsive-container-open:where([aria-expanded="true"])::after { content: none; }
 @media print { .kp-top, .kp-pager { display: none; } }

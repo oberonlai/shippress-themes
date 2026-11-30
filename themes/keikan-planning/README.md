@@ -2,6 +2,8 @@
 
 A ShipPress block theme (type landing) for a fictional independent town planning consultancy. This release ships the English home page; inner pages and other languages follow.
 
+Home fixes in this round: the back-to-top tab stays hidden on the first screen (CSS scroll-driven), case photos share one cooler tone, the mobile header shows a visible Menu word, and the mobile street band shows the photo with the caption below it.
+
 ## Signature
 - Hero: split screen, the headline on white at the left and a documentary photograph bleeding off the right edge with a slow two-still cross-fade, dots and a pause toggle. A three-cell hairline booking strip sits directly under the photo and carries the one request link.
 - Caps label with a trailing 24px sky hairline and a dated divider above every heading.
