@@ -20,3 +20,23 @@ Instrument Sans (headings) and Public Sans (reading), both OFL; zh-TW and ja hea
 Generated documentary photographs, high-key and slightly desaturated, no text or logos.
 
 Reference: https://www.nikken.co.jp/en/ (structure, strip, labels, feature card, palette relationship). No image, text or logo is reused. See `brand.md` and `brand/`.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/keikan-planning/home-desktop.webp" width="640" alt="Keikan Planning home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/keikan-planning/home-mobile.webp" width="200" alt="Keikan Planning home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/keikan-planning/about-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/keikan-planning/news-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/keikan-planning/article-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/keikan-planning/category-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/keikan-planning/tag-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/keikan-planning/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/keikan-planning/contact-desktop.webp) · [mobile](https://shots.codotx.com/keikan-planning/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/keikan-planning/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/keikan-planning/ja/home-desktop.webp) · [fr](https://shots.codotx.com/keikan-planning/fr/home-desktop.webp) · [de](https://shots.codotx.com/keikan-planning/de/home-desktop.webp)
+<!-- screenshots:end -->
