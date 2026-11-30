@@ -3,6 +3,9 @@
 ## Name and place
 Ukifune Hotel ("Ukifune" means a floating boat) is a fictional moored houseboat hotel at Pontoon 4, West Quay, Calder Reach, on the River Aune. Email stay@ukifune-hotel.example for bookings and hello@ukifune-hotel.example for general enquiries. Harbour room 08:00–21:00. Closed 15–28 January for hull maintenance.
 
+## Location
+Pontoon 4, West Quay, Calder Reach, on the River Aune (fictional). 12 minutes on foot along the towpath from Calder Reach station; pay car park on Quay Street, 400 m away.
+
 ## Founded
 2016, when Maren Okafor bought the barge Heron and moored it at the quay. Reedling joined in 2019 and Lantern in 2022.
 

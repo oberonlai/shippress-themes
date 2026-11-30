@@ -33,6 +33,9 @@ Ukifune Hotel, (C) ShipPress, GPL-2.0-or-later. Fraunces and Source Serif 4 are 
 == Images ==
 
 All photographs are generated for this theme and licensed GPL-2.0-or-later with the theme:
+* assets/images/demo/p07-mugs-rail.webp: GPL-2.0-or-later
+* assets/images/demo/p11-supper.webp: GPL-2.0-or-later
+* assets/images/demo/p16-night-boats.webp: GPL-2.0-or-later
 * assets/images/p01-dawn-deck.webp: GPL-2.0-or-later
 * assets/images/p02-heron-cabin.webp: GPL-2.0-or-later
 * assets/images/p03-reedling-bunks.webp: GPL-2.0-or-later

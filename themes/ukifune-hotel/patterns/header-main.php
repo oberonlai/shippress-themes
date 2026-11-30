@@ -10,7 +10,7 @@
 <!-- wp:group {"className":"uk-mast","layout":{"type":"default"}} -->
 <div class="wp-block-group uk-mast"><!-- wp:group {"className":"uk-mast__top","layout":{"type":"default"}} -->
 <div class="wp-block-group uk-mast__top"><!-- wp:html -->
-<p class="uk-mast__langs"><?php echo ukifune_hotel_lang_codes(); ?></p>
+<p class="uk-mast__langs"><span class="uk-l uk-l--en">EN</span> <i>&middot;</i> <span class="uk-l uk-l--zh">ZH</span> <i>&middot;</i> <span class="uk-l uk-l--ja">JA</span> <i>&middot;</i> <span class="uk-l uk-l--fr">FR</span> <i>&middot;</i> <span class="uk-l uk-l--de">DE</span></p>
 <!-- /wp:html -->
 
 <!-- wp:html -->

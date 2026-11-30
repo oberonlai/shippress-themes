@@ -92,7 +92,7 @@ The first screen follows the plan: one full-bleed dawn photograph, the title **b
   - **Box**: 1000 px centred (x 220–1220 at 1440). All rules span exactly this box, not the viewport.
   - **Wordmark row** (y 0–104):
     - The wordmark is centred: the mark at y 22, "UKIFUNE" Fraunces 400 **1.75rem**, ls .32em, ink, y 48–78, and the sub-line at y 86.
-    - Left (x 220, vertically centred at y 56): the language switcher as short codes "EN · 中文 · 日本語 · FR · DE", Source Serif 4 600 .6875rem caps, ls .14em, `#666666`.
+    - Left (x 220, vertically centred at y 56): the language switcher as short codes "EN · ZH · JA · FR · DE", Source Serif 4 600 .6875rem caps, ls .14em, `#666666`.
     - Right (x 1220, right-aligned): "**BOOK** A NIGHT →", where "BOOK" is 600 and "A NIGHT" is 400. Source Serif 4 .75rem caps, ls .16em, ink, linking to /book/. This is CLASKA's light + bold "ONLINE SHOP" pairing.
     - It is a single link, not a second menu.
   - **3 px ink rule** (`#0D0F11`) at y 104–107.
@@ -489,20 +489,20 @@ Notes:
 | `grey` | #666666 | < 1 %: dates, labels, hover text, captions (5.7:1 on white) | RT(a) #666666 |
 | `pale` | #EFEFEF | ≈ 8 % / < 1 %: day-ledger band, chips, table head, flat tile, T3 cover | RT(a) #EFEFEF |
 | `line` | #CCCCCC | table inner rows only | ink at 20 % on white (derived) |
-| `slate` | #5C6B78 | ≈ 6 % / < 1 %: timeline line, time numerals, eyebrows, River Letter band | plan row hex (藍鼠, blue-slate) |
+| `slate` | #5C6B78 | ≈ 6 % / < 1 %: timeline line, time numerals, eyebrows, River Letter band | plan row hex (blue-slate) |
 | `slate-soft` | #6A7885 | T3 cover on the slate band; hover on slate | slate +5 % L |
 | `amber` | #C98B3E | < 0.5 %: the sticker, the 06:00 tick | replaces RT(a)'s single yellow sticker |
 | photographs | — | ≈ 22 % / ≈ 43 % | low-key (§6) |
 
 - **Why**:
   - Everything structural is CLASKA's monochrome: white, near-black ink, #666, #EFEFEF, and black rules.
-  - The row requires blue-slate `#5C6B78` (palette 藍鼠). It takes CLASKA's "secondary grey" role, where colour is needed for the timeline, numerals and one quiet band. Its HSV S is 0.23, so it is not counted as saturated.
+  - The row requires blue-slate `#5C6B78` (palette blue-slate). It takes CLASKA's "secondary grey" role, where colour is needed for the timeline, numerals and one quiet band. Its HSV S is 0.23, so it is not counted as saturated.
   - CLASKA's one yellow sticker becomes a **lamp amber** of the same role and share. It matches the kettle glow in P01. A bright yellow would fight the low-key photos.
   - Not beige, not cream. Not Kumori's navy or slate panel.
 - **First-screen saturated share: target ≤ 8 %, hard cap 15 %** (reference 1.8 %, RT(a)).
 - **Contrast**: ink on white 19:1; grey on white 5.7:1; white on slate 5.6:1; ink on amber 7.3:1; ink on pale 17:1.
 
-### Type (font_direction **serif**: Latin serif + Noto Serif TC / JP 明體)
+### Type (font_direction **serif**: Latin serif + Noto Serif TC / JP  (Mincho-style serif))
 - **Loading**: fonts load only through theme.json `fontFamilies` + `fontFace`, so the editor and the front end match.
   - woff2 files go in `assets/fonts/`, OFL, each listed in theme-meta `fonts[].files` with `licenseFile`; family names in readme.txt.
   - style.css uses `:lang(`, so copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it in functions.php.
@@ -612,7 +612,7 @@ Notes:
 
 ---
 
-## 7. Motion and scroll (sp-scroll; effects picked from stage-a's "捲動手法候選")
+## 7. Motion and scroll (sp-scroll; effects picked from stage-a's "scroll technique candidates")
 Copy `pipeline/assets/sp-scroll/` unchanged to `assets/`.
 - The JS loads in head, not deferred; the CSS is also added as an editor style.
 - Only `sp-*` classes: no scroll listeners, GSAP, AOS, Lenis or jQuery.

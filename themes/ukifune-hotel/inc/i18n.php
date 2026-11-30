@@ -103,24 +103,3 @@ function ukifune_hotel_icon( $name = 'hull', $class = 'uk-hull' ) {
 	}
 	return '';
 }
-
-/**
- * The language codes at the top left of the masthead, the current one in bold. The language follows the sample content.
- *
- * @return string Escaped HTML.
- */
-function ukifune_hotel_lang_codes() {
-	$codes = array(
-		'en'    => 'EN',
-		'zh-TW' => 'ZH',
-		'ja'    => 'JA',
-		'fr'    => 'FR',
-		'de'    => 'DE',
-	);
-	$cur   = ukifune_hotel_lang();
-	$out   = array();
-	foreach ( $codes as $lang => $code ) {
-		$out[] = $lang === $cur ? '<b>' . esc_html( $code ) . '</b>' : '<span>' . esc_html( $code ) . '</span>';
-	}
-	return implode( ' <i>&middot;</i> ', $out );
-}
