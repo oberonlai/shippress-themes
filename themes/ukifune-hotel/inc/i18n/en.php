@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (keys are semantic names). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'a-day-aboard_h1' => 'A Day Aboard',
 	'a-day-aboard_intro' => 'The day runs in one order, from boarding at 16:00 to leaving at 11:00. The hours below are the same hours kept on the home page, on Rates and in the questions.',
@@ -165,6 +165,7 @@ return array(
 	'ct4_v' => '+00 000 000 000',
 	'ct5_l' => 'Berth',
 	'ct5_v' => 'Pontoon 4, West Quay, Calder Reach',
+	'date_fmt' => 'j F Y',
 	'day_btn2' => 'The galley',
 	'day_h' => 'A day aboard',
 	'day_intro' => 'The day runs in one order, from boarding to leaving. The same hours hold on Heron, Reedling and Lantern.',
@@ -407,6 +408,7 @@ return array(
 	'row6_p' => 'You step off by 11:00; late leave until 14:00 is €28. Bags may stay in the harbour room until 17:00.',
 	'row6_pl' => 'On the pontoon',
 	'row6_t' => '11:00',
+	'search_results' => 'Search results for: %s',
 	'stk1' => 'Moored',
 	'stk2' => 'since',
 	'stk3' => '2016',

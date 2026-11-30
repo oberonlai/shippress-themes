@@ -10,7 +10,7 @@ Ukifune Hotel is a moored houseboat hotel at Pontoon 4, West Quay, Calder Reach,
 
 == Description ==
 
-A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See brand.md for the design notes. Fonts: Fraunces (display) and Source Serif 4 (text), under the SIL Open Font License.
+A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See brand.md for the design notes. Fonts: Fraunces (display), Source Serif 4 (text) and Noto Serif TC (Chinese headings), under the SIL Open Font License.
 
 == Installation ==
 
@@ -28,7 +28,7 @@ The River Letter section on the home page and the Newsletter page use the shared
 
 == Copyright ==
 
-Ukifune Hotel, (C) ShipPress, GPL-2.0-or-later. Fraunces and Source Serif 4 are licensed under the SIL Open Font License 1.1 (see assets/fonts). Photographs are generated for this theme.
+Ukifune Hotel, (C) ShipPress, GPL-2.0-or-later. Fraunces, Source Serif 4 and Noto Serif TC are licensed under the SIL Open Font License 1.1 (see assets/fonts). Photographs are generated for this theme.
 
 == Images ==
 
