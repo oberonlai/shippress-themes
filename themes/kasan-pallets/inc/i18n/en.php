@@ -7,7 +7,7 @@ return array(
 	'wm_name' => 'Kasan',
 	'wm_sub' => 'Pallets',
 	'hero_eyebrow' => 'Pallet pooling · Six depots · Since 2011',
-	'hero_h1' => 'Pallets that stay|in circulation.',
+	'hero_h1' => 'Pallets that stay |in circulation.',
 	'hero_lead' => 'We own the pallets and you use them. We issue them to your dock, count them once a month and collect them every Tuesday and Friday.',
 	'alt_p01' => 'Dock lead counts olive-ended pallets beside an open trailer.',
 	'alt_p02' => 'Close-up of wooden pallet block ends painted matt olive green.',
