@@ -1,6 +1,6 @@
 # Keikan Planning
 
-A ShipPress block theme (type landing) for a fictional independent town planning consultancy. This release ships the English home page; inner pages and other languages follow.
+A ShipPress block theme (type landing) for a fictional independent town planning consultancy. This release ships the English site (home plus nine inner pages and one post); other languages follow.
 
 Home fixes in this round: the back-to-top tab stays hidden on the first screen (CSS scroll-driven), case photos share one cooler tone, the mobile header shows a visible Menu word, and the mobile street band shows the photo with the caption below it.
 

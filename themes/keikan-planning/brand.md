@@ -43,5 +43,8 @@ Home (landing), About the practice, The pre-application note, Fees and process, 
 ## Case notes (home and Field notes)
 Corner shop to two flats, Ferris Lane. Rear extension in a conservation area, Orchard Terrace. Warehouse to workshop studios, Dock Road. They describe what a note said and what the client chose; never an approval or a success rate.
 
+## Inner pages
+About the practice (split header, history, four habits, six people rows, hours), The pre-application note (four parts in full, limits, request), Fees and process (fees table, four steps, cancellation, revisions), Field notes (posts page), Request a note (what to send, form slot with email fallback), The Site Read letter (early-access signup with an honest mailto notice), Privacy, Terms, Thanks. One sample post: Reading a corner plot (Ferris Lane), category Site reads.
+
 ## Rules
 No guarantees, no awards, no real media, people or brands. All names, places and prices are fictional.
