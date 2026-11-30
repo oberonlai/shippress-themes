@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_p01' => 'Grey-haired clinician steadies a slit lamp as a man rests his chin.',
 	'alt_p02' => '',
@@ -18,6 +18,7 @@ return array(
 	'alt_p15' => 'Doctor and patient talk face to face across a small round table.',
 	'alt_p16' => 'Two women sit side by side, one resting a hand on the other\'s arm.',
 	'alt_p17' => 'Doctor kneels by a smiling child and holds a small occluder paddle.',
+	'alt_p18' => 'Pale corridor with a frosted glass door, a wooden bench and a leafy plant.',
 	'band_cap' => 'The quiet room: 25 minutes, low light, tea and water, while the drops open your pupils.',
 	'book_email' => 'Email the front desk',
 	'ch1_h' => 'Before the drops',
@@ -33,6 +34,7 @@ return array(
 	'ch4_p' => 'Your doctor examines the front and the back of each eye at the slit lamp, then sits down with you and the images. Questions continue until 11:00. You leave at 11:00. The written result is prepared after you go.',
 	'ch4_t' => '09:50',
 	'contact_email' => 'Email us',
+	'date_fmt' => 'j F Y',
 	'day_fri' => 'Fri',
 	'day_mon' => 'Mon',
 	'day_sat' => 'Sat',
@@ -86,6 +88,9 @@ return array(
 	'hrs_hours' => 'Hours',
 	'hrs_legend' => '○ first visits and follow-ups · △ follow-ups and tests only · – closed',
 	'hrs_morning' => '08:00–12:00',
+	'k5be125ad' => 'Nothing found.',
+	'kd0fbda98' => 'Page not found',
+	'ke9e71c47' => 'The page you are looking for is not here. Start again from the <a href="/">home page</a>.',
 	'ln_h' => 'Field Notes.',
 	'ln_p' => 'Field Notes is four letters a year, written by Rafael Duarte. Each letter holds one case note, one test explained, and the clinic’s closing dates. Questions go to hello@shikai-clinic.example.',
 	'mo_b' => 'How a first visit runs',
@@ -105,6 +110,11 @@ return array(
 	'note1' => 'Booked 08:00 · Dr Ines Halvorsen',
 	'note2' => 'Quiet room 09:20 · drops',
 	'note3' => 'Result by 17:00 tomorrow',
+	'notes_eyebrow' => 'Shikai Eye Clinic · Case notes',
+	'notes_h1' => 'Case Notes',
+	'notes_intro' => 'A case note from this clinic stays inside one visit. It names no patient. It can name the kind of concern, such as glare at night or glaucoma in a family, and it stops at what that morning found.',
+	'notes_p' => 'It does not say that the next person with a similar symptom will leave with the same plan. A clinical result is a different document: that page goes to the patient at 17:00 the next working day, by email or by post. These public notes are edited so the person cannot be identified. If you want a visit after reading one, the booking path is unchanged: visits@shikai-clinic.example, or the phone, +00 000 000 000.',
+	'notes_tag' => 'Notes',
 	'notice_l' => 'Notice',
 	'notice_t' => 'First-visit mornings now include Fridays.',
 	'pe1_n' => 'Dr Ines Halvorsen',
@@ -128,6 +138,7 @@ return array(
 	'ring2_l' => 'Doctors',
 	'ring3_l' => 'People',
 	'safety' => 'Sudden loss of sight, a curtain across your vision, or an eye injury: go to an emergency department today, not to a booked morning.',
+	'search_results' => 'Search results for: %s',
 	'stat_a_l' => 'a first visit takes the whole morning, 08:00–11:00',
 	'stat_a_u' => ' min',
 	'stat_b_l' => 'from the first drop to the last question',
@@ -160,10 +171,4 @@ return array(
 	'who_p2' => 'The people who are not the three doctors still shape the record. Amara Okoye takes the history and the visual fields. Lukas Brenner measures refraction and pressure. Sofia Marchetti makes the OCT scan and the retinal photographs. Rafael Duarte keeps the bookings and writes Field Notes, four letters a year.',
 	'wm_name' => 'SHIKAI',
 	'wm_sub' => 'EYE CLINIC',
-	'notes_eyebrow' => 'Shikai Eye Clinic · Case notes',
-	'notes_h1' => 'Case Notes',
-	'notes_tag' => 'Notes',
-	'notes_intro' => 'A case note from this clinic stays inside one visit. It names no patient. It can name the kind of concern, such as glare at night or glaucoma in a family, and it stops at what that morning found.',
-	'notes_p' => 'It does not say that the next person with a similar symptom will leave with the same plan. A clinical result is a different document: that page goes to the patient at 17:00 the next working day, by email or by post. These public notes are edited so the person cannot be identified. If you want a visit after reading one, the booking path is unchanged: visits@shikai-clinic.example, or the phone, +00 000 000 000.',
-	'alt_p18' => 'Pale corridor with a frosted glass door, a wooden bench and a leafy plant.',
 );
