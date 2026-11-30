@@ -16,3 +16,23 @@ Navigation: one top menu in the hairline bar; the "Book a first visit" item only
 Design notes: `brand.md`, `brand/design-spec.md`, `brand/reference.md`, `brand/reference-tokens.md`.
 
 License: GPL-2.0-or-later.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/shikai-clinic/home-desktop.webp" width="640" alt="Shikai Eye Clinic home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/shikai-clinic/home-mobile.webp" width="200" alt="Shikai Eye Clinic home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/shikai-clinic/about-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/shikai-clinic/news-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/shikai-clinic/article-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/shikai-clinic/category-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/shikai-clinic/tag-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/shikai-clinic/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/shikai-clinic/contact-desktop.webp) · [mobile](https://shots.codotx.com/shikai-clinic/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/shikai-clinic/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/shikai-clinic/ja/home-desktop.webp) · [fr](https://shots.codotx.com/shikai-clinic/fr/home-desktop.webp) · [de](https://shots.codotx.com/shikai-clinic/de/home-desktop.webp)
+<!-- screenshots:end -->
