@@ -160,4 +160,10 @@ return array(
 	'who_p2' => 'The people who are not the three doctors still shape the record. Amara Okoye takes the history and the visual fields. Lukas Brenner measures refraction and pressure. Sofia Marchetti makes the OCT scan and the retinal photographs. Rafael Duarte keeps the bookings and writes Field Notes, four letters a year.',
 	'wm_name' => 'SHIKAI',
 	'wm_sub' => 'EYE CLINIC',
+	'notes_eyebrow' => 'Shikai Eye Clinic · Case notes',
+	'notes_h1' => 'Case Notes',
+	'notes_tag' => 'Notes',
+	'notes_intro' => 'A case note from this clinic stays inside one visit. It names no patient. It can name the kind of concern, such as glare at night or glaucoma in a family, and it stops at what that morning found.',
+	'notes_p' => 'It does not say that the next person with a similar symptom will leave with the same plan. A clinical result is a different document: that page goes to the patient at 17:00 the next working day, by email or by post. These public notes are edited so the person cannot be identified. If you want a visit after reading one, the booking path is unchanged: visits@shikai-clinic.example, or the phone, +00 000 000 000.',
+	'alt_p18' => 'Pale corridor with a frosted glass door, a wooden bench and a leafy plant.',
 );
