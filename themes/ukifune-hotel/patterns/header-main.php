@@ -24,7 +24,7 @@
 </div>
 <!-- /wp:group -->
 
-<!-- wp:navigation {"overlayMenu":"mobile","hasIcon":false,"className":"uk-nav","layout":{"type":"flex","justifyContent":"center"}} /-->
+<!-- wp:navigation {"overlayMenu":"mobile","hasIcon":false,"className":"uk-nav","layout":{"type":"flex","orientation":"horizontal","justifyContent":"space-between"}} /-->
 
 <!-- wp:html -->
 <div class="uk-strip"><div class="uk-strip__items"><p class="uk-strip__item"><em class="uk-strip__lab"><?php echo esc_html( ukifune_hotel_t( 'strip1_l' ) ); ?></em><span class="uk-chip"><?php echo esc_html( ukifune_hotel_t( 'strip1_c' ) ); ?></span><span class="uk-strip__txt"><?php echo esc_html( ukifune_hotel_t( 'strip1_t' ) ); ?></span></p><p class="uk-strip__item"><em class="uk-strip__lab"><?php echo esc_html( ukifune_hotel_t( 'strip2_l' ) ); ?></em><span class="uk-chip"><?php echo esc_html( ukifune_hotel_t( 'strip2_c' ) ); ?></span><span class="uk-strip__txt"><?php echo esc_html( ukifune_hotel_t( 'strip2_t' ) ); ?></span></p><p class="uk-strip__item"><em class="uk-strip__lab"><?php echo esc_html( ukifune_hotel_t( 'strip3_l' ) ); ?></em><span class="uk-chip"><?php echo esc_html( ukifune_hotel_t( 'strip3_c' ) ); ?></span><span class="uk-strip__txt"><?php echo esc_html( ukifune_hotel_t( 'strip3_t' ) ); ?></span></p></div><?php echo ukifune_hotel_icon( 'pager', 'uk-pager' ); ?></div>
