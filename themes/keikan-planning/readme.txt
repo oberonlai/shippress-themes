@@ -1,0 +1,55 @@
+=== Keikan Planning ===
+Contributors: shippress
+Requires at least: 6.6
+Tested up to: 7.1
+Requires PHP: 7.4
+License: GPL-2.0-or-later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+
+Keikan Planning is an independent town planning consultancy founded in 2014 at 14 Calder Street, Westmere. The theme is a single long page for requesting a pre-application note, with pages for the practice, the note, fees, field notes and The Site Read letter. The voice is calm and specific, and the photographs show people reading streets and plans.
+
+== Description ==
+
+A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See README.md for the design notes, templates and patterns.
+
+The front page opens on a split screen: the headline on white at the left, a documentary photograph bleeding off the right edge that slowly cross-fades between two stills, and a three-cell hairline booking strip directly under the photo that carries the one request link. Every heading has a caps label with a trailing sky hairline. A tall flat wisteria-grey card sits beside a hairline-boxed grid, a street photograph drifts in a parallax band, three case cards run past the right edge, and the fees sit in a plain table.
+
+Fonts: Instrument Sans (headings, labels, navigation, prices) and Public Sans (reading text, captions, tables and forms), plus Noto Sans TC and Noto Sans JP subsets for the Traditional Chinese and Japanese texts, all under the SIL Open Font License 1.1.
+
+== Installation ==
+
+1. Download keikan-planning.zip from https://github.com/oberonlai/shippress-themes/releases/download/themes/keikan-planning.zip
+2. In WordPress admin, go to Appearance > Themes > Add New Theme > Upload Theme, choose the zip and click Install Now.
+3. Activate Keikan Planning.
+
+On activation the theme sets itself up as a ready-to-use website (inc/demo-import.php): it creates its pages with their text and images, posts with a category and tags, the menu, and sets the front page and posts page. It never changes or deletes anything you wrote, and running it again creates nothing twice.
+
+Optional forms: the letter signup in the footer uses a small dynamic block. With MailPoet or Mailchimp for WP active, their form is shown. Without a plugin it shows a required email field that opens your mail app with the address; you are not on the list until you send the message.
+
+Scroll effects use the bundled sp-scroll files (assets/sp-scroll.css and assets/sp-scroll.js): a parallax street band, a rise-once reveal and a stagger. They respect prefers-reduced-motion. The hero cross-fade is plain CSS and can be paused with the toggle under the photo.
+
+The practice, its people, places and prices are fictional.
+
+== Photographs ==
+
+All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / CC0.
+
+- assets/images/p01-hero-plan.webp (home hero still 1); GPL-2.0-or-later / CC0
+- assets/images/p02-hero-survey.webp (home hero still 2); GPL-2.0-or-later / CC0
+- assets/images/p03-pavement.webp (practice intro); GPL-2.0-or-later / CC0
+- assets/images/p04-note-open.webp (note card); GPL-2.0-or-later / CC0
+- assets/images/p05-street-wide.webp (parallax street band); GPL-2.0-or-later / CC0
+- assets/images/p06-tape-kerb.webp (note grid, part 01); GPL-2.0-or-later / CC0
+- assets/images/p07-zoning-map.webp (note grid, part 02); GPL-2.0-or-later / CC0
+- assets/images/p08-rear-lane.webp (note grid, part 03); GPL-2.0-or-later / CC0
+- assets/images/p09-tracing.webp (note grid, part 04); GPL-2.0-or-later / CC0
+- assets/images/p11-corner-shop.webp (case 1); GPL-2.0-or-later / CC0
+- assets/images/p12-rear-extension.webp (case 2); GPL-2.0-or-later / CC0
+- assets/images/p13-warehouse.webp (case 3); GPL-2.0-or-later / CC0
+- assets/images/p14-client-table.webp (how a request runs); GPL-2.0-or-later / CC0
+- assets/images/demo/post-corner.webp, post-rear.webp, post-warehouse.webp (featured images of the sample posts, copies of home photographs); GPL-2.0-or-later / CC0
+
+== Copyright ==
+Keikan Planning WordPress Theme, (C) ShipPress
+Keikan Planning is distributed under the terms of the GNU GPL v2 or later.
+Instrument Sans, Public Sans, Noto Sans TC and Noto Sans JP are licensed under the SIL Open Font License 1.1 (assets/fonts/OFL-*.txt).
