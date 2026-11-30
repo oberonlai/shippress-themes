@@ -53,3 +53,9 @@ Guests: up to 12 plus 2 children across 6 cabins on 3 boats. Friday and Saturday
 
 ## Pages
 Home, About, The Boats, A Day Aboard, Galley, Rates, Getting Here, Book a Night, The Crew, FAQ, Contact, The River Letter, Privacy, Journal (3 posts).
+
+## Inner pages (en)
+- About, The Boats, A Day Aboard, Galley, Rates, Book a Night, Getting Here, The Crew, FAQ, Contact and The River Letter each open with a full-bleed parallax photograph strip, then the title with a short intro, in the same composition as the home hero at a smaller scale.
+- The daily routine is the same on every page: boarding 16:00-20:00, galley supper 19:00, quiet hours 22:00-07:00, first light tray 06:00, breakfast on deck 07:30-09:30, leave the boat 11:00.
+- Rates (per night, a cabin for two, breakfast on deck included): Heron EUR 148, Reedling EUR 164, Lantern EUR 228, extra child bed EUR 32, galley supper EUR 38 per person, late leave until 14:00 EUR 28. Friday and Saturday: two nights. Free cancellation until 7 days before arrival.
+- Contact: stay@ukifune-hotel.example for bookings, hello@ukifune-hotel.example for everything else and The River Letter; forms are optional plugin slots with a mail-app fallback.

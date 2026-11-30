@@ -52,3 +52,5 @@ All photographs are generated for this theme and licensed GPL-2.0-or-later with 
 * assets/images/p14-breakfast-deck.webp: GPL-2.0-or-later
 * assets/images/p15-quiet-hours.webp: GPL-2.0-or-later
 * assets/images/p16-night-boats.webp: GPL-2.0-or-later
+* assets/images/p17-harbour-keeper.webp: GPL-2.0-or-later
+* assets/images/p18-harbour-room.webp: GPL-2.0-or-later
