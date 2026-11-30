@@ -49,6 +49,25 @@ body { -webkit-font-smoothing: antialiased; }
 img { max-width: 100%; height: auto; }
 .screen-reader-text { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 :lang(fr) :is(p, h2, h3), :lang(de) :is(p, h2, h3) { hyphens: auto; }
+h1 { hyphens: manual; }
+:root:lang(zh-TW) {
+	--wp--preset--font-family--display: Figtree, "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+	--wp--preset--font-family--body: "Nunito Sans", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+}
+:root:lang(ja) {
+	--wp--preset--font-family--display: Figtree, "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+	--wp--preset--font-family--body: "Nunito Sans", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", "Noto Sans CJK JP", sans-serif;
+}
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; letter-spacing: .04em; line-break: strict; }
+:is(:lang(zh), :lang(ja)) :is(h1, h2, h3, h4) { letter-spacing: .03em; line-height: 1.4; }
+:is(:lang(zh), :lang(ja)) :is(.sk-h1, .sk-h2, .sk-title, .sk-giant, .sk-stat__n, .sk-ring__n, .sk-foot__lead, .sk-step .sk-num, .sk-main--single .wp-block-post-title) { font-weight: 500; }
+:is(:lang(zh), :lang(ja)) :is(em, i, cite) { font-style: normal; }
+:is(:lang(zh), :lang(ja)) :is(.sk-brand__sub, .sk-strip__t) { letter-spacing: .06em; text-transform: none; }
+:is(:lang(zh), :lang(ja)) h1 { font-size: clamp(2.5rem, 1rem + 3.4vw, 3.4rem); }
+:is(:lang(zh), :lang(ja)) .sk-title, :is(:lang(zh), :lang(ja)) .sk-main--single .wp-block-post-title { font-size: clamp(1.9rem, 1rem + 2.6vw, 3.1rem); }
+:is(:lang(zh), :lang(ja)) .sk-giant { font-size: clamp(2.6rem, .4rem + 5.6vw, 5.6rem); line-height: 1.1; letter-spacing: .02em; word-break: keep-all; overflow-wrap: anywhere; }
+:lang(ja) :is(h1, h2, h3, .sk-giant) { word-break: auto-phrase; }
+:lang(fr) .sk-giant, :lang(de) .sk-giant { font-size: clamp(2.6rem, .6rem + 6vw, 6.4rem); hyphens: manual; overflow-wrap: anywhere; }
 
 /* ---------- strip + bar ---------- */
 .sk-header { position: relative; z-index: 6; }

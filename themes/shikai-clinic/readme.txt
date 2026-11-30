@@ -12,7 +12,7 @@ Shikai Eye Clinic is the site of an eye clinic on the second floor of 31 Orchard
 
 A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See README.md for the design notes, templates and patterns.
 
-Fonts: Figtree (headings, labels, pills and figures) and Nunito Sans (reading text, tables and forms), both under the SIL Open Font License 1.1.
+Fonts: Figtree (headings, labels, pills and figures) and Nunito Sans (reading text, tables and forms), plus Noto Sans TC and Noto Sans JP subsets (zh-TW and ja headings), all under the SIL Open Font License 1.1.
 
 == Installation ==
 
