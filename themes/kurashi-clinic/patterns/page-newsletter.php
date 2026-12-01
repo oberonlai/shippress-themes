@@ -1,17 +1,14 @@
 <?php
 /**
- * Title: Page: the Kurashi letter
+ * Title: Page: the Kurashi letter form
  * Slug: kurashi-clinic/page-newsletter
  * Categories: kurashi-clinic
- * Keywords: clinic, newsletter
+ * Keywords: clinic, newsletter, form
  * Viewport Width: 1440
  * Inserter: no
- * Description: A short account of the monthly letter and the newsletter form slot (email field and submit, works without plugins).
+ * Description: The newsletter form slot: an email field and submit that work without plugins (opens the email app, never claims a subscription).
  */
 ?>
-<!-- wp:paragraph -->
-<p><?php echo esc_html( kurashi_clinic_t( 'nl_p' ) ); ?></p>
-<!-- /wp:paragraph -->
 <?php echo shippress_form_slot( array(
 	'kind'    => 'newsletter',
 	'email'   => 'hello@kurashi-clinic.example',
