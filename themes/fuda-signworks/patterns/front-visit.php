@@ -14,7 +14,7 @@
 <div class="wp-block-group fs-word sp-reveal sp-reveal--up"><!-- wp:heading {"level":2,"className":"fs-h2"} -->
 <h2 class="wp-block-heading fs-h2"><?php echo esc_html( fuda_signworks_t( 'visit_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:html -->
-<?php echo fuda_signworks_svg( 'swoosh' ); ?>
+<?php echo fuda_signworks_icon( 'swoosh' ); ?>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"fs-check sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group fs-check sp-reveal sp-reveal--up"><!-- wp:list {"className":"fs-check__list"} -->

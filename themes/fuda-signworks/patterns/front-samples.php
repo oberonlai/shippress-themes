@@ -12,11 +12,11 @@
 <section id="samples" class="wp-block-group alignfull fs-sec fs-samples"><!-- wp:group {"className":"fs-in","layout":{"type":"default"}} -->
 <div class="wp-block-group fs-in"><!-- wp:group {"className":"fs-word sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group fs-word sp-reveal sp-reveal--up"><!-- wp:html -->
-<?php echo fuda_signworks_svg( 'flourish' ); ?>
+<?php echo fuda_signworks_icon( 'flourish' ); ?>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"fs-h2"} -->
 <h2 class="wp-block-heading fs-h2"><?php echo esc_html( fuda_signworks_t( 'samples_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:html -->
-<?php echo fuda_signworks_svg( 'swoosh' ); ?>
+<?php echo fuda_signworks_icon( 'swoosh' ); ?>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"fs-two sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group fs-two sp-stagger"><!-- wp:group {"className":"fs-two__i sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -39,7 +39,7 @@
 <div class="wp-block-group fs-word"><!-- wp:heading {"level":3,"className":"fs-h3 fs-h3--word"} -->
 <h3 class="wp-block-heading fs-h3 fs-h3--word"><?php echo esc_html( fuda_signworks_t( 'samples_card_h' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:html -->
-<?php echo fuda_signworks_svg( 'swoosh' ); ?>
+<?php echo fuda_signworks_icon( 'swoosh' ); ?>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"fs-band__p"} -->
 <p class="fs-band__p"><?php echo esc_html( fuda_signworks_t( 'samples_card' ) ); ?></p>

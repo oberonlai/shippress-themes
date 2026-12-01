@@ -7,8 +7,8 @@
 	var dots = card.querySelectorAll( '.fs-dot' );
 	var pause = card.querySelector( '.fs-pause' );
 	function show( n ) {
-		[].forEach.call( slides, function ( el, i ) { el.classList.toggle( 'is-on', i === n ); } );
-		[].forEach.call( titles, function ( el, i ) { el.classList.toggle( 'is-on', i === n ); } );
+		[].forEach.call( slides, function ( el, i ) { el.classList.toggle( 'is-on', i === n ); if ( i === n ) { el.removeAttribute( 'aria-hidden' ); } else { el.setAttribute( 'aria-hidden', 'true' ); } } );
+		[].forEach.call( titles, function ( el, i ) { el.classList.toggle( 'is-on', i === n ); if ( i === n ) { el.removeAttribute( 'aria-hidden' ); } else { el.setAttribute( 'aria-hidden', 'true' ); } } );
 		[].forEach.call( dots, function ( el, i ) { el.classList.toggle( 'is-on', i === n ); } );
 	}
 	[].forEach.call( dots, function ( d ) {

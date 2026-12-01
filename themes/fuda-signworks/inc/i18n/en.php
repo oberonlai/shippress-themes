@@ -82,7 +82,7 @@ return array(
 	'visit8' => 'Written next-step price you can hold us to after the visit.',
 	'visit_fee_k' => 'Visit fee',
 	'visit_fee' => 'Site survey, half day, up to 3 floors: €480, excluding VAT, credited against fabrication.',
-	'request_h' => 'Request',
+	'request_h' => 'Your request',
 	'request_p' => 'Book one half-day visit before any panel is drawn. We walk the building, then send a plan set, a sample tray and a price.',
 	'request_f1_k' => 'Fee',
 	'request_f1_v' => '€480, up to 3 floors, credited against fabrication',

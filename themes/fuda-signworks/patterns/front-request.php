@@ -16,7 +16,7 @@
 <div class="wp-block-group fs-word"><!-- wp:heading {"level":2,"className":"fs-h2 fs-h2--light"} -->
 <h2 class="wp-block-heading fs-h2 fs-h2--light"><?php echo esc_html( fuda_signworks_t( 'request_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:html -->
-<?php echo fuda_signworks_svg( 'swoosh' ); ?>
+<?php echo fuda_signworks_icon( 'swoosh' ); ?>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"fs-p fs-p--light"} -->
 <p class="fs-p fs-p--light"><?php echo esc_html( fuda_signworks_t( 'request_p' ) ); ?></p>

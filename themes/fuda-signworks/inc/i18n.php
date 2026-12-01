@@ -103,7 +103,7 @@ function fuda_signworks_lines( $key ) {
  * @param string $name Mark name.
  * @return string SVG markup (static, no user input).
  */
-function fuda_signworks_svg( $name ) {
+function fuda_signworks_icon( $name ) {
 	$a = 'fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke" aria-hidden="true" focusable="false"';
 	switch ( $name ) {
 		case 'swoosh':

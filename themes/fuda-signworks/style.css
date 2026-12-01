@@ -58,6 +58,7 @@ img { max-width: 100%; height: auto; }
 .fs-cap { margin: 12px 0 0; font-size: .8125rem; line-height: 1.6; color: var(--fs-main); }
 .fs-textlink { margin: 0; font-size: .9375rem; }
 .fs-textlink a { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.fs-h2, .fs-h3, .fs-h5 { font-family: var(--fs-display); }
 .fs-h1, h1.fs-h1 { margin: 0; font-family: var(--fs-display); font-size: var(--wp--preset--font-size--xx-large); font-weight: 500; line-height: 1.04; letter-spacing: -.02em; }
 .fs-h1--page { padding-block: 40px 20px; }
 .fs-h2 { margin: 0; font-size: 2rem; font-weight: 400; line-height: 1.2; }
@@ -71,8 +72,8 @@ img { max-width: 100%; height: auto; }
 /* header slab (T3) */
 .fs-header-part { position: sticky; top: 10px; z-index: 50; margin: 10px 10px 0; }
 .fs-slab { display: flex; align-items: center; gap: 28px; min-height: 80px; padding: 0 24px; background: rgba(244, 242, 238, .82); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); border: 1px solid rgba(25, 26, 24, .06); border-radius: 4px; }
-.fs-brand { font-family: var(--fs-display); font-size: 1.125rem; font-weight: 600; letter-spacing: -.01em; text-decoration: none; color: var(--fs-ink); margin-right: auto; white-space: nowrap; }
-.fs-nav { font-size: .875rem; gap: 22px; padding-left: 28px; border-left: 1px solid var(--fs-line); min-height: 32px; display: flex; align-items: center; }
+.fs-brand { font-family: var(--fs-display); font-size: 1.125rem; font-weight: 600; letter-spacing: -.01em; text-decoration: none; color: var(--fs-ink); margin-right: auto; padding-right: 28px; border-right: 1px solid var(--fs-line); white-space: nowrap; }
+.fs-nav { font-size: .875rem; gap: 22px; padding-left: 28px; min-height: 32px; display: flex; align-items: center; }
 .fs-nav a { text-decoration: none; color: var(--fs-ink); }
 .fs-nav a:hover { color: var(--fs-teal); }
 .fs-nav .wp-block-navigation__container { gap: 22px; }
@@ -109,13 +110,14 @@ img { max-width: 100%; height: auto; }
 .fs-hero__actions .wp-block-buttons { margin: 0; }
 .fs-card { background: var(--fs-tint); padding: 10px; border-radius: 4px; }
 .fs-fade { position: relative; height: min(520px, 54vh); min-height: 300px; overflow: hidden; border-radius: 2px; background: var(--fs-tint); }
-.fs-fade__i { position: absolute; inset: 0; margin: 0; opacity: 0; animation: fs-fade 18s ease-in-out infinite both; }
-.fs-fade__i:nth-child(1) { animation-delay: -1.2s; }
-.fs-fade__i:nth-child(2) { animation-delay: 4.8s; }
-.fs-fade__i:nth-child(3) { animation-delay: 10.8s; }
+.fs-fade__i { position: absolute; inset: 0; margin: 0; opacity: 0; }
+.fs-fade__i:nth-child(1) { opacity: 1; }
+.fs-fade__i:nth-child(2) { animation: fs-s2 18s ease-in-out infinite both; }
+.fs-fade__i:nth-child(3) { animation: fs-s3 18s ease-in-out infinite both; }
+@keyframes fs-s2 { 0%, 26.7% { opacity: 0; } 33.3%, 66.7% { opacity: 1; } 66.8%, 100% { opacity: 0; } }
+@keyframes fs-s3 { 0%, 60% { opacity: 0; } 66.7%, 93.3% { opacity: 1; } 100% { opacity: 0; } }
 .fs-fade__i img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .fs-fade__i:nth-child(1) img { object-position: 50% 50%; }
-@keyframes fs-fade { 0% { opacity: 0; } 6.67% { opacity: 1; } 33.33% { opacity: 1; } 40% { opacity: 0; } 100% { opacity: 0; } }
 .fs-strip { padding: 14px 6px 6px; }
 .fs-strip__row { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .fs-strip__meta { margin: 0; font-size: .75rem; color: var(--fs-main); }
@@ -132,22 +134,21 @@ img { max-width: 100%; height: auto; }
 .fs-dot:nth-child(3) { animation-delay: 10.8s; }
 @keyframes fs-dot { 0% { background: transparent; } 6.67% { background: var(--fs-ink); } 33.33% { background: var(--fs-ink); } 40% { background: transparent; } 100% { background: transparent; } }
 .fs-strip__titles { display: grid; margin-top: 4px; }
-.fs-strip__t { grid-area: 1 / 1; margin: 0; font-family: var(--fs-display); font-size: 1.1875rem; font-weight: 500; line-height: 1.4; opacity: 0; animation: fs-fade 18s ease-in-out infinite both; }
-.fs-strip__t:nth-child(1) { animation-delay: -1.2s; }
-.fs-strip__t:nth-child(2) { animation-delay: 4.8s; }
-.fs-strip__t:nth-child(3) { animation-delay: 10.8s; }
+.fs-strip__t { grid-area: 1 / 1; margin: 0; font-family: var(--fs-display); font-size: 1.1875rem; font-weight: 500; line-height: 1.4; background: var(--fs-tint); opacity: 1; }
+.fs-strip__t:nth-child(2) { opacity: 0; animation: fs-s2 18s ease-in-out infinite both; }
+.fs-strip__t:nth-child(3) { opacity: 0; animation: fs-s3 18s ease-in-out infinite both; }
 .fs-strip__track { height: 1px; margin-top: 12px; background: var(--fs-line); }
 .fs-strip__track span { display: block; height: 1px; width: 0; background: var(--fs-ink); animation: fs-line 6s linear infinite; }
 @keyframes fs-line { to { width: 100%; } }
-.is-manual :is(.fs-fade__i, .fs-strip__t), html.sp-no-motion :is(.fs-fade__i, .fs-strip__t), .editor-styles-wrapper :is(.fs-fade__i, .fs-strip__t) { animation: none; opacity: 0; }
+.is-manual :is(.fs-fade__i, .fs-strip__t), html.sp-no-motion :is(.fs-fade__i, .fs-strip__t), .editor-styles-wrapper :is(.fs-fade__i, .fs-strip__t) { animation: none !important; opacity: 0; }
 .is-manual :is(.fs-fade__i, .fs-strip__t).is-on, html.sp-no-motion :is(.fs-fade__i, .fs-strip__t).is-on, .editor-styles-wrapper :is(.fs-fade__i, .fs-strip__t).is-on { opacity: 1; }
 .is-manual .fs-dot, html.sp-no-motion .fs-dot, .editor-styles-wrapper .fs-dot { animation: none; }
 .is-manual .fs-dot.is-on, html.sp-no-motion .fs-dot.is-on, .editor-styles-wrapper .fs-dot.is-on { background: var(--fs-ink); }
 .is-manual .fs-strip__track span, html.sp-no-motion .fs-strip__track span, .editor-styles-wrapper .fs-strip__track span { animation: none; width: 100%; }
 @media (prefers-reduced-motion: reduce) {
-	.fs-fade__i, .fs-strip__t, .fs-dot, .fs-strip__track span { animation: none; }
-	.fs-fade__i, .fs-strip__t { opacity: 0; }
-	.fs-fade__i.is-on, .fs-strip__t.is-on { opacity: 1; }
+	.fs-fade__i, .fs-strip__t, .fs-dot, .fs-strip__track span { animation: none !important; }
+	.fs-fade__i, .fs-strip__t { opacity: 0 !important; }
+	.fs-fade__i.is-on, .fs-strip__t.is-on { opacity: 1 !important; }
 	.fs-strip__track span { width: 100%; }
 	.fs-dot.is-on { background: var(--fs-ink); }
 }
@@ -178,9 +179,9 @@ img { max-width: 100%; height: auto; }
 .fs-sites__lead { margin: 20px 0 0; max-width: 46ch; font-size: 1.0625rem; line-height: 1.7; }
 .fs-tiles { display: flex; align-items: flex-start; width: 100%; max-width: none; margin: 40px 0 0; padding: 0; min-height: 0; }
 .fs-tile { position: relative; flex: 0 0 33.3333%; width: 33.3333%; margin: 0; overflow: hidden; color: #fff; }
-.fs-tile--1 { margin-top: 50px; }
-.fs-tile--2 { margin-top: 94px; }
-.fs-tile--3 { margin-top: 0; }
+.fs-tiles > .fs-tile--1 { margin-top: 50px; }
+.fs-tiles > .fs-tile--2 { margin-top: 94px; }
+.fs-tiles > .fs-tile--3 { margin-top: 0; }
 .fs-tile .wp-block-image { margin: 0; }
 .fs-tile img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 0; }
 .fs-tile__scrim { position: absolute; inset: 0; background: linear-gradient(to top, rgba(25, 26, 24, .48) 0, rgba(25, 26, 24, 0) 45%); pointer-events: none; }
@@ -226,7 +227,7 @@ img { max-width: 100%; height: auto; }
 .fs-panel__l .fs-p { margin: 28px 0 0; max-width: 40ch; }
 .fs-fact { display: flex; gap: 24px; margin: 0; padding: 14px 0; border-top: 1px solid rgba(255, 255, 255, .35); font-size: 1rem; }
 .fs-fact:last-of-type { border-bottom: 1px solid rgba(255, 255, 255, .35); }
-.fs-fact__k { flex: 0 0 5.5rem; font-size: .8125rem; opacity: .85; padding-top: 3px; }
+.fs-fact__k { flex: 0 0 5.5rem; font-size: .8125rem; color: rgba(255, 255, 255, .86); padding-top: 3px; }
 .fs-panel__r .wp-block-buttons { margin-top: 28px; }
 
 /* notes */
@@ -290,7 +291,7 @@ img { max-width: 100%; height: auto; }
 	.fs-photo--wide { margin: 32px auto; }
 	.fs-tiles { display: block; margin-top: 28px; }
 	.fs-tile { width: 100%; margin: 0 0 0; }
-	.fs-tile--1, .fs-tile--2, .fs-tile--3 { margin-top: 0; }
+	.fs-tiles > .fs-tile--1, .fs-tiles > .fs-tile--2, .fs-tiles > .fs-tile--3 { margin-top: 0; }
 	.fs-tile img { aspect-ratio: 4 / 3; }
 	.fs-tile__cap { left: 20px; bottom: 24px; right: 60px; }
 	.fs-tile > .fs-arrow { right: 20px; bottom: 28px; }
