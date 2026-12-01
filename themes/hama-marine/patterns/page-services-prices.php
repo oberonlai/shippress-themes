@@ -22,7 +22,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"hm-head__c","layout":{"type":"default"}} -->
 <div class="wp-block-group hm-head__c"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-head__p"} -->
-<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p13-pontoon.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p13' ); ?>"/></figure>
+<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p14-trolley.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p14' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"hm-head__panel","layout":{"type":"default"}} -->

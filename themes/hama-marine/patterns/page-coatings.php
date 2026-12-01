@@ -12,17 +12,17 @@
 <!-- wp:group {"className":"hm-head","tagName":"section","align":"full","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull hm-head"><!-- wp:group {"className":"hm-head__a","layout":{"type":"default"}} -->
 <div class="wp-block-group hm-head__a"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-head__p"} -->
-<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p01-bench.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p01' ); ?>"/></figure>
+<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p12-drawer.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p12' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"hm-head__b","layout":{"type":"default"}} -->
 <div class="wp-block-group hm-head__b"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-head__p"} -->
-<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p03-chart.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p03' ); ?>"/></figure>
+<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p07-brass.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p07' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"hm-head__c","layout":{"type":"default"}} -->
 <div class="wp-block-group hm-head__c"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-head__p"} -->
-<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p13-pontoon.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p13' ); ?>"/></figure>
+<figure class="wp-block-image size-full hm-head__p"><img src="<?php echo hama_marine_img( 'p10-whipped.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p10' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"hm-head__panel","layout":{"type":"default"}} -->
