@@ -18,3 +18,23 @@ Fraunces (headings) and Source Sans 3 (reading), both OFL. Palette: navy #102A56
 Generated low-key documentary photographs at dusk and night, no faces to camera, no text or logos. The hero and night-band photographs are 2000 px wide (the generator tops out near 1280 px, so they are upscaled with light sharpening and grain); the desk photograph is a close-up of hands and a ledger so it no longer echoes the studio lamp photo.
 
 Reference: https://www.mystays.com/ (seam hero, navy ground with white pill cards, docked frosted card). No image, text or logo is reused. See `brand.md` and `brand/`.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/arata-residences/home-desktop.webp" width="640" alt="Arata Residences home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/arata-residences/home-mobile.webp" width="200" alt="Arata Residences home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/arata-residences/about-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/arata-residences/news-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/arata-residences/article-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/arata-residences/category-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/arata-residences/tag-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/arata-residences/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/arata-residences/contact-desktop.webp) · [mobile](https://shots.codotx.com/arata-residences/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/arata-residences/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/arata-residences/ja/home-desktop.webp) · [fr](https://shots.codotx.com/arata-residences/fr/home-desktop.webp) · [de](https://shots.codotx.com/arata-residences/de/home-desktop.webp)
+<!-- screenshots:end -->
