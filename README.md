@@ -151,6 +151,7 @@ Each theme is a complete, standalone WordPress **block theme** (full-site editin
 <tr>
 <td align="center" valign="top" width="33%"><a href="themes/hakuba-dental"><img src="https://shots.codotx.com/hakuba-dental/home-desktop.webp" width="260" alt="Hakuba Dental"></a><br><a href="themes/hakuba-dental">Hakuba Dental</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/hakuji-laboratory"><img src="https://shots.codotx.com/hakuji-laboratory/home-desktop.webp" width="260" alt="Hakuji Laboratory"></a><br><a href="themes/hakuji-laboratory">Hakuji Laboratory</a></td>
+<td align="center" valign="top" width="33%"><a href="themes/hama-marine"><img src="https://shots.codotx.com/hama-marine/home-desktop.webp" width="260" alt="Hama Marine"></a><br><a href="themes/hama-marine">Hama Marine</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/hamono-kaji"><img src="https://shots.codotx.com/hamono-kaji/home-desktop.webp" width="260" alt="Hamono Kaji"></a><br><a href="themes/hamono-kaji">Hamono Kaji</a></td>
 </tr>
 <tr>
