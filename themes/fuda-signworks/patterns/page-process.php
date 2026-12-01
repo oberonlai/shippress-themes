@@ -95,7 +95,7 @@
 <!-- /wp:group --><!-- wp:paragraph {"className":"fs-band__p"} -->
 <p class="fs-band__p"><?php echo esc_html( fuda_signworks_t( 'samples_card' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"fs-textlink"} -->
-<p class="fs-textlink"><a href="#visit"><?php echo esc_html( fuda_signworks_t( 'samples_link' ) ); ?></a></p>
+<p class="fs-textlink"><a href="<?php echo esc_url( home_url( '/#visit' ) ); ?>"><?php echo esc_html( fuda_signworks_t( 'samples_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div></div>
 <!-- /wp:cover -->
