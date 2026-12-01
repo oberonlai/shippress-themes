@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'about_f1_d' => '1994',
 	'about_f1_t' => 'Ada Hama opens the bench on Ropewalk Yard',
@@ -116,6 +116,7 @@ return array(
 	'contact_s3_p1' => 'Counter mail is the shop’s shared door for owners and for yards placing an ordinary order. Ruth Ellery looks after online orders, so a shop order in that box reaches her as well as the bench. Splicing questions are for Joaquín Ferrer. Coating questions are for Nkechi Obi. Hardware matching is with Ada Hama. Delivery days and account terms are with Lars Henning, at the accounts address.',
 	'contact_s3_p2' => 'Samir Haddad has the stock room ready before 07:30 and covers Saturday at the counter. If you need a face rather than a reply, the hours above are when the shutter is open. Tuesday and Thursday mornings are busy until the 10:00 delivery leaves. A Saturday list is a calm way to look at rope beside the old piece.',
 	'contact_subject' => 'Question for the counter',
+	'date_fmt' => 'j F Y',
 	'fact1_d' => '1994',
 	'fact1_t' => 'Ada Hama opens the bench on Ropewalk Yard',
 	'fact2_d' => '07:30',
@@ -228,6 +229,7 @@ return array(
 	'journal_s2_p1' => 'Each entry is a single piece of writing from the shop, not a second price list. Prices, hours and account terms stay on Services & Prices, Visit and Yard Accounts, and they are the same figures there as in the shop. The journal is where we explain the work those figures pay for: a whipped end, a varnish chosen on a test board, a spring list from a yard account.',
 	'journal_s2_p2' => 'Bench Notes, sent on the first Tuesday, is shorter. It only names new rope in stock, what the coatings desk is mixing, and which delivery days are full. For a question about an entry, write to counter@hama-marine.example. For the letter, use notes@hama-marine.example. Ada Hama’s shop has kept a book since 1994. The journal is the part of that book we set out for anyone to read.',
 	'journal_sub' => 'From the counter',
+	'ke31b0250' => 'Nothing here yet. Write to the counter and we will find it.',
 	'm1_s' => 'Three-strand, double-braid, HMPE-core · 6–24 mm · from €3.40 / m',
 	'm1_t' => 'ROPE & LINE',
 	'm2_s' => 'Cleats, shackles, blocks · from €12.50',
@@ -352,6 +354,7 @@ return array(
 	's_rope_4_v' => '€3.40 / m',
 	's_rope_h' => 'Rope & Line',
 	's_rope_more' => 'See all rope ›',
+	'search_results' => 'Search results for: %s',
 	'services-prices_intro' => 'Counter services are priced per job and include the materials named. Rope bought here is cut and whipped free. If a job is not on the list, ask at the counter before we start.',
 	'services-prices_s1_h' => 'Six jobs and their prices',
 	'services-prices_s1_p1' => 'Rope cut to length and whipped, when the rope is bought here, is free. A three-strand eye splice, up to 14 mm, is €18. A double-braid eye splice, up to 12 mm, is €32. Coating tinted and shaken, per tin, is €4. Yard delivery within the basin, per drop, is €12, and that drop is free when it is over €250.',
