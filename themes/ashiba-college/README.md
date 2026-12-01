@@ -18,3 +18,23 @@ Instrument Serif (headings) and Nunito Sans (reading), both OFL. Palette: white,
 Generated high-key documentary photographs, colour-true but muted; no text, logos or posed portraits.
 
 Reference: https://www.takenaka.co.jp/ (photo field with a headline across it, numbered pager with pause, grey notice panels, two-tone dark band). No image, text or logo is reused. See `brand.md` and `brand/`.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/ashiba-college/home-desktop.webp" width="640" alt="Ashiba College home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/ashiba-college/home-mobile.webp" width="200" alt="Ashiba College home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/ashiba-college/about-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/ashiba-college/news-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/ashiba-college/article-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/ashiba-college/category-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/ashiba-college/tag-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/ashiba-college/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/ashiba-college/contact-desktop.webp) · [mobile](https://shots.codotx.com/ashiba-college/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/ashiba-college/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/ashiba-college/ja/home-desktop.webp) · [fr](https://shots.codotx.com/ashiba-college/fr/home-desktop.webp) · [de](https://shots.codotx.com/ashiba-college/de/home-desktop.webp)
+<!-- screenshots:end -->
