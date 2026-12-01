@@ -41,7 +41,11 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"fs-footer__p"} -->
 <p class="fs-footer__p"><a href="mailto:<?php echo esc_attr( fuda_signworks_t( 'f_email' ) ); ?>"><?php echo esc_html( fuda_signworks_t( 'f_email' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"fs-footer__p"} -->
+<p class="fs-footer__p"><a href="<?php echo fuda_signworks_url( '/survey-visit/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_survey' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/sites/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_sites' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/services/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_services' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/team/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_team' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/process/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_process' ) ); ?></a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"fs-footer__p"} -->
 <p class="fs-footer__p"><a href="<?php echo fuda_signworks_url( '/about/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_about' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/notes/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_notes' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/newsletter/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_diary' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/contact/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_contact' ) ); ?></a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"fs-footer__p"} -->
+<p class="fs-footer__p"><a href="<?php echo fuda_signworks_url( '/privacy/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_privacy' ) ); ?></a> · <a href="<?php echo fuda_signworks_url( '/terms/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'nav_terms' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"fs-in fs-footer__bar","layout":{"type":"default"}} -->

@@ -43,7 +43,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:buttons {"className":"fs-sites__more","layout":{"type":"flex","justifyContent":"center"}} -->
 <div class="wp-block-buttons fs-sites__more"><!-- wp:button {"className":"fs-btn fs-btn--arrow fs-btn--sm"} -->
-<div class="wp-block-button fs-btn fs-btn--arrow fs-btn--sm"><a class="wp-block-button__link wp-element-button" href="<?php echo fuda_signworks_url( '/about/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'sites_more' ) ); ?> →</a></div>
+<div class="wp-block-button fs-btn fs-btn--arrow fs-btn--sm"><a class="wp-block-button__link wp-element-button" href="<?php echo fuda_signworks_url( '/sites/' ); ?>"><?php echo esc_html( fuda_signworks_t( 'sites_more' ) ); ?> →</a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></section>
 <!-- /wp:group -->
