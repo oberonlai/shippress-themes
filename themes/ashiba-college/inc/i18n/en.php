@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'ab1_eb' => 'On the tower',
 	'ab1_h' => 'From a timber yard to a tower.',
@@ -153,6 +153,7 @@ return array(
 	'ct_nt_l1' => 'Office Mon–Fri 08:00–17:30',
 	'ct_nt_l2' => 'Ground gate Mon–Sat 07:00–17:30. Closed Sundays and public holidays.',
 	'cta_book' => 'Book a group',
+	'date_fmt' => 'j F Y',
 	'day_eyebrow' => 'Course day',
 	'day_h' => 'Nine hours, two halves.',
 	'day_p1' => 'The day starts at the gate at 07:30 with a kit check: harness, lanyards, helmet, boots. Nobody climbs until an instructor has looked at every buckle and the group has walked the tower together. That walk is also the toolbox talk — what is above us, what is below us, and who brings you down if you stop.',
@@ -222,6 +223,10 @@ return array(
 	'in_lead' => 'Seven people teach and run Ashiba College. Tower instructors and classroom instructors split the day the way the course splits it, morning on the tower and afternoon on the ticket. Roles and courses are listed here without invented personal totals.',
 	'in_r_eb' => 'In the classroom and the office',
 	'in_r_h' => 'Who takes the afternoon, and the phone.',
+	'k5be125ad' => 'Nothing found.',
+	'kd0fbda98' => 'Page not found',
+	'kdd1ba187' => 'News',
+	'kefa92810' => 'That page is not on the yard map. Try the course list, the tickets page or the office.',
 	'letter_h' => 'The intake letter',
 	'letter_p' => 'New course dates and ticket assessment days, first Monday of each month.',
 	'nav_instructors' => 'Instructors',
@@ -347,6 +352,7 @@ return array(
 	'rule3' => 'Harnesses inspected and logged before each use.',
 	'rule4' => 'No climbing in wind above 38 km/h (the day moves indoors).',
 	'rule5' => 'The register is signed by the trainee and the instructor.',
+	'search_results' => 'Search results for: %s',
 	'st1_chip' => 'System Scaffold · 3 days · Oct 2026',
 	'st1_eb' => 'Group story 01',
 	'st1_h' => 'Halden Facades',
