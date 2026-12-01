@@ -49,6 +49,17 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p13-pontoon.webp (home parallax band); GPL-2.0-or-later / CC0
 - assets/images/p14-trolley.webp (home yard accounts); GPL-2.0-or-later / CC0
 - assets/images/p18-varnish.webp (featured image of a sample post); GPL-2.0-or-later / CC0
+- assets/images/p15-eyesplice.webp (rope and services pages); GPL-2.0-or-later / CC0
+- assets/images/p16-shopfront.webp (about, visit and contact pages); GPL-2.0-or-later / CC0
+- assets/images/p17-stockroom.webp (hardware head and team page); GPL-2.0-or-later / CC0
+- assets/images/demo/p02-bench2.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p05-ropewall.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p06-coatings.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p07-brass.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p10-whipped.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p12-drawer.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p15-eyesplice.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/p18-varnish.webp (sample product image, copy of a theme photograph); GPL-2.0-or-later / CC0
 - assets/images/demo/post-whipping.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
 - assets/images/demo/post-varnish.webp (featured image of a sample post, copy of a photograph); GPL-2.0-or-later / CC0
 - assets/images/demo/post-yard.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
