@@ -45,25 +45,29 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"ac-sec ac-isec","tagName":"section","align":"full","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull ac-sec ac-isec"><!-- wp:group {"className":"ac-in ac-split ac-split--solo","layout":{"type":"default"}} -->
-<div class="wp-block-group ac-in ac-split ac-split--solo"><!-- wp:group {"className":"ac-split__t sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull ac-sec ac-isec"><!-- wp:group {"className":"ac-in ac-split ac-split--half","layout":{"type":"default"}} -->
+<div class="wp-block-group ac-in ac-split ac-split--half"><!-- wp:group {"className":"ac-split__t sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ac-split__t sp-reveal sp-reveal--up"><!-- wp:heading {"level":2,"className":"ac-h2"} -->
 <h2 class="wp-block-heading ac-h2"><?php echo esc_html( ashiba_college_t( 'nl2_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ac-p"} -->
 <p class="ac-p"><?php echo esc_html( ashiba_college_t( 'nl2_p1' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"ac-p"} -->
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:group {"className":"ac-split__m ac-card2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group ac-split__m ac-card2 sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ac-p"} -->
 <p class="ac-p"><?php echo esc_html( ashiba_college_t( 'nl2_p2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"ac-sec ac-isec ac-isec--panel","tagName":"section","align":"full","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull ac-sec ac-isec ac-isec--panel"><!-- wp:group {"className":"ac-in ac-split ac-split--solo","layout":{"type":"default"}} -->
-<div class="wp-block-group ac-in ac-split ac-split--solo"><!-- wp:group {"className":"ac-split__t sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull ac-sec ac-isec ac-isec--panel"><!-- wp:group {"className":"ac-in ac-split ac-split--half","layout":{"type":"default"}} -->
+<div class="wp-block-group ac-in ac-split ac-split--half"><!-- wp:group {"className":"ac-split__t sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ac-split__t sp-reveal sp-reveal--up"><!-- wp:heading {"level":2,"className":"ac-h2"} -->
 <h2 class="wp-block-heading ac-h2"><?php echo esc_html( ashiba_college_t( 'nl3_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ac-p"} -->
 <p class="ac-p"><?php echo esc_html( ashiba_college_t( 'nl3_p1' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"ac-p"} -->
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:group {"className":"ac-split__m ac-card2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group ac-split__m ac-card2 sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ac-p"} -->
 <p class="ac-p"><?php echo esc_html( ashiba_college_t( 'nl3_p2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>

@@ -19,6 +19,8 @@
 <!-- wp:group {"className":"ac-listrow","layout":{"type":"default"}} -->
 <div class="wp-block-group ac-listrow"><!-- wp:post-date {"className":"ac-date"} /-->
 
+<!-- wp:post-terms {"term":"category","className":"ac-row__chip"} /-->
+
 <!-- wp:post-title {"isLink":true,"level":3,"className":"ac-h5"} /--></div>
 <!-- /wp:group -->
 <!-- /wp:post-template -->
