@@ -59,5 +59,5 @@ Next group intake: System Scaffold Erect & Dismantle, 3 days, starts Monday 11 J
 ## Group stories (fictional firms)
 Halden Facades, 10 fitters, System Scaffold Erect & Dismantle, 3 days, October 2026. Northgate parks team, 6 staff, Awareness plus Mobile Tower, 2 days, September 2026. Brightwater Roofing apprentices, 12 apprentices, Tube & Fitting Basic, 5 days split over two weeks, June 2026.
 
-## Pages (stage 2; the home page and the news list exist first)
+## Pages
 Home; Courses; Course day; Training ground; Group bookings; Tickets and renewals; Instructors; Group stories; About; Contact; Newsletter; News with one post (Ticket assessment dates for December and January). Prices, hours, group size and ticket figures above are the same on every page and in all five languages.

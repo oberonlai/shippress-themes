@@ -1,6 +1,6 @@
 # Ashiba College
 
-A ShipPress block theme (type education) for a fictional scaffolding and working-at-height training centre. The English home page and a first set of inner pages (Courses, Course day, Training ground, Group bookings, Tickets, About, Contact, Newsletter) ship in the demo content, and the main menu links to them; richer inner pages and other languages follow.
+A ShipPress block theme (type education) for a fictional scaffolding and working-at-height training centre. The English home page and eleven designed inner pages (Courses, Course day, Training ground, Group bookings, Tickets, Instructors, Group stories, About, Contact, Newsletter, News) with one sample post ship in the demo content; the main menu links to seven of them and the footer to the rest. Inner pages use the `page-wide` template and the `inner-*` patterns.
 
 ## Signature
 - Hero: two documentary photographs split on a diagonal (seam from 46% at the bottom to 60% at the top), 550px tall, flush to both edges with no gap. A giant Instrument Serif headline lies across the seam on both lines. Bottom-right, a white hour pager (07:30 to 16:30) with an underlined active hour and a pause disc; bottom-left a caption with a round arrow. A stats row sits under the photos.

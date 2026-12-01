@@ -28,6 +28,8 @@ Optional forms: the intake letter uses a small dynamic block. With MailPoet or M
 
 Scroll effects use the bundled sp-scroll files (assets/sp-scroll.css and assets/sp-scroll.js): parallax on the hero photographs and the standards band, a rise-once reveal with stagger and counting figures. assets/ashiba.js only pauses the hero's hour pager on click. Everything respects prefers-reduced-motion.
 
+Inner pages (patterns inner-*, used with the "Inner page" template): Courses, Course day, Training ground and About open on a two-photo diagonal head with the title across the seam; Courses, Training ground, Group bookings, Tickets and Contact carry grey notice panels; Course day, About, Instructors, Group bookings and Group stories use the two-tone dark band. Courses has the eight-row price list (full width from 782px, stacked below it); Course day and Training ground use a parallax photo band. Contact and Group bookings use the form slot with a mailto fallback; Newsletter has its own page with a required email field that opens your mail app when no form plugin is active.
+
 The college, its people, places and prices are fictional.
 
 == Photographs ==
@@ -47,6 +49,10 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-11-assessment.webp (instructor row 3); GPL-2.0-or-later / CC0
 - assets/images/img-12-hall.webp (standards band (parallax)); GPL-2.0-or-later / CC0
 - assets/images/img-13-van-gate.webp (book a group); GPL-2.0-or-later / CC0
+- assets/images/img-14-kit-room.webp (training ground head, instructor row, contact); GPL-2.0-or-later / CC0
+- assets/images/img-15-coupler.webp (about head, instructor row); GPL-2.0-or-later / CC0
+- assets/images/img-16-facade-inspection.webp (courses, group bookings, group stories); GPL-2.0-or-later / CC0
+- assets/images/img-17-empty-classroom.webp (about head, training ground, newsletter); GPL-2.0-or-later / CC0
 - assets/images/demo/post-ticket-assessment.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 
 == Copyright ==
