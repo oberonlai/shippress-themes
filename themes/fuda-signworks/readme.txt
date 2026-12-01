@@ -52,7 +52,9 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p16.webp (about and team); GPL-2.0-or-later / CC0
 - assets/images/p17.webp (services and process); GPL-2.0-or-later / CC0
 - assets/images/p18.webp (tactile sign, note 3); GPL-2.0-or-later / CC0
-- assets/images/demo/post-corridor.webp, post-tray.webp, post-tactile.webp (featured images of the sample posts, copies of photographs above); GPL-2.0-or-later / CC0
+- assets/images/demo/post-corridor.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
+- assets/images/demo/post-tray.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
+- assets/images/demo/post-tactile.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 
 == Copyright ==
 
