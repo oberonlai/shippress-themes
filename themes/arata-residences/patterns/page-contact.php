@@ -11,11 +11,9 @@
 ?>
 <?php
 ob_start(); ?>
-<!-- wp:buttons -->
-<div class="wp-block-buttons"><!-- wp:button {"className":"ar-btn ar-btn--amber"} -->
+<div class="wp-block-buttons">
 <div class="wp-block-button ar-btn ar-btn--amber"><a class="wp-block-button__link wp-element-button" href="mailto:<?php echo esc_attr( arata_residences_t( 'f_email' ) ); ?>?subject=<?php echo rawurlencode( arata_residences_t( 'pg_contact_subject' ) ); ?>"><?php echo esc_html( arata_residences_t( 'pg_contact_mail' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
+</div>
 <?php
 $fallback = ob_get_clean();
 ?>
