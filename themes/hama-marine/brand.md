@@ -1,6 +1,8 @@
 # Hama Marine: brand
 
 ## Name and place
+Location: Ropewalk Yard 3, East Basin, Port Calloway.
+
 **Hama Marine**, an independent boat chandlery. "Hama" is a word for the shore, and it is also the founder's family name; the wordmark stays Latin ("HAMA MARINE", sub-line "CHANDLERY · EST. 1994") on every page. Ropewalk Yard 3, East Basin, Port Calloway (fictional, international-neutral harbour town). 6 minutes on foot from the Harbour Gate bus stop; 8 customer parking bays in the yard; hand trolleys to the pontoons are free and returned by closing. Emails: counter@hama-marine.example (counter, orders), accounts@hama-marine.example (yard accounts), notes@hama-marine.example (Bench Notes).
 
 ## Founded

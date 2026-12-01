@@ -49,7 +49,9 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p13-pontoon.webp (home parallax band); GPL-2.0-or-later / CC0
 - assets/images/p14-trolley.webp (home yard accounts); GPL-2.0-or-later / CC0
 - assets/images/p18-varnish.webp (featured image of a sample post); GPL-2.0-or-later / CC0
-- assets/images/demo/post-whipping.webp, post-varnish.webp, post-yard.webp (featured images of the sample posts, copies of photographs); GPL-2.0-or-later / CC0
+- assets/images/demo/post-whipping.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-varnish.webp (featured image of a sample post, copy of a photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-yard.webp (featured image of a sample post, copy of a home photograph); GPL-2.0-or-later / CC0
 
 == Copyright ==
 Hama Marine WordPress Theme, (C) ShipPress

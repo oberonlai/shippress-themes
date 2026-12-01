@@ -2,7 +2,6 @@
 /** en strings of the theme's patterns (semantic keys). */
 return array(
 	'alt_p01' => 'Rope coils, brass fittings and varnish tins set on a worn wooden bench',
-	'alt_p02' => 'Opened varnish tins, a stir stick and test wood strips on the bench',
 	'alt_p03' => 'A paper nautical chart on the bench with brass dividers and a bronze shackle',
 	'alt_p04' => 'Ada and a yard owner compare a bronze cleat against a pencil drawing',
 	'alt_p05' => 'White, tan and sea-green rope coils hanging in rows on wooden pegs',

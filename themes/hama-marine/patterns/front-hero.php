@@ -13,9 +13,9 @@
 <div class="wp-block-group hm-hero__a"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-hero__p1"} -->
 <figure class="wp-block-image size-full hm-hero__p1"><img src="<?php echo hama_marine_img( 'p01-bench.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p01' ); ?>"/></figure>
 <!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-hero__p2"} -->
-<figure class="wp-block-image size-full hm-hero__p2"><img src="<?php echo hama_marine_img( 'p02-bench2.webp' ); ?>" alt="<?php echo hama_marine_a( 'alt_p02' ); ?>"/></figure>
-<!-- /wp:image --></div>
+<!-- wp:html -->
+<figure class="hm-hero__p2" aria-hidden="true"><img src="<?php echo hama_marine_img( 'p02-bench2.webp' ); ?>" alt=""/></figure>
+<!-- /wp:html --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"hm-hero__b sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group hm-hero__b sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"hm-hero__p3"} -->
