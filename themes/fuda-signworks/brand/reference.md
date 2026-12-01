@@ -1,5 +1,5 @@
 # Reference (draft; "applied" column filled at stage 2)
-Reference: https://www.nomurakougei.co.jp/en/ (Nomura Co., Ltd., interior and display fabrication; restrained photography of entrances and corridors, grey-teal haze). Chosen because nikken.co.jp, the row's original reference, was already used by keikan-planning and ref-check would reject it.
+Reference: https://www.nomurakougei.co.jp/en/ (Nomura Co., Ltd., interior and display fabrication; restrained photography of entrances and corridors, grey-teal haze).
 | # | Signature candidate | Source | Our applied form |
 |---|---|---|---|
 | T1 | Three abutting 1:1 photo tiles flush to both viewport edges at stepped vertical offsets, caption bottom-left + arrow bottom-right | Achievements, ref/scroll-nomura-s2700.png | "Sites we sign" three tiles: hospital, school, retail yard |
