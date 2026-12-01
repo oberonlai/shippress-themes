@@ -19,6 +19,6 @@
 <section class="wp-block-group alignfull kc-prose"><!-- wp:group {"className":"kc-prose__in","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-prose__in"><!-- wp:paragraph -->
 <p><?php echo esc_html( kurashi_clinic_t( 'nf_p' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:search {"label":"Search","buttonText":"Search"} /--></div>
+<!-- /wp:paragraph --><!-- wp:search {"label":"<?php echo esc_attr( kurashi_clinic_t( 'a13348442' ) ); ?>","buttonText":"<?php echo esc_attr( kurashi_clinic_t( 'a13348442' ) ); ?>"} /--></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
