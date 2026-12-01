@@ -1,6 +1,6 @@
 # Kurashi Clinic — brand brief
 
-Design plan row: b44-4 (neighbourhood occupational therapy clinic, type health). Stage one: the home page in English. Inner pages and the other languages follow. All names, places, people and figures are fictional. The copy never promises a cure or an outcome.
+Design plan row: b44-4 (neighbourhood occupational therapy clinic, type health). The home page and eleven inner pages are written in English; the other languages follow. All names, places, people and figures are fictional. The copy never promises a cure or an outcome.
 
 ## Concept
 - **Name:** Kurashi Clinic, a neighbourhood occupational therapy clinic. The clinic practises ordinary tasks — pouring, dressing, stairs, the desk — until they are ordinary again.
@@ -45,3 +45,13 @@ Slate #3A4A55, ink #0B0E10, white #FFFFFF, pale ground #EEF0F1, text #333333, se
 
 ## Type
 Onest (300–600) for headings and navigation, Public Sans for reading; Noto Sans TC / Noto Sans JP for Chinese and Japanese. Largest size 4.5rem.
+
+## Inner pages
+- Rooms: the seven rooms, each with what is in it, what it rehearses and who uses it most; how a room is reset; the Saturday hand clinic. Split head with today's rooms box, framed tiles on a blurred ground.
+- Who we see: five groups, signs of a referral, typical number of sessions; self-referral is welcome.
+- First visit: four timed passages (0–15 Talk, 15–35 Watch, 35–50 Try, 50–60 Agree), what to bring as four framed tiles, after the visit, access.
+- Fees: the seven-row price table (EUR, tax included), what is included, payment, cancellation (free up to 24 hours, later EUR 30), home visits within 8 km.
+- Therapists: eight named people as rows with role, rooms led, days in the clinic.
+- Stories: four fictional first-name accounts, with the line that everyone's progress is different and these are their words, not a promise.
+- About: founded in 2014 by Mira Castell in a former bakery on Lantern Row; why the rooms look like a home; how the daily routine of a session works.
+- Book a first visit, Contact, The Kurashi letter (first Tuesday of each month, 07:30) and Privacy (health records kept 8 years, never shared without consent). One post: "The stair room gets a bus step".
