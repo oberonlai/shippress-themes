@@ -54,7 +54,10 @@ A daily routine: the counter opens at 07:30 with yard orders already pulled from
 Monday–Friday 07:30–17:30; Saturday 08:00–15:00; Sunday (April–October) 09:00–12:00; Sunday (November–March) closed. Yard deliveries Tuesday and Thursday, 10:00–14:00, within East and West Basin.
 
 ## Pages
-Home, About, Rope & Line, Coatings, Hardware, Yard Accounts, Services & Prices, Visit, The Counter Team, FAQ, Contact, Bench Notes (newsletter), Journal, Privacy; Shop, product, cart, checkout and account via WooCommerce (stage 2).
+- Home: three-pane hero, spec mosaic, the bench, shelves, parallax band, price list, yard account rows, journal rows, Bench Notes.
+- About, Rope & Line, Coatings, Hardware, Yard Accounts, Services & Prices, Visit: a 360 px three-pane photo head with the teal title panel across the seam; Rope & Line, Coatings and Hardware add the mixed-size mosaic and a price spec list; About and Visit carry a full-width parallax photograph; all but About and the team page end on the cell bar.
+- The Counter Team: seven ruled rows, photographs for four people. FAQ: ten questions as disclosure blocks. Contact: address, hours, contact form slot with an email-button fallback. Bench Notes: standalone newsletter page with an email form slot (no plugin: opens the email app, not yet subscribed). Privacy: plain text.
+- Journal: mosaic of the latest entries plus rows. Shop, product, cart, checkout and account via WooCommerce; without it the Shop page lists the same eight products as text.
 
 ## Stories (3 sample posts)
 1. "Why we still whip every rope end by hand", On the bench, tags rope and splicing.
