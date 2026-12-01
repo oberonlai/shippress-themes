@@ -47,6 +47,9 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-11-locker.webp (crew story 2); GPL-2.0-or-later / CC0
 - assets/images/img-12-vans.webp (crew story 3); GPL-2.0-or-later / CC0
 - assets/images/img-17-daysleeper.webp (day-sleeper room (sample post)); GPL-2.0-or-later / CC0
+- assets/images/img-13-boot-room.webp (boot and drying room); GPL-2.0-or-later / CC0
+- assets/images/img-15-yard.webp (van yard at dusk); GPL-2.0-or-later / CC0
+- assets/images/img-16-exterior.webp (hotel exterior at blue hour); GPL-2.0-or-later / CC0
 - assets/images/demo/post-day-sleeper.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 - assets/images/demo/post-boot-room.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 - assets/images/demo/post-letter.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0

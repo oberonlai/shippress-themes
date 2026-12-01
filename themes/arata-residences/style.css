@@ -264,3 +264,65 @@ img { max-width: 100%; height: auto; }
 @media (max-width: 781px) { .ar-band.sp-parallax, .ar-seam__main.sp-parallax { --sp-par: 6%; } }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 .ar-seam img { filter: saturate(.82); }
+
+/* ---------- inner pages ---------- */
+.ar-pagehead__lede { max-width: 720px; margin: 18px 0 0; font-size: 1.125rem; line-height: 1.55; }
+.ar-seam--page { height: clamp(320px, 46vh, 480px); }
+.ar-block { padding: 80px 0; }
+.ar-block--white { background: #fff; }
+.ar-block--pale { background: var(--ar-pale); }
+.ar-after-band { padding-top: 136px; }
+.ar-split { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: 64px; align-items: start; }
+.ar-split--rev { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); }
+.ar-split--rev .ar-split__media { order: 2; }
+.ar-split--sticky .ar-split__media { position: sticky; top: 120px; }
+.ar-split__text .ar-h2 { margin: 0 0 16px; }
+.ar-split__text .ar-h2:not(:first-child) { margin-top: 40px; }
+.ar-split__text .wp-block-buttons { margin-top: 28px; }
+.ar-split__text .ar-prose, .ar-trow__b .ar-prose { margin: 0 0 16px; }
+.ar-split__text .ar-h3 { margin: 28px 0 10px; }
+.ar-split__text ul { margin: 0 0 16px; padding-left: 1.2em; line-height: 1.6; }
+.ar-trow { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 64px; align-items: start; }
+.ar-trow__h .ar-h2 { margin: 0; }
+.ar-trow__b .wp-block-buttons { margin-top: 24px; }
+.ar-cards--4 { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
+.ar-card--plain { padding-top: 32px; }
+.ar-card--plain .ar-pill { margin-top: 0; }
+.ar-card__price { margin: 14px 20px 0; font-family: var(--ar-display); font-size: 1.5rem; font-weight: 500; line-height: 1.15; color: var(--ar-navy); }
+.ar-card--plain .ar-card__copy { font-size: 1rem; }
+.ar-row__r { margin: 0; font-size: .9375rem; color: var(--ar-slate); text-align: right; }
+.ar-split--rowsfirst .ar-split__text { order: -1; }
+.ar-faq .ar-h2 { margin: 0 0 32px; }
+.ar-faq__item { padding: 24px 0; border-top: 1px solid var(--ar-rule); display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: 48px; }
+.ar-faq__item .ar-h3 { margin: 0; }
+.ar-faq__item .ar-prose { margin: 0 0 14px; }
+.ar-formwrap { max-width: 760px; }
+.ar-formwrap .ar-intro { margin-bottom: 24px; }
+.ar-formwrap .ar-prose { margin: 0 0 16px; }
+.ar-tablewrap .ar-h2 { margin: 0 0 24px; }
+.ar-pricetable { margin: 0; width: 100%; }
+.ar-pricetable table { width: 100%; border-collapse: collapse; font-size: 1rem; line-height: 1.4; }
+.ar-pricetable th, .ar-pricetable td { padding: 16px 12px; border: 0; border-bottom: 1px solid var(--ar-rule); text-align: left; vertical-align: baseline; }
+.ar-pricetable thead th { font-size: .8125rem; font-weight: 600; color: var(--ar-slate); border-bottom: 2px solid var(--ar-navy); }
+.ar-pricetable th:last-child, .ar-pricetable td:last-child { white-space: nowrap; text-align: right; font-weight: 600; color: var(--ar-navy); }
+.ar-pricetable td:first-child { overflow-wrap: anywhere; }
+@media (max-width: 1023px) {
+	.ar-split, .ar-split--rev, .ar-trow, .ar-faq__item { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+	.ar-split--rev .ar-split__media { order: 0; }
+	.ar-split--sticky .ar-split__media { position: static; }
+	.ar-split--rowsfirst .ar-split__text { order: 0; }
+	.ar-cards--4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.ar-faq__item { gap: 12px; }
+}
+@media (max-width: 781px) {
+	.ar-block { padding: 56px 0; }
+	.ar-after-band { padding-top: 56px; }
+	.ar-cards--4 { grid-template-columns: minmax(0, 1fr); }
+	.ar-seam--page { height: auto; }
+	.ar-pricetable thead { display: none; }
+	.ar-pricetable table, .ar-pricetable tbody, .ar-pricetable tr, .ar-pricetable td { display: block; width: 100%; box-sizing: border-box; }
+	.ar-pricetable tr { padding: 14px 0; border-bottom: 1px solid var(--ar-rule); }
+	.ar-pricetable td { padding: 2px 0; border: 0; }
+	.ar-pricetable th:last-child, .ar-pricetable td:last-child { text-align: right; }
+	.ar-row__r { text-align: left; }
+}
