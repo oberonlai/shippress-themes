@@ -129,7 +129,7 @@ theme-meta pages: home, about, news, article, category, tag, newsletter (→ new
 | Deep navy ground (strip, H2, H9, rate cards band, pills, stat numbers) | #102A56 | ~30% | ref (a) navy #102A56, unchanged |
 | White (bar, cards, H3/H6/H7 grounds) | #FFFFFF | ~25% | ref (a) white |
 | Cool pale base (hero title block, H5, H8) | #F1F3F5 | ~12% | ours (reference uses white; slight cool tint for low-key mood) |
-| Slate 紺鼠 (labels, captions, secondary text, rules on navy) | #4A5968 | ~3% | row hex |
+| Slate kon-nezumi (labels, captions, secondary text, rules on navy) | #4A5968 | ~3% | row hex |
 | Footer navy-black | #1E2730 | ~5% | ours (darker step of the navy family) |
 | Ink text | #2C2C2C | text | ref (a) ink |
 | Accent amber CTA (buttons only) | #F8C21A | <1% | ref (a) yellow CTA; button text #102A56 |

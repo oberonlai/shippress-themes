@@ -7,7 +7,7 @@ return array(
 	'strip_text'        => 'Rooms held for crews of 4 or more — ask the night desk',
 	'cta_call'          => 'Call the desk',
 	'cta_reserve'       => 'Reserve a run',
-	'nav_weeks'         => 'Open weeks',
+	'nav_weeks'         => 'Availability',
 	'nav_includes'      => 'What is included',
 	'nav_rooms'         => 'Rooms',
 	'nav_bookings'      => 'Crew bookings',
@@ -87,7 +87,7 @@ return array(
 	'alt_img07'         => 'Night construction site from the hotel roof, lit cranes, bridge deck and city lights',
 
 	// Rooms.
-	'rooms_h'           => 'Rooms',
+	'rooms_h'           => 'Our rooms',
 	'rooms_intro'       => 'Four room types, each on the weekly rate. The list shows the night price; the full week is on the rates page.',
 	'room1_n'           => 'Single crew room',
 	'room1_p'           => '€85 / night',
@@ -129,7 +129,7 @@ return array(
 	'alt_img12'         => 'Two vans being loaded in the hotel yard at first light',
 
 	// Notes.
-	'notes_h'           => 'Notes',
+	'notes_h'           => 'Notes from the house',
 	'notes_p'           => 'Notices from the house, including day-sleeper floors and quiet hours.',
 	'notes_all'         => 'All notes',
 	'notes_empty'       => 'No notes yet.',
