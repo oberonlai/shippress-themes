@@ -109,7 +109,7 @@ a { text-underline-offset: 3px; }
 .hm-hero__c { grid-column: 2; grid-row: 2; position: relative; overflow: clip; }
 .hm-hero figure { margin: 0; height: 100%; }
 .hm-hero figure img, .hm-hero img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.hm-hero__p1 img { object-position: 50% 55%; }
+.hm-hero__p1 img { object-position: 50% 40%; }
 .hm-hero__p4 img { object-position: 40% 45%; }
 .hm-hero__p2 { position: absolute; inset: 0; opacity: 0; }
 .hm-hero__panel { position: absolute; left: 0; bottom: 0; z-index: 3; width: min(960px, 66.7vw); box-sizing: border-box; padding: 32px 48px 36px; background: var(--hm-teal); color: #fff; }
@@ -173,7 +173,7 @@ a.hm-cell { color: #fff; font-size: .9375rem; font-weight: 600; letter-spacing: 
 .hm-card__label { position: absolute; left: 0; right: 0; bottom: 0; z-index: 1; display: flex; align-items: center; gap: 14px; padding: 0 20px; min-height: 56px; background: rgba(255, 255, 255, .92); }
 .hm-card__label .hm-card__t { margin: 0; font-family: var(--hm-display); font-size: .875rem; font-weight: 600; letter-spacing: .12em; white-space: nowrap; }
 .hm-card__label .hm-card__s { margin: 0; flex: 1; font-size: .75rem; letter-spacing: 0; line-height: 1.4; color: #3E3E3E; }
-.hm-card--photo .hm-card__label { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 4px; min-height: 40%; padding: 0 20px 18px; background: linear-gradient(to top, rgba(0, 0, 0, .34), rgba(0, 0, 0, 0)); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .35); }
+.hm-card--photo .hm-card__label { flex-direction: column; align-items: flex-start; justify-content: flex-end; gap: 4px; min-height: 48%; padding: 0 20px 18px; background: linear-gradient(to top, rgba(0, 0, 0, .62), rgba(0, 0, 0, .3) 55%, rgba(0, 0, 0, 0)); color: #fff; text-shadow: 0 1px 8px rgba(0, 0, 0, .35); }
 .hm-card--photo .hm-card__label .hm-card__s { flex: none; color: #fff; }
 .hm-card--photo .hm-arrow { display: none; }
 .hm-card__plate { flex: 1; display: flex; flex-direction: column; justify-content: center; gap: 10px; padding: 28px 32px; background: var(--hm-pale); }
@@ -207,7 +207,7 @@ a.hm-cell { color: #fff; font-size: .9375rem; font-weight: 600; letter-spacing: 
 .hm-band { position: relative; height: 560px; overflow: clip; color: #fff; --sp-par: 10%; }
 .hm-band > .wp-block-image { position: absolute; inset: 0; margin: 0; }
 .hm-band > .wp-block-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
-.hm-band__veil { position: absolute; inset: 0; background: rgba(0, 0, 0, .55); }
+.hm-band__veil { position: absolute; inset: 0; background: rgba(0, 0, 0, .68); }
 .hm-band__front { position: relative; z-index: 2; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 36px; height: 100%; box-sizing: border-box; padding: 0 24px; text-align: center; }
 .hm-band__line { margin: 0; max-width: 620px; font-size: .9375rem; line-height: 1.7; color: rgba(255, 255, 255, .9); }
 .hm-meds { display: flex; justify-content: center; gap: 64px; }
@@ -354,3 +354,9 @@ a.hm-cell { color: #fff; font-size: .9375rem; font-weight: 600; letter-spacing: 
 	.hm-h1--page { font-size: 2.5rem; }
 }
 @media (hover: none) { .hm-card:hover .hm-card__img img { transform: none; } }
+
+/* 600-781px: use the overlay menu instead of a wrapping inline menu */
+@media (min-width: 600px) and (max-width: 781px) {
+	.hm-nav .wp-block-navigation__responsive-container-open { display: flex; }
+	.hm-nav .wp-block-navigation__responsive-container:not(.is-menu-open) { display: none; }
+}

@@ -1,6 +1,6 @@
 # Hama Marine
 
-A WordPress block theme for an independent boat chandlery (stage 1: English home page). Design notes are in `brand/design-spec.md`; brand facts in `brand.md`.
+A WordPress block theme for an independent boat chandlery (five languages: en, zh-TW, ja, fr, de). Design notes are in `brand/design-spec.md`; brand facts in `brand.md`.
 
 - Templates: front-page, home (journal), page, page-wide, single, archive, category, tag, search, 404.
 - Patterns: `front-hero`, `front-mosaic`, `front-bench`, `front-shelves`, `front-band`, `front-prices`, `front-yard`, `front-journal`, `front-notes`, plus header and footer.

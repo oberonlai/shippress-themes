@@ -5,7 +5,7 @@ return array(
 	'alt_p03' => 'A paper nautical chart on the bench with brass dividers and a bronze shackle',
 	'alt_p04' => 'Ada and a yard owner compare a bronze cleat against a pencil drawing',
 	'alt_p05' => 'White, tan and sea-green rope coils hanging in rows on wooden pegs',
-	'alt_p06' => 'Plain unlabeled coating tins in rows on white shelves by a tinting machine',
+	'alt_p06' => 'Plain unlabeled coating tins and a varnish brush on a trestle bench beside a hull on blocks at the yard',
 	'alt_p07' => 'Bronze cleats and shackles laid out on a linen cloth, seen from above',
 	'alt_p08' => 'A hull on stands with a trolley of rope and tins beside it',
 	'alt_p09' => 'Joaquín splicing rope at the long bench while a customer watches',
