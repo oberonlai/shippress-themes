@@ -28,6 +28,8 @@ Optional forms: the depot waitlist on the home page uses a small dynamic block. 
 
 Scroll effects use the bundled sp-scroll files (assets/sp-scroll.css and assets/sp-scroll.js): a rise-once reveal with stagger, number count-up and a slow parallax on the hero photograph and the framed band. They respect prefers-reduced-motion.
 
+Inner pages (page template "Full-width page (sections only)"): About, Pallet types, Opening an account, Fees, Depots and collection, Accounts we run, Depot waitlist, Contact, Privacy, Terms and Thanks, plus the Yard notes posts page and three sample posts. Each carries the front page's tick-line head, white r50 split-bar cards or frosted figure cards; the pallet type, fee and depot tables run at full card width and stack on phones. The contact and account application pages use the same optional form block as the waitlist; without a form plugin they show a button that opens the visitor's email app.
+
 The company, its people, depots and prices are fictional.
 
 == Photographs ==
