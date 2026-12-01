@@ -24,7 +24,7 @@ return array(
 	'box_2_t' => '11:00',
 	'box_2_x' => 'Treppe & Bordstein — die Busstufe',
 	'box_3_t' => '14:00',
-	'box_3_x' => 'Ankleidestange — Knöpfe, Reißverschlüsse, Schuhe',
+	'box_3_x' => 'Ankleidestange — Knöpfe, Zipps',
 	'box_all' => 'Alle Räume →',
 	'box_title' => 'Heutige Räume',
 	'contact_email' => 'An die Rezeption schreiben',
