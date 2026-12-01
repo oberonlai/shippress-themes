@@ -51,7 +51,7 @@ Workshop Mon–Fri 08:00–17:30; survey visits Tue–Thu, 08:30 start; replies 
 
 ## Pages
 - Home: inset-card hero, approach, sites we sign, survey day, samples, the visit, request, notes, survey diary.
-- About, Survey visit, Sites, Services and prices, Team, Process, Contact, Survey diary (newsletter), Notes (posts), Privacy, Terms, Thanks (inner pages are built in stage 2).
+- About, Survey visit, Sites, Services and prices, Team, Process, Contact, Survey diary (newsletter), Notes (posts), Privacy, Terms, Thanks.
 
 ## Fixed facts
 Founded 2009; workshop Unit 4, 22 Coldwell Street, Linmouth; survey fee €480 for up to 3 floors, credited against fabrication; visits Tuesday to Thursday from 08:30; replies within 2 working days. Cases: Linmouth General Hospital east wing (6 floors, 212 signs, 2024); Northfield Primary School (48 signs, 2023); Coldwell Retail Yard (9 pylons and fascias, 2025).
