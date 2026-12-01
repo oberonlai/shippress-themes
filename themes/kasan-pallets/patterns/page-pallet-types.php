@@ -151,7 +151,7 @@
 <p class="kp-fcard__label"><?php echo esc_html( kasan_pallets_t( 'grade_a_label' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kp-fig"} -->
-<p class="kp-fig">A</p>
+<p class="kp-fig"><?php echo wp_kses_post( kasan_pallets_t( 'k7fc56270' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kp-fcard__unit"} -->
 <p class="kp-fcard__unit"><?php echo esc_html( kasan_pallets_t( 'grade_a_unit' ) ); ?></p>
@@ -165,7 +165,7 @@
 <p class="kp-fcard__label"><?php echo esc_html( kasan_pallets_t( 'grade_b_label' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kp-fig"} -->
-<p class="kp-fig">B</p>
+<p class="kp-fig"><?php echo wp_kses_post( kasan_pallets_t( 'k9d5ed678' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kp-fcard__unit"} -->
 <p class="kp-fcard__unit"><?php echo esc_html( kasan_pallets_t( 'grade_b_unit' ) ); ?></p>
@@ -179,7 +179,7 @@
 <p class="kp-fcard__label"><?php echo esc_html( kasan_pallets_t( 'grade_c_label' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kp-fig"} -->
-<p class="kp-fig">C</p>
+<p class="kp-fig"><?php echo wp_kses_post( kasan_pallets_t( 'k0d61f837' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kp-fcard__unit"} -->
 <p class="kp-fcard__unit"><?php echo esc_html( kasan_pallets_t( 'grade_c_unit' ) ); ?></p>
