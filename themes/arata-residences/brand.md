@@ -56,5 +56,5 @@ Breakfast from 04:30; weekly room clean and a towel change twice a week; boot an
 ## Open weeks shown on the home page
 Week of 7 Dec: 31 rooms, floors 3–6. Week of 14 Dec: 18 rooms, floors 2–5. Week of 4 Jan: 44 rooms, floors 2–8. Each held 48 hours after an enquiry.
 
-## Pages (stage 2)
+## Pages (stage 2; About, Rooms and rates, Crew bookings, Contact and Newsletter exist already)
 Home; About; Rooms; Rates; Crew bookings; Amenities; Location and transport; Crew stories; Team; House rules and FAQ; Contact; Newsletter; News with one post. Rates, hours and bus times above are the same on every page and in all five languages.

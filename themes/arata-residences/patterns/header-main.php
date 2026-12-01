@@ -21,7 +21,7 @@
 <div class="wp-block-buttons ar-bar__btns"><!-- wp:button {"className":"ar-btn ar-btn--ghost"} -->
 <div class="wp-block-button ar-btn ar-btn--ghost"><a class="wp-block-button__link wp-element-button" href="<?php echo esc_url( arata_residences_t( 'tel_href' ) ); ?>"><?php echo esc_html( arata_residences_t( 'cta_call' ) ); ?></a></div>
 <!-- /wp:button --><!-- wp:button {"className":"ar-btn ar-btn--amber"} -->
-<div class="wp-block-button ar-btn ar-btn--amber"><a class="wp-block-button__link wp-element-button" href="<?php echo arata_residences_url( '/#reserve' ); ?>"><?php echo esc_html( arata_residences_t( 'cta_reserve' ) ); ?></a></div>
+<div class="wp-block-button ar-btn ar-btn--amber"><a class="wp-block-button__link wp-element-button" href="<?php echo arata_residences_url( '/crew-bookings/' ); ?>"><?php echo esc_html( arata_residences_t( 'cta_reserve' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

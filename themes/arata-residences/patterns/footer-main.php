@@ -43,7 +43,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ar-footer__p"} -->
 <p class="ar-footer__p"><a href="mailto:<?php echo esc_attr( arata_residences_t( 'f_email' ) ); ?>"><?php echo esc_html( arata_residences_t( 'f_email' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ar-footer__p"} -->
-<p class="ar-footer__p"><a href="<?php echo arata_residences_url( '/#open-weeks' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_weeks' ) ); ?></a> · <a href="<?php echo arata_residences_url( '/#rooms' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_rooms' ) ); ?></a> · <a href="<?php echo arata_residences_url( '/news/' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_notes' ) ); ?></a></p>
+<p class="ar-footer__p"><a href="<?php echo arata_residences_url( '/about/' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_about' ) ); ?></a> · <a href="<?php echo arata_residences_url( '/rooms/' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_rooms_rates' ) ); ?></a> · <a href="<?php echo arata_residences_url( '/newsletter/' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_newsletter' ) ); ?></a> · <a href="<?php echo arata_residences_url( '/news/' ); ?>"><?php echo esc_html( arata_residences_t( 'nav_notes' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ar-in ar-footer__bar","layout":{"type":"default"}} -->
