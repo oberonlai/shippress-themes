@@ -52,7 +52,11 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-16.webp (home photograph 16); GPL-2.0-or-later / CC0
 - assets/images/img-17.webp (home photograph 17); GPL-2.0-or-later / CC0
 - assets/images/ground-kitchen.webp (blurred derivative of img-01, parallax ground); GPL-2.0-or-later / CC0
-- assets/images/demo/*.webp (featured images of sample posts, copies of home photographs); GPL-2.0-or-later / CC0
+- assets/images/img-18.webp (clinic front, inner pages); GPL-2.0-or-later / CC0
+- assets/images/demo/post-stair.webp (featured image of a sample post, copy of a photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-hand.webp (featured image of a sample post, copy of a photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-visit.webp (featured image of a sample post, copy of a photograph); GPL-2.0-or-later / CC0
+- assets/images/demo/post-hours.webp (featured image of a sample post, copy of a photograph); GPL-2.0-or-later / CC0
 
 == Copyright ==
 
