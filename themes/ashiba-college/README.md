@@ -1,0 +1,20 @@
+# Ashiba College
+
+A ShipPress block theme (type education) for a fictional scaffolding and working-at-height training centre. This release stage ships the English home page; inner pages and other languages follow.
+
+## Signature
+- Hero: two documentary photographs split on a diagonal (seam from 46% at the bottom to 60% at the top), 550px tall, flush to both edges with no gap. A giant Instrument Serif headline lies across the seam on both lines. Bottom-right, a white hour pager (07:30 to 16:30) with an underlined active hour and a pause disc; bottom-left a caption with a round arrow. A stats row sits under the photos.
+- Notices: two soft grey rounded panels, ten pixels from the edges, directly under the stats row.
+- Two-tone band: #222222 and #3D3A3A side by side, Latin eyebrows over serif titles, a photo with an overlapping place chip and a faded hour, three rows with thumbnails and outline pill buttons with a filled disc.
+- Motion: parallax on the hero photographs and the standards band, rise-once reveal with stagger on the hour line, cards, rows and steps, count-up on the stats; the hour pager advances every five seconds and pauses on click. All of it respects reduced motion.
+
+## Patterns
+`front-hero`, `front-notices`, `front-news`, `front-course-day`, `front-courses`, `front-band`, `front-standards`, `front-book`, `front-letter`, header and footer.
+
+## Type and colour
+Instrument Serif (headings) and Nunito Sans (reading), both OFL. Palette: white, soft panel #F0F0F0, ink #222222, charcoal #3D3A3A, old bamboo #5E6248 for accents only, ochre #B98A2E on one chip.
+
+## Photography
+Generated high-key documentary photographs, colour-true but muted; no text, logos or posed portraits.
+
+Reference: https://www.takenaka.co.jp/ (photo field with a headline across it, numbered pager with pause, grey notice panels, two-tone dark band). No image, text or logo is reused. See `brand.md` and `brand/`.
