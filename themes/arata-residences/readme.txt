@@ -14,7 +14,7 @@ A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-t
 
 The front page opens on two low-key photographs edge to edge at 75/25 with a frosted weekly-rate plate across the seam, the headline below the photos and four booking facts that count up once. It continues with open weeks as three white cards with dark pill labels on navy, a sticky photograph beside the story, a night-site band with a docked frosted card, room rows, a reserve-a-run block, crew stories, notes and an open-weeks letter slot.
 
-Fonts: Fraunces (headings, figures and room names) and Source Sans 3 (reading text, navigation, buttons and forms), both under the SIL Open Font License 1.1.
+Fonts: Fraunces (headings, figures and room names), Source Sans 3 (reading text, navigation, buttons and forms), Noto Serif TC and Noto Serif JP (Chinese and Japanese headings), all under the SIL Open Font License 1.1.
 
 == Installation ==
 
@@ -56,4 +56,4 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 
 == Copyright ==
 
-Arata Residences WordPress theme, (C) 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs in assets/images are AI-generated for this theme and released under GPL-2.0-or-later / CC0. Bundled fonts are under the SIL Open Font License 1.1 (see assets/fonts/OFL-*.txt). Fonts: Fraunces, Source Sans 3.
+Arata Residences WordPress theme, (C) 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs in assets/images are AI-generated for this theme and released under GPL-2.0-or-later / CC0. Bundled fonts are under the SIL Open Font License 1.1 (see assets/fonts/OFL-*.txt). Fonts: Fraunces, Source Sans 3, Noto Serif TC, Noto Serif JP.
