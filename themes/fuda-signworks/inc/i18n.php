@@ -111,7 +111,7 @@ function fuda_signworks_svg( $name ) {
 		case 'flourish':
 			return '<svg class="fs-flourish" viewBox="0 0 80 40" ' . $a . '><path d="M3 37 C12 16 34 5 58 7 C66 8 72 11 77 16" stroke-width="1.5"/></svg>';
 		case 'ellipse':
-			return '<svg class="fs-ellipse" viewBox="0 0 200 80" preserveAspectRatio="none" ' . $a . '><path pathLength="1" d="M36 22 C70 6 150 4 182 26 C204 44 168 70 104 74 C46 77 6 62 10 40 C13 22 54 10 96 8 C120 7 142 10 156 15" stroke-width="1.5"/></svg>';
+			return '<svg class="fs-ellipse" viewBox="0 0 200 80" preserveAspectRatio="none" ' . str_replace( ' vector-effect="non-scaling-stroke"', '', $a ) . '><path pathLength="1" d="M36 22 C70 6 150 4 182 26 C204 44 168 70 104 74 C46 77 6 62 10 40 C13 22 54 10 96 8 C120 7 142 10 156 15" stroke-width="1.5"/></svg>';
 		case 'arrow':
 			return '<svg class="fs-arrow" viewBox="0 0 24 24" width="24" height="24" ' . $a . '><path d="M3.5 12h16M13.5 6l6 6-6 6" stroke-width="1.25"/></svg>';
 		case 'tick':
