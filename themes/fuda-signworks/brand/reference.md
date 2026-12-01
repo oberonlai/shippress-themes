@@ -1,0 +1,8 @@
+# Reference (applied column filled by the stage-1 spec, see design-spec.md)
+Reference: https://www.nomurakougei.co.jp/en/ (Nomura Co., Ltd., interior and display fabrication; restrained photography of entrances and corridors, grey-teal haze).
+| # | Signature candidate | Source | Our applied form |
+|---|---|---|---|
+| T1 | Three abutting 1:1 photo tiles flush to both viewport edges at stepped vertical offsets, caption bottom-left + arrow bottom-right | Achievements, ref/scroll-nomura-s2700.png | Home block 3 "Sites we sign": 3 square tiles (P08 hospital, P09 school, P10 retail yard), calc(100vw/3), gap 0, r0, margin-top offsets 50/94/0 px (= 0/+44/−50), caption bottom-left 30/40 px, 24 px arrow bottom-right; inner: About, Survey visit, Sites, Services T1 rows |
+| T2 | Hand-drawn pen ellipse around one word and pen swoosh under section titles | "Inspiring", "Achievements" titles, ref/scroll-nomura-s1800.png | Inline SVG ink #191A18 1.5 px: ellipse round "read" in the hero H1 (draws in 1.2 s once), swoosh 230×14 under every section word, flourish above "Sites"/"Samples"; one circled word in every inner-page H1 |
+| T3 | Translucent full-width header slab inset 10px from edges + headline news strip with 1px progress line | Header and hero foot, ref/scroll-nomura-first.png | Sticky header slab 80 px, inset 10 px, rgba(244,242,238,.82) + blur 12 px, r4; home inset-card hero cross-fade P01→P02→P03 (6 s each, 1.2 s fade) with caption strip and growing 1 px ink line + pause/dots; static strip on all inner page heroes |
+Palette: ground #FFFFFF / #F4F2EE, ink #191A18, theme colour Susutake (soot bamboo) #6B6458 (replaces ref slate #505A60, row palette), accent muted teal #3F6F70 (small), line #D9D5CC.

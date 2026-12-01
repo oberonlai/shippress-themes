@@ -1,0 +1,10 @@
+# Reference tokens (measured 2026-12-02, getComputedStyle at 1440x900; values only, no assets copied)
+Source: https://www.nomurakougei.co.jp/en/ (Next.js + Swiper; screenshots ref/scroll-nomura-*.png; a cookie/machine-translation dialog covers part of the captures, layout still readable)
+
+(a) Colour: ground #FFFFFF (about 70% of page), text #191A18, header slab translucent grey-blue over photo, primary button/dialog slate ~#505A60, photo haze grey-teal (~#7C8B93 dimmed hero). Saturated share of first screen: under 8%. Accent only in photos (teal, violet tints in tiles).
+(b) Type: Zen Kaku Gothic New / YakuHanJPs sans. body 13px, line-height ~1.7 (computed 13px bare); h2 19.5px w400 (English section words ~32px with hand-drawn underline); h3 14px w500; nav 13px. Latin section words sentence case, not caps.
+(c) Spacing: section padding-top 110px (187px before Achievements); sections 660-950px tall; header 90px fixed, inset 10px from viewport edges.
+(d) Radius/border: header slab r ~4px (slight), pill buttons r999 with trailing arrow, tiles r0; hairline dividers between nav groups; no shadows except dialog.
+(e) IMAGERY = photo. Hero: full-bleed interior photograph (corridor, blurred figure), dimmed grey-teal, slide changes with progress line bottom-left and prev/pause/next bottom-right. Achievements tiles: 480x480 (1:1) photos, 3 across flush edge to edge, vertical offsets 0 / +44 / -50px, caption (small category + title) bottom-left, 24px arrow bottom-right. A separate "Inspiring" band uses grey pencil line-sketches of people (secondary, not the main imagery).
+(f) Decoration: hand-drawn ellipse around one word and pen swoosh under section titles (~230x14px, 1.5px, ink); small curved pen flourish above section titles at left; vertical SCROLL label with 1px line bottom-right; headline news strip (label + date + title) over the hero foot.
+(g) Motion: hero slide cross-fade with a 1px progress line (Swiper autoplay); sections fade/rise on entry; tiles rise at staggered offsets; pill button arrow nudge on hover.
