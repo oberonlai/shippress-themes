@@ -165,8 +165,14 @@ html.ac-shrunk .ac-util { height: 0; }
 .ac-hero .ac-cap__link:focus-visible { outline-color: #fff; }
 .ac-hero .ac-pause[aria-pressed="true"] span:last-child { opacity: .35; }
 /* hour rotation: ashiba.js swaps .is-on every 5s (not under reduced motion, not once paused); captions cross-fade .6s */
-.ac-cap__l { transform: none; opacity: 0; transition: opacity .6s ease; }
-.ac-cap__l.is-on { opacity: 1; }
+/* fallback (no JS / reduced motion): all caption lines stay visible, stacked statically */
+.ac-cap__lines { height: auto; overflow: visible; }
+.ac-cap__l { position: relative; display: block; transform: none; white-space: normal; }
+@media (prefers-reduced-motion: no-preference) {
+	html.sp-js .ac-cap__lines { position: relative; height: 22px; overflow: clip; }
+	html.sp-js .ac-cap__l { position: absolute; white-space: nowrap; opacity: 0; transition: opacity .6s ease; }
+	html.sp-js .ac-cap__l.is-on { opacity: 1; }
+}
 .ac-pager__i { transition: color .6s ease; }
 .ac-pager__i.is-on { color: var(--ac-olive); font-weight: 700; }
 .ac-pager__i.is-on::after { opacity: 1; }
