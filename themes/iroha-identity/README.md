@@ -15,3 +15,23 @@ License: GPL-2.0-or-later.
 
 ## Photography
 Twelve high-key studio photographs in `assets/images/` (one shared look: soft north-window daylight on white paper). Client marks are invented SVG shapes in `assets/images/marks/`.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/iroha-identity/home-desktop.webp" width="640" alt="Iroha Identity home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/iroha-identity/home-mobile.webp" width="200" alt="Iroha Identity home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/iroha-identity/about-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/iroha-identity/news-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/iroha-identity/article-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/iroha-identity/category-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/iroha-identity/tag-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/iroha-identity/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/iroha-identity/contact-desktop.webp) · [mobile](https://shots.codotx.com/iroha-identity/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/iroha-identity/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/iroha-identity/ja/home-desktop.webp) · [fr](https://shots.codotx.com/iroha-identity/fr/home-desktop.webp) · [de](https://shots.codotx.com/iroha-identity/de/home-desktop.webp)
+<!-- screenshots:end -->
