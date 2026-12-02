@@ -46,6 +46,10 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/band-ride-street.webp (home band two); GPL-2.0-or-later / CC0
 - assets/images/reserve-handover.webp (home reservation steps); GPL-2.0-or-later / CC0
 - assets/images/about-bench.webp (about page band); GPL-2.0-or-later / CC0
+- assets/images/about-workshop.webp (about page header); GPL-2.0-or-later / CC0
+- assets/images/bike-side-studio-kerb.webp (the bike page header); GPL-2.0-or-later / CC0
+- assets/images/bike-box-detail.webp (the bike page band); GPL-2.0-or-later / CC0
+- assets/images/waitlist-shutter.webp (waitlist page header); GPL-2.0-or-later / CC0
 - assets/images/demo/post-rounds.webp (sample post featured image); GPL-2.0-or-later / CC0
 
 == Copyright ==

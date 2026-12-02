@@ -126,6 +126,7 @@ return array(
 	'wait_p' => 'Notes on the first run, including What a week of 7 a.m. rounds taught us. The form opens your email app; you are not on the waitlist yet.',
 	'wm_name' => 'Mitsuba Cargo',
 	/* inner pages */
+	'ab_band_h' => 'Hands at the bench.',
 	'ab_band_caps' => 'Hands at the bench, 14 Quay Lane',
 	'ab_caps' => 'Founded 2024 · Harbourside',
 	'ab_card1_fig' => '14 Quay Lane',

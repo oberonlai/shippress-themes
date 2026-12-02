@@ -124,7 +124,7 @@
 <!-- wp:cover {"url":"<?php echo mitsuba_cargo_img( 'about-bench.webp' ); ?>","dimRatio":0,"minHeight":620,"minHeightUnit":"px","contentPosition":"bottom left","isDark":true,"align":"full","className":"mc-band mc-band--inner sp-parallax"} -->
 <div class="wp-block-cover alignfull has-custom-content-position is-position-bottom-left mc-band mc-band--inner sp-parallax" style="min-height:620px"><span aria-hidden="true" class="wp-block-cover__background has-background-dim-0 has-background-dim"></span><img class="wp-block-cover__image-background" alt="<?php echo mitsuba_cargo_a( 'alt_about_bench' ); ?>" src="<?php echo mitsuba_cargo_img( 'about-bench.webp' ); ?>" data-object-fit="cover"/><div class="wp-block-cover__inner-container"><!-- wp:group {"className":"mc-band__text sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group mc-band__text sp-reveal sp-reveal--up"><!-- wp:heading {"className":"mc-band__h"} -->
-<h2 class="wp-block-heading mc-band__h"><?php echo esc_html( mitsuba_cargo_t( 'ab_s5_h' ) ); ?></h2>
+<h2 class="wp-block-heading mc-band__h"><?php echo esc_html( mitsuba_cargo_t( 'ab_band_h' ) ); ?></h2>
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"mc-band__caps"} -->
