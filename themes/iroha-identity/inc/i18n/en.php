@@ -85,6 +85,7 @@ return array(
 	'fee_h_price' => 'Price',
 	'fee_h_svc' => 'Service',
 	'fee_price_label' => 'Price',
+	'single_tags' => 'Tags: ',
 	'foot_addr' => 'Mill Yard 48, second floor, Easton',
 	'foot_blurb' => 'A naming and identity studio. Words first, then colour, type and paper, and only then the mark.',
 	'foot_contact' => 'contact',

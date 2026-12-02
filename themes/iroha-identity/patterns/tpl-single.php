@@ -24,6 +24,6 @@
 
 <!-- wp:post-content {"layout":{"type":"default"}} /-->
 
-<!-- wp:post-terms {"term":"post_tag","prefix":"Tags: ","className":"ii-single__tags"} /--></div>
+<!-- wp:post-terms {"term":"post_tag","prefix":"<?php echo esc_attr( iroha_identity_t( 'single_tags' ) ); ?>","className":"ii-single__tags"} /--></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
