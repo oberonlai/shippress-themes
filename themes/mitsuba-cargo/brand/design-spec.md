@@ -36,7 +36,7 @@ Similarity target ~80% on colour relation, image presentation, motion, decoratio
 **(2) Our translation.** Same scene type (a real photograph of a bike in use, subject moving/working at right, launch story, one action), same composition logic (heavy headline + caps line + pill on the left, subject right, things peeking at the foot), translated into neighbourhood shop deliveries: **at 7 a.m. at a kerb, a grocer slides a crate of greens into the front box of a slate-green electric cargo bike, the roller shutter of the shop half open behind, pale asphalt, soft daylight.** Story: "the first production run — forty bikes, reserved for shops". The photo is framed in a wide strip window (not full-bleed, per hero composition); Giant's "cards peeking under the fold" becomes the docked booking bar. Motion: caption fade 0.4s ease on load (plain CSS keyframe, not sp-reveal), photo settle scale 1.04→1 over 1.6s `cubic-bezier(.23,1,.32,1)`, pill label slide on hover.
 
 **(3) KV checklist** (all on the home first screen at 1440×900, all visible)
-| # | 參考站元素 | 我們的對應 | 位置 | 動態 | 用哪張圖 |
+| # | Reference element | Our correspondent | Position | Motion | Image used |
 |---|---|---|---|---|---|
 | 1 | Full-bleed dimmed photo of rider on track | Framed strip window, 2.3:1, 1px #D9DFDD hairline + 12px white mat, high-key kerb scene | right 62% of content width, top y≈112, height ≈ 360–380px at 1440 | settle scale 1.04→1, 1.6s on load | `hero-kerb-load.webp` |
 | 2 | Rider in motion, 3/4 front, mid-right | Grocer lifting a crate half into the front box, bike 3/4 front, subject x 55–90% of frame | inside window, right portion | none (photo) | `hero-kerb-load.webp` |
@@ -104,10 +104,10 @@ T1 on 7 inner pages, T2 on 5, T3 on 3 (≥4 inner pages carry signature techniqu
 |---|---|---|---|
 | Ground | #FFFFFF | ~60% | Giant ground #FFFFFF |
 | Tint (bar, facts, waitlist) | #F3F6F5 | ~12% | ours (Giant uses none; cool tint keeps the quiet) |
-| Ink | #1E2926 | text | Giant #222222 shifted to green-black (row hex 青鈍) |
+| Ink | #1E2926 | text | Giant #222222 shifted to green-black (row hex, palette Aonibi) |
 | Secondary text / figure grey | #58626E | small | Giant price grey, kept exactly |
 | Muted label | #5B6663 | small | ours |
-| Main slate-green 青鈍 | #4E615C | ~4% (pill, caps lines, eyebrow) | row hex; replaces Giant navy #06038D — reason: navy reads as a bike-brand identity; quiet green is the row palette and fits kerb/shop |
+| Main slate-green (Aonibi) | #4E615C | ~4% (pill, caps lines, eyebrow) | row hex; replaces Giant navy #06038D — reason: navy reads as a bike-brand identity; quiet green is the row palette and fits kerb/shop |
 | Deep | #36443F | hover, pill label on bands | ours |
 | Accent | #2F6F5E | <1% (focus ring, link hover) | ours, replaces link blue #316CA0 |
 | Hairline | #D9DFDD | borders | Giant #D9D9D9 tinted green |
@@ -116,7 +116,7 @@ First-screen saturated share ≤10% (Giant 1.0%; hard cap 15% by `check-first-sc
 ## 7. Type (font_direction **sans**)
 - Latin display: **Outfit** (400, 600, 700, 800) · Latin body: **Public Sans** (400, 600, italic 400). Both via theme.json `fontFamilies` + `fontFace` (woff2 in assets/fonts, OFL), same in editor and front.
 - Stacks: display `"Outfit", "Noto Sans TC", "Noto Sans JP", system-ui, sans-serif`; body `"Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif`.
-- zh-TW: `:root:lang(zh-TW)` display `"Outfit", "Noto Sans TC", sans-serif` (subset woff2 Noto Sans TC 700, Hokuto/Hada substitute method); body `"Public Sans", "PingFang TC", "Microsoft JhengHei", sans-serif` (no bundled zh/ja in body). ja: display `"Outfit", "Noto Sans JP", sans-serif`, body `"Public Sans", "Hiragino Sans", "Yu Gothic", sans-serif`. 黑體 only — no 明體 anywhere. CJK sizes ×0.75 for display, body lh 1.85; fr/de `hyphens:auto`. Copy `shared/inc/editor-lang.php` and require it (style.css uses `:lang(`).
+- zh-TW: `:root:lang(zh-TW)` display `"Outfit", "Noto Sans TC", sans-serif` (subset woff2 Noto Sans TC 700, Hokuto/Hada substitute method); body `"Public Sans", "PingFang TC", "Microsoft JhengHei", sans-serif` (no bundled zh/ja in body). ja: display `"Outfit", "Noto Sans JP", sans-serif`, body `"Public Sans", "Hiragino Sans", "Yu Gothic", sans-serif`. Gothic (sans) CJK only — no Mincho/serif CJK anywhere. CJK sizes ×0.75 for display, body lh 1.85; fr/de `hyphens:auto`. Copy `shared/inc/editor-lang.php` and require it (style.css uses `:lang(`).
 - Scale (theme.json): xs .75rem · sm .875rem · base 1.0625rem (lh 1.75) · md 1.25rem · lg 1.5rem · xl 2.5rem · 2xl 3.5rem · 3xl clamp(2.75rem,5.5vw,5rem) · **hero clamp(3.25rem,6.2vw,5.5rem)** (max 5.5rem ≥4.25rem). Headings Outfit 800 (hero/bands) / 700 (h2-h3), lh 1.0–1.15, tracking -0.02em; caps lines 700 +0.06em; eyebrow .75rem/700 +0.12em.
 
 ## 8. Fixed facts (site-wide, all 5 languages identical numbers)
@@ -180,7 +180,7 @@ Hero: no sp-reveal (plain CSS caption fade 0.4s ease + photo settle). No reveal 
 ## 14. Similarity table (reference vs ours)
 | Dimension | Giant (tok) | Mitsuba Cargo |
 |---|---|---|
-| Ground / accent relation | #FFFFFF + navy #06038D <1% (a) | #FFFFFF + 青鈍 #4E615C ~4% |
+| Ground / accent relation | #FFFFFF + navy #06038D <1% (a) | #FFFFFF + Aonibi #4E615C ~4% |
 | Price/figure grey | #58626E (a) | #58626E |
 | First-screen saturation | 1.0% (a) | ≤10% target |
 | H1 | 80px/800/lh 1.0 (b) | clamp→88px/800/lh 1.0 Outfit |
