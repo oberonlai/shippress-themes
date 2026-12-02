@@ -59,6 +59,7 @@ a { transition: opacity .5s var(--tk-link-ease); }
 .tk-lead--light { color: var(--tk-cream); }
 .tk-note { margin: 12px 0 0; font-size: .875rem; line-height: 1.7; }
 .tk-cap { margin: 0; font-size: .8125rem; line-height: 1.6; }
+.tk-series__fig .tk-cap { justify-self: end; max-width: 240px; text-align: right; }
 
 /* T3: the Latin section word, revealed letter by letter (0.6s, Recruit's ease) */
 .tk-word { margin: 0 0 16px; font-family: var(--tk-display); font-weight: 700; font-size: 2.25rem; line-height: 1.1; color: var(--tk-red); --sp-dur: .6s; --sp-dist: 18px; --sp-ease: var(--tk-char-ease); }
@@ -334,7 +335,8 @@ a { transition: opacity .5s var(--tk-link-ease); }
 	.tk-h2 { font-size: clamp(1.875rem, 7vw, 2.25rem); }
 	.tk-hero { padding-top: 64px; }
 	.tk-win { aspect-ratio: 6 / 5; }
-	.tk-slide img { object-position: 60% 35%; }
+	.tk-slide img { object-position: 85% 50%; }
+	.tk-lines { inset: 0 auto 0 -82.2%; width: 196.7%; }
 	.tk-lines path { stroke-width: 2.5; }
 	.tk-pin { r: 8; }
 	.tk-panel { width: 100%; margin-top: -24px; padding: 24px; }
@@ -356,7 +358,7 @@ a { transition: opacity .5s var(--tk-link-ease); }
 	.tk-room__slab { width: calc(100% - 2 * var(--tk-pad)); padding: 20px; }
 	.tk-room__t { font-size: 1.375rem; }
 	.tk-series__fig { grid-template-columns: 1fr; gap: 12px; margin-top: 40px; }
-	.tk-series__fig .tk-cap { order: 2; }
+	.tk-series__fig .tk-cap { order: 2; justify-self: start; text-align: left; max-width: none; }
 	.tk-people { grid-template-columns: 1fr; gap: 32px; }
 	.tk-people__img { max-width: 360px; }
 	.tk-feepanel { padding: 24px 20px; }
@@ -382,4 +384,8 @@ a { transition: opacity .5s var(--tk-link-ease); }
 }
 @media (min-width: 600px) and (max-width: 959px) {
 	.tk-brand { font-size: 1.25rem; }
+	/* Menu overlay up to 959px (core switches at 600px) */
+	.tk-nav .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
+	.tk-nav .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
+	.tk-header .tk-hdr-cta { display: none !important; }
 }

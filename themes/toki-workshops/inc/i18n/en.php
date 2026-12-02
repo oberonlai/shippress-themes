@@ -11,7 +11,7 @@ return array(
 	'alt_p08' => 'Hands sort blank sticky notes into clusters on a white table, seen overhead.',
 	'alt_p09' => 'A team lead and four engineers stand near a window without laptops.',
 	'alt_p10' => 'A teacher leads a small meeting around a table in a school staff room.',
-	'alt_p11' => 'An organiser sits with a mixed-age group on folding chairs in a hall.',
+	'alt_p11' => 'An organiser talks with a mixed-age group seated on folding chairs in a community hall.',
 	'alt_p12' => 'A woman in her forties with short grey-streaked hair stands by brown paper.',
 	'alt_p13' => 'Two facilitators tape brown paper onto the wall before a workshop session.',
 	'alt_p14' => 'Twelve empty chairs stand in a circle in a room prepared with paper.',
@@ -186,7 +186,7 @@ return array(
 	'who_c2_t' => 'Teachers and school leaders',
 	'who_c3_h' => 'You run a consultation|where quiet voices|matter',
 	'who_c3_p' => 'You run consultations where the quiet voices matter, often with a mixed-age group in a hall. You practise the question, and how disagreement can stay in without losing people.',
-	'who_c3_t' => 'Organisers and programme staff',
+	'who_c3_t' => 'Organisers and staff',
 	'who_h' => 'For people who run the meeting, not just attend it.',
 	'wm' => 'Toki Workshops',
 );
