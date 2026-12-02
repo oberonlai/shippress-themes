@@ -19,3 +19,23 @@ Outfit (headings) and Public Sans (reading), both OFL. Palette: white ground, co
 Generated high-key documentary kerbside photographs of one and the same front-box cargo bike (up to 1280px source), no text or logos, no cut-outs.
 
 Reference: https://www.giant-bicycles.com/tw (heavy headline with caps line and a single pill, outlined product cards, full-bleed banner bands). No image, text or logo is reused. See `brand.md` and `brand/`.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/mitsuba-cargo/home-desktop.webp" width="640" alt="Mitsuba Cargo home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/mitsuba-cargo/home-mobile.webp" width="200" alt="Mitsuba Cargo home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/mitsuba-cargo/about-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/mitsuba-cargo/news-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/mitsuba-cargo/article-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/mitsuba-cargo/category-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/mitsuba-cargo/tag-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/mitsuba-cargo/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/mitsuba-cargo/contact-desktop.webp) · [mobile](https://shots.codotx.com/mitsuba-cargo/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/mitsuba-cargo/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/mitsuba-cargo/ja/home-desktop.webp) · [fr](https://shots.codotx.com/mitsuba-cargo/fr/home-desktop.webp) · [de](https://shots.codotx.com/mitsuba-cargo/de/home-desktop.webp)
+<!-- screenshots:end -->
