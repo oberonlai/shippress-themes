@@ -58,3 +58,6 @@ Weeks 1–2 asking the question; weeks 3–5 funnels on paper; weeks 6–9 cohor
 
 ## Rules for copy
 No outcome guarantees, no percentages, no rankings or awards. People, places and prices are fictional and identical in every language.
+
+## Inner pages
+About, Curriculum, Tracks, Tutors, Fees, Apply, Workshops, Stories, FAQ, Contact, Newsletter and the Journal (posts page, with one article: "Draw the funnel before you open the dashboard"). Prices, hours, intakes and seat counts match the sections above on every page.
