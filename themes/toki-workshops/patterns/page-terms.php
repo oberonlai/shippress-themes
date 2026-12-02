@@ -1,0 +1,41 @@
+<?php
+/**
+ * Title: Page: terms
+ * Slug: toki-workshops/page-terms
+ * Categories: toki-workshops
+ * Keywords: workshop, landing
+ * Viewport Width: 1440
+ * Description: Terms page: night heading band and plain text sections.
+ */
+?>
+<!-- wp:group {"className":"tk-phead","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull tk-phead"><!-- wp:group {"className":"tk-wide tk-phead__in","layout":{"type":"default"}} -->
+<div class="wp-block-group tk-wide tk-phead__in"><!-- wp:html -->
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a6f1bf85c' ) ); ?>"><?php echo toki_workshops_word( 'a6f1bf85c' ); ?></p>
+<!-- /wp:html --><!-- wp:heading {"level":1,"className":"tk-h1 tk-h1--page"} -->
+<h1 class="wp-block-heading tk-h1 tk-h1--page"><?php echo esc_html( toki_workshops_t( 'tm_h1' ) ); ?></h1>
+<!-- /wp:heading --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in tk-col tk-prose-col","layout":{"type":"default"}} -->
+<div class="wp-block-group tk-in tk-col tk-prose-col"><!-- wp:paragraph {"className":"tk-lead"} -->
+<p class="tk-lead"><?php echo esc_html( toki_workshops_t( 'tm_lead' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"tk-h3"} -->
+<h2 class="wp-block-heading tk-h3"><?php echo esc_html( toki_workshops_t( 'tm_s1_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->
+<p class="tk-p"><?php echo esc_html( toki_workshops_t( 'tm_s1_b' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"tk-h3"} -->
+<h2 class="wp-block-heading tk-h3"><?php echo esc_html( toki_workshops_t( 'tm_s2_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->
+<p class="tk-p"><?php echo esc_html( toki_workshops_t( 'tm_s2_b' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"tk-h3"} -->
+<h2 class="wp-block-heading tk-h3"><?php echo esc_html( toki_workshops_t( 'tm_s3_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->
+<p class="tk-p"><?php echo esc_html( toki_workshops_t( 'tm_s3_b' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"tk-h3"} -->
+<h2 class="wp-block-heading tk-h3"><?php echo esc_html( toki_workshops_t( 'tm_s4_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->
+<p class="tk-p"><?php echo esc_html( toki_workshops_t( 'tm_s4_b' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
