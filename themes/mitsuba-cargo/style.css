@@ -135,6 +135,7 @@ a:focus-visible { outline: 2px solid var(--mc-accent); outline-offset: 3px; }
 /* ---------- A: the kerb run ---------- */
 .mc-run .mc-run__cols { display: flex; gap: 4%; margin: 0; flex-wrap: nowrap; }
 .mc-run__head, .mc-run__body { min-width: 0; }
+@media (min-width: 782px) { .mc-run__head { position: sticky; top: 96px; align-self: flex-start; } }
 .mc-run .mc-ph { margin-top: 40px; }
 
 /* ---------- B: outlined run cards ---------- */
@@ -153,7 +154,7 @@ a:focus-visible { outline: 2px solid var(--mc-accent); outline-offset: 3px; }
 /* ---------- C / F: full-bleed photo bands ---------- */
 .wp-block-cover.mc-band { min-height: min(742px, 82vh) !important; padding: 0; align-items: flex-end; justify-content: flex-start; }
 .mc-band--two.wp-block-cover { min-height: min(620px, 74vh) !important; }
-.mc-band::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(30, 41, 38, .55) 0%, rgba(30, 41, 38, .15) 55%, rgba(30, 41, 38, 0) 100%); pointer-events: none; }
+.mc-band::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(to top, rgba(30, 41, 38, .62) 0%, rgba(30, 41, 38, .28) 55%, rgba(30, 41, 38, .12) 100%); pointer-events: none; }
 .mc-band .wp-block-cover__inner-container { position: relative; z-index: 2; width: 100%; max-width: 1500px; margin-inline: auto; padding: 0 var(--mc-inset) 64px; box-sizing: border-box; color: #fff; }
 .mc-band__text > * { margin: 0; }
 .mc-band__h { font-family: var(--mc-display); font-size: var(--wp--preset--font-size--huge); font-weight: 800; line-height: 1; letter-spacing: -.02em; color: #fff; max-width: 11em; }
@@ -183,8 +184,8 @@ a:focus-visible { outline: 2px solid var(--mc-accent); outline-offset: 3px; }
 .mc-prices th, .mc-prices td { padding: 16px 24px; text-align: left; border: 0; border-top: 1px solid var(--mc-line); }
 .mc-prices thead th { font-family: var(--mc-display); font-size: .75rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--mc-muted); border-top: 0; background: #fff; }
 .mc-prices thead { border-bottom: 0; }
-.mc-prices .mc-price { text-align: right; white-space: nowrap; font-family: var(--mc-display); font-weight: 700; color: var(--mc-ink); width: 1%; }
-.mc-prices thead .mc-price { font-weight: 700; color: var(--mc-muted); }
+.mc-prices :is(td, th):last-child { text-align: right; white-space: nowrap; font-family: var(--mc-display); font-weight: 700; color: var(--mc-ink); width: 1%; }
+.mc-prices thead th:last-child { font-weight: 700; color: var(--mc-muted); }
 .mc-prices figcaption { margin-top: 12px; font-size: .875rem; color: var(--mc-muted); text-align: left; }
 
 /* ---------- G: reserve ---------- */
@@ -299,7 +300,7 @@ a:focus-visible { outline: 2px solid var(--mc-accent); outline-offset: 3px; }
 	.mc-prices tr { padding: 14px 16px; border-top: 1px solid var(--mc-line); }
 	.mc-prices tr:first-child { border-top: 0; }
 	.mc-prices td, .mc-prices th { padding: 0; border: 0; }
-	.mc-prices .mc-price { text-align: left; width: 100%; color: var(--mc-grey); margin-top: 2px; }
+	.mc-prices :is(td, th):last-child { text-align: left; width: 100%; color: var(--mc-grey); margin-top: 2px; }
 	.mc-step { grid-template-columns: 44px minmax(0, 1fr); }
 	.mc-wait { padding: 56px 0; }
 	.mc-footer__grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }

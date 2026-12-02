@@ -11,7 +11,7 @@ Values only; no assets, text or logos copied. Screens in `ref/` (`giant-tw-0/900
 | CTA label | #06038D (navy) on #FFFFFF pill | <1% |
 | Link blue | #316CA0 | <1% |
 | Saturated share of first screen (S>0.5, V>0.25) | measured 1.0% | far under the 15% limit |
-Our mapping: ground #FFFFFF, soft tint #F3F6F5, ink #1E2926, main/secondary slate-green #4E615C (青鈍), accent #2F6F5E sparingly, hairline #D9DFDD.
+Our mapping: ground #FFFFFF, soft tint #F3F6F5, ink #1E2926, main/secondary slate-green #4E615C (seidon, slate-green), accent #2F6F5E sparingly, hairline #D9DFDD.
 
 ## (b) Type
 - Latin body: "Open Sans" 14px / 400 / lh 20px, colour #333. Display: "Overpass" bold (800), uppercase on banners.

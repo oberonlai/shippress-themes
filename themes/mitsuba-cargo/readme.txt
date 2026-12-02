@@ -45,7 +45,12 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/row-florist.webp (reserved-for row: florists and makers); GPL-2.0-or-later / CC0
 - assets/images/band-ride-street.webp (home band two); GPL-2.0-or-later / CC0
 - assets/images/reserve-handover.webp (home reservation steps); GPL-2.0-or-later / CC0
+- assets/images/about-bench.webp (about page band); GPL-2.0-or-later / CC0
 - assets/images/demo/post-rounds.webp (sample post featured image); GPL-2.0-or-later / CC0
+
+== Copyright ==
+
+Mitsuba Cargo WordPress theme, Copyright 2026 ShipPress. Licensed under GPL-2.0-or-later. Photographs: see Photographs above. Fonts: see Fonts below.
 
 == Fonts ==
 
