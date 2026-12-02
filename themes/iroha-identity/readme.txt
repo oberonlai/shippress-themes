@@ -46,6 +46,12 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-12.webp (home journal row 2: paper samples); GPL-2.0-or-later / CC0
 - assets/images/demo/img-11.webp (copy imported into the Media Library for a journal entry); GPL-2.0-or-later / CC0
 - assets/images/demo/img-12.webp (copy imported into the Media Library for a journal entry); GPL-2.0-or-later / CC0
+- assets/images/img-13.webp (brief session at the white table; studio, process, start a brief); GPL-2.0-or-later / CC0
+- assets/images/img-14.webp (portrait, design director; people page); GPL-2.0-or-later / CC0
+- assets/images/img-15.webp (portrait, naming lead; people page); GPL-2.0-or-later / CC0
+- assets/images/img-16.webp (offset proof checked with a loupe; services); GPL-2.0-or-later / CC0
+- assets/images/img-17.webp (studio doorway and stair; studio, contact); GPL-2.0-or-later / CC0
+- assets/images/demo/img-13.webp (copy imported into the Media Library for the journal article); GPL-2.0-or-later / CC0
 - assets/images/demo/img-02.webp (copy imported into the Media Library for a journal entry); GPL-2.0-or-later / CC0
 - assets/images/marks/lowtide.svg (invented client mark); GPL-2.0-or-later / CC0
 - assets/images/marks/okra-press.svg (invented client mark); GPL-2.0-or-later / CC0

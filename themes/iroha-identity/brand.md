@@ -55,3 +55,6 @@ Home, work (four case pages), services, process, studio, people, start a brief, 
 
 ## Rules for copy
 No guarantees, no percentages, no awards or real media. People, places and prices are fictional and identical in every language.
+
+## Inner pages (stage 2)
+Studio, Work, four case pages (lowtide, okra press, marrow & kiln, norrow water), Services, Process, People, Start a brief, FAQ, Contact, Newsletter (Margin Notes), Journal and one article ("Read yesterday's boards out loud"). Every page opens with either a slate ghost-word header or a tilted single-lane strip of boards; client names stay lowercase italic with two colour dots. Prices, weeks, people and hours are identical to the home page (see above): brief session €650, naming from €6,800, mark and wordmark from €9,500, identity system from €24,000, print launch kit from €4,200, identity care €1,900 per month.
