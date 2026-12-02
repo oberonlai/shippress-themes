@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'about_0b' => 'Miru means to look. The academy took the name because the work is looking: at one decision, at a funnel drawn on paper, at a cohort defined in words, and then at the dashboard with other people in the room. Mira Okafor founded the school in 2019 and still leads it as tutor. She wanted a fixed stretch of twelve weeks, in a real studio, rather than a pile of tips. The room on the third floor at Kade 14 is set up for that looking. Pale tables, laptops, printed charts, and paper sit out where a neighbour can read them. Office hours run Monday to Friday, 10:00–18:00. Teaching sits on Tuesday and Thursday, 18:30–20:30, with a Saturday lab from 10:00–13:00.',
 	'about_0h' => 'Why the name means to look',
@@ -129,6 +129,7 @@ return array(
 	'curriculum_r3b' => 'The long table is for printouts, pens, and the slower redraw.',
 	'curriculum_r3h' => 'Saturday',
 	'curriculum_r3m' => 'Saturday, 10:00–13:00, is the lab.',
+	'date_fmt' => 'j F Y',
 	'faq_10a' => 'Choose Core Cohort at €2,400 if you can attend Tuesday, Thursday, and the Saturday lab for twelve weeks, inside a group of 14. Choose Evening Track at €1,950 if you want the same map and the same twelve weeks, and you can only keep Tuesday and Thursday, 18:30–20:30. Choose Team Room at €6,300 if three colleagues need a private review and a ritual of their own, in three stages, off the open cohort list. Choose the Saturday Workshop at €180 for a single lab day. Choose Office Hours at €320 if you want 4 × 45 min with a tutor. Choose Alumni Refresh at €260 if you have already studied at Miru and you want four weeks on a current question. Nadia will test the choice with you on the call.',
 	'faq_10q' => 'Which track should I choose?',
 	'faq_11a' => 'Mira Okafor is the founder and lead tutor. Jonas Feld teaches funnels and experiments. Aiko Brandt teaches retention and cohorts. Samir Haddad teaches SQL and data modelling. Lucía Ortega teaches product research. Tom Ivers is the programme manager and looks after the timetable, the 14 seats, and week 0. Nadia Petrov leads admissions, holds the twenty-minute call, and receives refund requests before week 2. In a cohort you will see Mira across the twelve weeks, Jonas in the funnel block, and Aiko in the cohort block. Samir and Lucía are closest to the opening question and the data behind it. The studio they share is on the third floor of Kade 14, Harbour Quarter, Northport. Office hours for a non-teaching visit are Monday to Friday, 10:00–18:00.',
@@ -205,11 +206,11 @@ return array(
 	'foot_l2' => 'Tracks',
 	'foot_l3' => 'Tutors',
 	'foot_l4' => 'Fees',
+	'foot_l5' => 'Apply',
 	'foot_l6' => 'Workshops',
 	'foot_l7' => 'FAQ',
 	'foot_l8' => 'About',
 	'foot_l9' => 'Contact',
-	'foot_l5' => 'Apply',
 	'foot_mail' => 'hello@miru-academy.example',
 	'foot_note' => 'Prices are in euros. Intakes: 12 January, 13 April and 14 September 2027.',
 	'foot_sessions' => 'Tue & Thu 18:30–20:30 · Saturday lab 10:00–13:00',
@@ -273,6 +274,7 @@ return array(
 	'room_p' => 'On Saturday the long table sits under the windows. People spread printouts, argue quietly over one definition, and leave with a single page their team can use on Monday.',
 	'seam_l' => 'The cohort at work',
 	'seam_r' => 'The table: laptop, printouts and coffee',
+	'search_results' => 'Search results for: %s',
 	'st1_d' => 'Priya, a growth product manager on a subscription app, used the twelve weeks to rebuild how her team reviews the onboarding funnel. She took home a paper sketch and a standing agenda, and stopped opening the dashboard before the question was written down.',
 	'st1_n' => 'Priya · growth product manager',
 	'st2_d' => 'Ben, a marketer at a travel startup, wrote his first cohort retention report during weeks 6–9. He kept Aiko’s definitions and now reads the same cut of the data in the Monday meeting, instead of a fresh export each time.',
