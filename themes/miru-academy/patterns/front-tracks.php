@@ -60,7 +60,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"mi-textlink"} -->
-<p class="mi-textlink"><a href="<?php echo miru_academy_url( '/tracks/' ); ?>"><?php echo esc_html( miru_academy_t( 'tracks_cta' ) ); ?></a></p>
+<p class="mi-textlink"><a href="<?php echo miru_academy_url( '/tracks/' ); ?>"><?php echo esc_html( miru_academy_t( 'trk_link_core' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -90,7 +90,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"mi-textlink"} -->
-<p class="mi-textlink"><a href="<?php echo miru_academy_url( '/tracks/' ); ?>"><?php echo esc_html( miru_academy_t( 'tracks_cta' ) ); ?></a></p>
+<p class="mi-textlink"><a href="<?php echo miru_academy_url( '/tracks/' ); ?>"><?php echo esc_html( miru_academy_t( 'trk_link_evening' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -120,7 +120,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"mi-textlink"} -->
-<p class="mi-textlink"><a href="<?php echo miru_academy_url( '/tracks/' ); ?>"><?php echo esc_html( miru_academy_t( 'tracks_cta' ) ); ?></a></p>
+<p class="mi-textlink"><a href="<?php echo miru_academy_url( '/tracks/' ); ?>"><?php echo esc_html( miru_academy_t( 'trk_link_team' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

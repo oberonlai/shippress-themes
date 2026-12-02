@@ -73,7 +73,11 @@
 <div class="wp-block-group mi-strip"><!-- wp:group {"className":"mi-wrap","layout":{"type":"default"}} -->
 <div class="wp-block-group mi-wrap"><!-- wp:group {"className":"mi-tiles","layout":{"type":"default"}} -->
 <div class="wp-block-group mi-tiles"><!-- wp:group {"className":"mi-tile","layout":{"type":"default"}} -->
-<div class="wp-block-group mi-tile"><!-- wp:paragraph {"className":"mi-tile__l"} -->
+<div class="wp-block-group mi-tile"><!-- wp:html -->
+<svg class="mi-tile__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 5h16l-6 7v6l-4 2v-8z"/></svg>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"className":"mi-tile__l"} -->
 <p class="mi-tile__l"><?php echo esc_html( miru_academy_t( 'tile1_l' ) ); ?></p>
 <!-- /wp:paragraph -->
 
@@ -87,7 +91,11 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"mi-tile","layout":{"type":"default"}} -->
-<div class="wp-block-group mi-tile"><!-- wp:paragraph {"className":"mi-tile__l"} -->
+<div class="wp-block-group mi-tile"><!-- wp:html -->
+<svg class="mi-tile__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 20V10M12 20V4M19 20v-7"/></svg>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"className":"mi-tile__l"} -->
 <p class="mi-tile__l"><?php echo esc_html( miru_academy_t( 'tile2_l' ) ); ?></p>
 <!-- /wp:paragraph -->
 
@@ -107,7 +115,11 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"mi-tile","layout":{"type":"default"}} -->
-<div class="wp-block-group mi-tile"><!-- wp:paragraph {"className":"mi-tile__l"} -->
+<div class="wp-block-group mi-tile"><!-- wp:html -->
+<svg class="mi-tile__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.5"/><path d="M3 20c0-3.5 2.7-6 6-6s6 2.5 6 6M15 14.5c3 0 6 1.5 6 5.5"/></svg>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"className":"mi-tile__l"} -->
 <p class="mi-tile__l"><?php echo esc_html( miru_academy_t( 'tile4_l' ) ); ?></p>
 <!-- /wp:paragraph -->
 
@@ -121,7 +133,11 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"mi-tile","layout":{"type":"default"}} -->
-<div class="wp-block-group mi-tile"><!-- wp:paragraph {"className":"mi-tile__l"} -->
+<div class="wp-block-group mi-tile"><!-- wp:html -->
+<svg class="mi-tile__icon" viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 12a8 8 0 0 1 14-5.3L20 9M20 4v5h-5M20 12a8 8 0 0 1-14 5.3L4 15M4 20v-5h5"/></svg>
+<!-- /wp:html -->
+
+<!-- wp:paragraph {"className":"mi-tile__l"} -->
 <p class="mi-tile__l"><?php echo esc_html( miru_academy_t( 'tile5_l' ) ); ?></p>
 <!-- /wp:paragraph -->
 
