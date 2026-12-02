@@ -167,7 +167,7 @@ return array(
 	'room_h' => 'The Saturday table',
 	'room_p' => 'On Saturday the long table sits under the windows. People spread printouts, argue quietly over one definition, and leave with a single page their team can use on Monday.',
 	'seam_l' => 'The cohort at work',
-	'seam_r' => 'The table',
+	'seam_r' => 'The table: laptop, printouts and coffee',
 	'st1_d' => 'Priya, a growth product manager on a subscription app, used the twelve weeks to rebuild how her team reviews the onboarding funnel. She took home a paper sketch and a standing agenda, and stopped opening the dashboard before the question was written down.',
 	'st1_n' => 'Priya · growth product manager',
 	'st2_d' => 'Ben, a marketer at a travel startup, wrote his first cohort retention report during weeks 6–9. He kept Aiko’s definitions and now reads the same cut of the data in the Monday meeting, instead of a fresh export each time.',

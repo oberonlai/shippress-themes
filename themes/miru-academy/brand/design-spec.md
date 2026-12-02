@@ -44,7 +44,7 @@ Imagery: **photo** — documentary, bright high-key real photographs (stage-a IM
 
 **(3) KV checklist** (all in the home first screen at 1440×900, all visible)
 
-| # | 參考站元素 | 我們的對應 | 位置 | 動態 | 用哪張圖 |
+| # | Reference element | Our counterpart | Position | Motion | Image |
 |---|---|---|---|---|---|
 | 1 | Cyan→azure gradient field with dot texture | Cobalt→azure 135deg gradient strip with 14px dot texture carrying the card row; cobalt panel right of the photo | hero foot (full-bleed strip) + right column | static (none) | — |
 | 2 | Mentor portrait tiles (duotone) | Photo tile of the tutor's hand tracing a funnel, 18% cobalt multiply | card row, slot 3 | static in hero (no reveal); stagger fade repeated below the fold, see note | img-02 |
@@ -57,7 +57,7 @@ Note on #2/#3 motion: hero may not use `sp-reveal` (rule). The tile fade-in is r
 
 ---
 
-## 3. 首屏構圖 (hero)
+## 3. First-screen composition (hero)
 
 **hero_composition: split-photo-left · hero_text: below-photo · hero_footer: card-row · hero_fingerprint: split-photo-left/below-photo/card-row**
 
@@ -206,7 +206,7 @@ STYLE: `bright high-key documentary photograph, natural window light, modern int
 - i18n semantic keys: `forms_email`, `forms_subscribe`, `forms_mail_notice`, `forms_mail_subject`, plus contact fallback label/subject — in all five languages (en, zh-TW, ja, fr, de), localised not literal.
 - No reveal on forms; no form in the home first screen.
 
-## 14. Similarity target (≈80%) — 相似度對照表
+## 14. Similarity target (≈80%)
 
 | Dimension | Reference value (token) | Miru value |
 |---|---|---|
@@ -245,3 +245,4 @@ Photos, copy, logos are all our own.
 - [ ] Newsletter slot on home §10 and footer, email + submit visible without plugins.
 - [ ] First-screen saturation ≤55%; fonts Figtree/Manrope + Noto Sans TC/JP via theme.json fontFace.
 - [ ] 390px: no vertical text, no overlapping labels, no horizontal overflow; auto-gates pass.
+NOTE hero deviation: H1 card holds the headline only; lead sentence + ghost button sit in the right column beside it (keeps tile row in first screen)
