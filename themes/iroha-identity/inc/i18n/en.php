@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_img04' => 'Folded teal towels, a coral-edged blank tote and blank cards on a bench',
 	'alt_img05' => 'Three blank ochre and black book covers and spines beside a bone folder',
@@ -58,6 +58,7 @@ return array(
 	'contact_mail_subject' => 'Message to Iroha Identity',
 	'contact_p1' => 'Mill Yard 48, second floor, Easton. Tram stop Mill Yard, four minutes on foot. Studio visits are by appointment.',
 	'contact_p2' => 'Monday–Thursday 9:30–18:00, Friday 9:30–16:00. Closed weekends.',
+	'date_fmt' => 'j F Y',
 	'dtag_audit' => 'Audit',
 	'dtag_grid' => 'Grid',
 	'dtag_guidelines' => 'Guidelines',
@@ -154,6 +155,11 @@ return array(
 	'intro_p2' => 'The count since 2015 is 64 identities and 41 names. Some engagements are a name, some a mark and a system, some a print kit after the identity is already standing. lowtide, okra press, marrow &amp; kiln and norrow water are four of the identities on the wall. ottoline bakehouse, mossgrave and kestry sit in the smaller work. Nothing on this site is a prize, a press clipping or a performance figure. The work is the names, the paper and the marks drawn last.',
 	'jr_eyebrow' => 'Journal',
 	'jr_intro' => 'The journal publishes notes from the table: how a name is tested on paper, how a palette stays quiet, how type and lettering share one grid. Two recent pieces sit here as rows.',
+	'k03417db0' => 'since 2015 ·',
+	'k4da065af' => 'iroha',
+	'kca78eec7' => 'hello@iroha-identity.example',
+	'kcf04f30f' => 'brief · listen · name · system · mark ·',
+	'kd11cef46' => 'name · system · mark ·',
 	'letter_eyebrow' => 'Margin Notes',
 	'letter_h' => 'One letter a month on names and marks.',
 	'letter_p' => 'Margin Notes is one letter a month, sent on the first Tuesday. Each letter is a single essay on a name or a mark we have been working through, written in the same voice as the studio. Leave an email and your mail app opens with a request to subscribe. You are not subscribed until that message is sent.',
@@ -385,6 +391,7 @@ return array(
 	'proc_eyebrow' => 'Process',
 	'proc_h2' => 'Fourteen weeks, five stages.',
 	'proc_lead' => 'A naming and mark engagement runs fourteen weeks from the half-day brief to handover. The name stage drops out when you are keeping the name you have. Fees are fixed after the brief session, in euros, excluding VAT.',
+	'search_results' => 'Search results for: %s',
 	'single_tags' => 'Tags: ',
 	'small_1' => 'ottoline bakehouse',
 	'small_1_what' => 'mark refresh',
