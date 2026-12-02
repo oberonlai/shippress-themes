@@ -11,7 +11,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--cream","tagName":"section","align":"full","anchor":"fees","layout":{"type":"default"}} -->
 <section id="fees" class="wp-block-group alignfull tk-sec tk-sec--cream"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Fees"><span class="sp-reveal sp-reveal--up" aria-hidden="true">F</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a006300ef' ) ); ?>"><?php echo toki_workshops_word( 'a006300ef' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'fees_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:group {"className":"tk-feepanel","layout":{"type":"default"}} -->

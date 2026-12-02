@@ -43,6 +43,21 @@ function toki_workshops_t( $key ) {
 }
 
 /**
+ * Kinetic word: the translated word split into one reveal span per character (spaces become non-breaking).
+ *
+ * @param string $key Translation key of the word.
+ * @return string
+ */
+function toki_workshops_word( $key ) {
+	$chars = preg_split( '//u', toki_workshops_t( $key ), -1, PREG_SPLIT_NO_EMPTY );
+	$out   = '';
+	foreach ( (array) $chars as $c ) {
+		$out .= '<span class="sp-reveal sp-reveal--up" aria-hidden="true">' . ( ' ' === $c ? '&#160;' : esc_html( $c ) ) . '</span>';
+	}
+	return $out;
+}
+
+/**
  * <html lang>: on a site still set to English whose sample content is in another language, the content's language.
  *
  * @param string $output The lang/dir attributes.

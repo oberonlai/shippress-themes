@@ -25,7 +25,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","anchor":"studio","layout":{"type":"default"}} -->
 <section id="studio" class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Studio"><span class="sp-reveal sp-reveal--up" aria-hidden="true">S</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">u</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">d</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">i</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a8bc227fe' ) ); ?>"><?php echo toki_workshops_word( 'a8bc227fe' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'ct_st_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-lead"} -->
@@ -69,7 +69,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page tk-sec--cream","tagName":"section","align":"full","anchor":"hours","layout":{"type":"default"}} -->
 <section id="hours" class="wp-block-group alignfull tk-sec tk-sec--page tk-sec--cream"><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Hours"><span class="sp-reveal sp-reveal--up" aria-hidden="true">H</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">u</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a6a7e7316' ) ); ?>"><?php echo toki_workshops_word( 'a6a7e7316' ); ?></p>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:heading {"level":3,"className":"tk-h3"} -->
@@ -89,7 +89,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","anchor":"write","layout":{"type":"default"}} -->
 <section id="write" class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Write"><span class="sp-reveal sp-reveal--up" aria-hidden="true">W</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">i</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a1129c0e4' ) ); ?>"><?php echo toki_workshops_word( 'a1129c0e4' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'ct_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->

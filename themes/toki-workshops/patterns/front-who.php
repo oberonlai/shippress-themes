@@ -11,7 +11,7 @@
 <!-- wp:group {"className":"tk-sec","tagName":"section","align":"full","anchor":"who","layout":{"type":"default"}} -->
 <section id="who" class="wp-block-group alignfull tk-sec"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Who"><span class="sp-reveal sp-reveal--up" aria-hidden="true">W</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">h</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a4ee97212' ) ); ?>"><?php echo toki_workshops_word( 'a4ee97212' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'who_h' ) ); ?></h2>
 <!-- /wp:heading --></div>

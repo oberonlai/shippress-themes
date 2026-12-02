@@ -11,7 +11,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--cream","tagName":"section","align":"full","anchor":"stories","layout":{"type":"default"}} -->
 <section id="stories" class="wp-block-group alignfull tk-sec tk-sec--cream"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Stories"><span class="sp-reveal sp-reveal--up" aria-hidden="true">S</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">i</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'acbb37401' ) ); ?>"><?php echo toki_workshops_word( 'acbb37401' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'stories_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:html -->

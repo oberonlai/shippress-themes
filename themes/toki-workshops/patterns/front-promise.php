@@ -11,7 +11,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--promise","tagName":"section","align":"full","anchor":"promise","layout":{"type":"default"}} -->
 <section id="promise" class="wp-block-group alignfull tk-sec tk-sec--promise"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Promise"><span class="sp-reveal sp-reveal--up" aria-hidden="true">P</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">m</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">i</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'aa5a3f0f2' ) ); ?>"><?php echo toki_workshops_word( 'aa5a3f0f2' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'promise_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:group {"className":"tk-col","layout":{"type":"default"}} -->

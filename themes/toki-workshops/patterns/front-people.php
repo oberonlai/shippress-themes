@@ -11,7 +11,7 @@
 <!-- wp:group {"className":"tk-sec","tagName":"section","align":"full","anchor":"people","layout":{"type":"default"}} -->
 <section id="people" class="wp-block-group alignfull tk-sec"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="People"><span class="sp-reveal sp-reveal--up" aria-hidden="true">P</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">p</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">l</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a78386ec8' ) ); ?>"><?php echo toki_workshops_word( 'a78386ec8' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'people_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:group {"className":"tk-people","layout":{"type":"default"}} -->

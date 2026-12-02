@@ -27,7 +27,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","anchor":"latest","layout":{"type":"default"}} -->
 <section id="latest" class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="News"><span class="sp-reveal sp-reveal--up" aria-hidden="true">N</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">w</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'add1ba187' ) ); ?>"><?php echo toki_workshops_word( 'add1ba187' ); ?></p>
 <!-- /wp:html --><!-- wp:paragraph {"className":"tk-lead"} -->
 <p class="tk-lead"><?php echo esc_html( toki_workshops_t( 'nw_lead' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:query {"query":{"perPage":9,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"className":"tk-list","layout":{"type":"default"}} -->

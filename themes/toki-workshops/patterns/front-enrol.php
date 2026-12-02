@@ -16,7 +16,7 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"tk-enrol__panel","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-enrol__panel"><!-- wp:html -->
-<p class="tk-word sp-stagger tk-word--light" role="img" aria-label="Enrol"><span class="sp-reveal sp-reveal--up" aria-hidden="true">E</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">n</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">l</span></p>
+<p class="tk-word sp-stagger tk-word--light" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a66b05cf9' ) ); ?>"><?php echo toki_workshops_word( 'a66b05cf9' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2 tk-h2--on-red"} -->
 <h2 class="wp-block-heading tk-h2 tk-h2--on-red"><?php echo esc_html( toki_workshops_t( 'enrol_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-lead tk-lead--light"} -->

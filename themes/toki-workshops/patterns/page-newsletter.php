@@ -25,7 +25,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","anchor":"receive","layout":{"type":"default"}} -->
 <section id="receive" class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Letter"><span class="sp-reveal sp-reveal--up" aria-hidden="true">L</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a17a53d1a' ) ); ?>"><?php echo toki_workshops_word( 'a17a53d1a' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'nl_r_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-lead"} -->
@@ -37,7 +37,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page tk-sec--cream","tagName":"section","align":"full","anchor":"join","layout":{"type":"default"}} -->
 <section id="join" class="wp-block-group alignfull tk-sec tk-sec--page tk-sec--cream"><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Join"><span class="sp-reveal sp-reveal--up" aria-hidden="true">J</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">i</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">n</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'aa286d999' ) ); ?>"><?php echo toki_workshops_word( 'aa286d999' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'nl_h' ) ); ?></h2>
 <!-- /wp:heading --><?php echo shippress_form_slot( array(

@@ -11,7 +11,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--night","tagName":"section","align":"full","anchor":"dates","layout":{"type":"default"}} -->
 <section id="dates" class="wp-block-group alignfull tk-sec tk-sec--night"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Dates"><span class="sp-reveal sp-reveal--up" aria-hidden="true">D</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">a</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a5f0ca3e8' ) ); ?>"><?php echo toki_workshops_word( 'a5f0ca3e8' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2 tk-h2--light"} -->
 <h2 class="wp-block-heading tk-h2 tk-h2--light"><?php echo esc_html( toki_workshops_t( 'dates_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-lead tk-lead--light"} -->

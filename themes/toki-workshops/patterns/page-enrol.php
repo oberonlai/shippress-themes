@@ -31,7 +31,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--night","tagName":"section","align":"full","anchor":"dates","layout":{"type":"default"}} -->
 <section id="dates" class="wp-block-group alignfull tk-sec tk-sec--night"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Dates"><span class="sp-reveal sp-reveal--up" aria-hidden="true">D</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">a</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a5f0ca3e8' ) ); ?>"><?php echo toki_workshops_word( 'a5f0ca3e8' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2 tk-h2--light"} -->
 <h2 class="wp-block-heading tk-h2 tk-h2--light"><?php echo esc_html( toki_workshops_t( 'dates_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-lead tk-lead--light"} -->
@@ -80,7 +80,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--cream","tagName":"section","align":"full","anchor":"fees","layout":{"type":"default"}} -->
 <section id="fees" class="wp-block-group alignfull tk-sec tk-sec--cream"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Fees"><span class="sp-reveal sp-reveal--up" aria-hidden="true">F</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a006300ef' ) ); ?>"><?php echo toki_workshops_word( 'a006300ef' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'fees_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:group {"className":"tk-feepanel","layout":{"type":"default"}} -->
@@ -107,7 +107,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","anchor":"process","layout":{"type":"default"}} -->
 <section id="process" class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Process"><span class="sp-reveal sp-reveal--up" aria-hidden="true">P</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">c</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">s</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'ab6ec7abe' ) ); ?>"><?php echo toki_workshops_word( 'ab6ec7abe' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'en_pr_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p tk-p--wide"} -->
@@ -167,7 +167,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec tk-sec--page tk-sec--cream","tagName":"section","align":"full","anchor":"payment","layout":{"type":"default"}} -->
 <section id="payment" class="wp-block-group alignfull tk-sec tk-sec--page tk-sec--cream"><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Payment"><span class="sp-reveal sp-reveal--up" aria-hidden="true">P</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">a</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">y</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">m</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">e</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">n</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">t</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'ac453a4b8' ) ); ?>"><?php echo toki_workshops_word( 'ac453a4b8' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'en_pay_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->
@@ -177,7 +177,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"tk-sec","tagName":"section","align":"full","anchor":"faq","layout":{"type":"default"}} -->
 <section id="faq" class="wp-block-group alignfull tk-sec"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="FAQ"><span class="sp-reveal sp-reveal--up" aria-hidden="true">F</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">A</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">Q</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a1fe917b0' ) ); ?>"><?php echo toki_workshops_word( 'a1fe917b0' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'faq_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:group {"className":"tk-faq","layout":{"type":"default"}} -->
@@ -208,7 +208,7 @@
 <!-- wp:group {"className":"tk-sec tk-sec--page","tagName":"section","align":"full","anchor":"enrol","layout":{"type":"default"}} -->
 <section id="enrol" class="wp-block-group alignfull tk-sec tk-sec--page"><!-- wp:group {"className":"tk-in tk-col","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-in tk-col"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="Enrol"><span class="sp-reveal sp-reveal--up" aria-hidden="true">E</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">n</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">r</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">o</span><span class="sp-reveal sp-reveal--up" aria-hidden="true">l</span></p>
+<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a66b05cf9' ) ); ?>"><?php echo toki_workshops_word( 'a66b05cf9' ); ?></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'en_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-p"} -->
