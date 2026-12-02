@@ -12,7 +12,7 @@ Iroha Identity is a naming and identity studio theme: a white table, serif names
 
 A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See README.md for the design notes, templates and patterns.
 
-Fonts: Newsreader (headings, client names, prices) and Instrument Sans (reading text, navigation, tags); both under the SIL Open Font License 1.1.
+Fonts: Newsreader (headings, client names, prices) and Instrument Sans (reading text, navigation, tags); Noto Serif TC and Noto Serif JP (subsets, headings on the Traditional Chinese and Japanese pages); all under the SIL Open Font License 1.1.
 
 == Installation ==
 
