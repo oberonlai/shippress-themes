@@ -44,7 +44,16 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-10.webp (home studio block and contact page: founder portrait); GPL-2.0-or-later / CC0
 - assets/images/img-11.webp (home journal row 1: pencils and tracing paper); GPL-2.0-or-later / CC0
 - assets/images/img-12.webp (home journal row 2: paper samples); GPL-2.0-or-later / CC0
-- assets/images/demo/img-11.webp, img-12.webp, img-02.webp (copies imported into the Media Library for the journal entries); GPL-2.0-or-later / CC0
+- assets/images/demo/img-11.webp (copy imported into the Media Library for a journal entry); GPL-2.0-or-later / CC0
+- assets/images/demo/img-12.webp (copy imported into the Media Library for a journal entry); GPL-2.0-or-later / CC0
+- assets/images/demo/img-02.webp (copy imported into the Media Library for a journal entry); GPL-2.0-or-later / CC0
+- assets/images/marks/lowtide.svg (invented client mark); GPL-2.0-or-later / CC0
+- assets/images/marks/okra-press.svg (invented client mark); GPL-2.0-or-later / CC0
+- assets/images/marks/marrow-and-kiln.svg (invented client mark); GPL-2.0-or-later / CC0
+- assets/images/marks/norrow-water.svg (invented client mark); GPL-2.0-or-later / CC0
+- assets/images/marks/ottoline.svg (invented client mark); GPL-2.0-or-later / CC0
+- assets/images/marks/mossgrave.svg (invented client mark); GPL-2.0-or-later / CC0
+- assets/images/marks/kestry.svg (invented client mark); GPL-2.0-or-later / CC0
 
 == Copyright ==
 
