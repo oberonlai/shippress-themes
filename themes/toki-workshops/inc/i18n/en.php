@@ -120,7 +120,7 @@ return array(
 	'hero_h1' => 'Hold the room.',
 	'hero_pause' => 'Pause the slideshow',
 	'hero_price' => '12 places · €1,280 the series',
-	'hero_sub' => 'Four Thursdays on opening, questioning, disagreeing and deciding, with twelve people and two facilitators.',
+	'hero_sub' => 'Four Thursdays on opening, questioning, disagreeing and deciding, in a room of twelve.',
 	'home_label' => 'Toki Workshops, home',
 	'menu_label' => 'Main menu',
 	'nav_about' => 'About',

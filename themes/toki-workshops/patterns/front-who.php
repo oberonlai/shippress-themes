@@ -15,8 +15,8 @@
 <!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'who_h' ) ); ?></h2>
 <!-- /wp:heading --></div>
-<!-- /wp:group --><!-- wp:group {"className":"tk-in tk-cells sp-stagger","layout":{"type":"default"}} -->
-<div class="wp-block-group tk-in tk-cells sp-stagger"><!-- wp:group {"className":"tk-cell sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<!-- /wp:group --><!-- wp:group {"className":"tk-in tk-cells tk-cells--who sp-stagger","layout":{"type":"default"}} -->
+<div class="wp-block-group tk-in tk-cells tk-cells--who sp-stagger"><!-- wp:group {"className":"tk-cell sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group tk-cell sp-reveal sp-reveal--up"><!-- wp:html -->
 <figure class="tk-cell__img"><img src="<?php echo toki_workshops_img( 'p09.webp' ); ?>" alt="<?php echo toki_workshops_a( 'alt_p09' ); ?>" width="720" height="480"/></figure>
 <!-- /wp:html --><!-- wp:paragraph {"className":"tk-eyebrow"} -->
