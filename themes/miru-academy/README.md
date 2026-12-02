@@ -12,3 +12,23 @@ Miru Academy is a WordPress theme for a twelve-week product-analytics school aim
 Design notes: `brand.md`, `brand/design-spec.md`, `brand/reference.md`.
 
 License: GPL-2.0-or-later.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/miru-academy/home-desktop.webp" width="640" alt="Miru Academy home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/miru-academy/home-mobile.webp" width="200" alt="Miru Academy home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/miru-academy/about-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/miru-academy/news-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/miru-academy/article-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/miru-academy/category-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/miru-academy/tag-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/miru-academy/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/miru-academy/contact-desktop.webp) · [mobile](https://shots.codotx.com/miru-academy/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/miru-academy/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/miru-academy/ja/home-desktop.webp) · [fr](https://shots.codotx.com/miru-academy/fr/home-desktop.webp) · [de](https://shots.codotx.com/miru-academy/de/home-desktop.webp)
+<!-- screenshots:end -->
