@@ -46,6 +46,22 @@
 <p class="mi-foot__link"><a href="<?php echo miru_academy_url( '/apply/' ); ?>"><?php echo esc_html( miru_academy_t( 'foot_l5' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 
+<!-- wp:paragraph {"className":"mi-foot__link"} -->
+<p class="mi-foot__link"><a href="<?php echo miru_academy_url( '/workshops/' ); ?>"><?php echo esc_html( miru_academy_t( 'foot_l6' ) ); ?></a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"mi-foot__link"} -->
+<p class="mi-foot__link"><a href="<?php echo miru_academy_url( '/faq/' ); ?>"><?php echo esc_html( miru_academy_t( 'foot_l7' ) ); ?></a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"mi-foot__link"} -->
+<p class="mi-foot__link"><a href="<?php echo miru_academy_url( '/about/' ); ?>"><?php echo esc_html( miru_academy_t( 'foot_l8' ) ); ?></a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"mi-foot__link"} -->
+<p class="mi-foot__link"><a href="<?php echo miru_academy_url( '/contact/' ); ?>"><?php echo esc_html( miru_academy_t( 'foot_l9' ) ); ?></a></p>
+<!-- /wp:paragraph -->
+
 </div>
 <!-- /wp:group -->
 
