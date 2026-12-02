@@ -43,19 +43,31 @@ function toki_workshops_t( $key ) {
 }
 
 /**
- * Kinetic word: the translated word split into one reveal span per character (spaces become non-breaking).
+ * Kinetic word: paragraphs with the class tk-word (literal block markup in the patterns) are split into one reveal span per character on output.
  *
- * @param string $key Translation key of the word.
+ * @param string $content Rendered block HTML.
+ * @param array  $block   Parsed block.
  * @return string
  */
-function toki_workshops_word( $key ) {
-	$chars = preg_split( '//u', toki_workshops_t( $key ), -1, PREG_SPLIT_NO_EMPTY );
-	$out   = '';
-	foreach ( (array) $chars as $c ) {
-		$out .= '<span class="sp-reveal sp-reveal--up" aria-hidden="true">' . ( ' ' === $c ? '&#160;' : esc_html( $c ) ) . '</span>';
+function toki_workshops_render_word( $content, $block ) {
+	if ( 'core/paragraph' !== ( $block['blockName'] ?? '' ) || false === strpos( $content, 'tk-word' ) || false !== strpos( $content, 'sp-reveal' ) ) {
+		return $content;
 	}
-	return $out;
+	return preg_replace_callback(
+		'#<p class="([^"]*\btk-word\b[^"]*)">([^<]*)</p>#u',
+		function ( $m ) {
+			$text  = html_entity_decode( $m[2], ENT_QUOTES, 'UTF-8' );
+			$chars = preg_split( '//u', $text, -1, PREG_SPLIT_NO_EMPTY );
+			$out   = '';
+			foreach ( (array) $chars as $c ) {
+				$out .= '<span class="sp-reveal sp-reveal--up" aria-hidden="true">' . ( ' ' === $c ? '&#160;' : esc_html( $c ) ) . '</span>';
+			}
+			return '<p class="' . $m[1] . '" role="img" aria-label="' . esc_attr( $text ) . '">' . $out . '</p>';
+		},
+		$content
+	);
 }
+add_filter( 'render_block', 'toki_workshops_render_word', 10, 2 );
 
 /**
  * <html lang>: on a site still set to English whose sample content is in another language, the content's language.

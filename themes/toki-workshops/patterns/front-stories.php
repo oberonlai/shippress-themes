@@ -10,9 +10,9 @@
 ?>
 <!-- wp:group {"className":"tk-sec tk-sec--cream","tagName":"section","align":"full","anchor":"stories","layout":{"type":"default"}} -->
 <section id="stories" class="wp-block-group alignfull tk-sec tk-sec--cream"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
-<div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'acbb37401' ) ); ?>"><?php echo toki_workshops_word( 'acbb37401' ); ?></p>
-<!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
+<div class="wp-block-group tk-in"><!-- wp:paragraph {"className":"tk-word sp-stagger"} -->
+<p class="tk-word sp-stagger"><?php echo esc_html( toki_workshops_t( 'acbb37401' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'stories_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:html -->
 <figure class="tk-stories__img"><img src="<?php echo toki_workshops_img( 'p13.webp' ); ?>" alt="<?php echo toki_workshops_a( 'alt_p13' ); ?>" width="1280" height="542"/></figure>

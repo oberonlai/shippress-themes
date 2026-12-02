@@ -10,9 +10,9 @@
 ?>
 <!-- wp:group {"className":"tk-sec","tagName":"section","align":"full","anchor":"day","layout":{"type":"default"}} -->
 <section id="day" class="wp-block-group alignfull tk-sec"><!-- wp:group {"className":"tk-in","layout":{"type":"default"}} -->
-<div class="wp-block-group tk-in"><!-- wp:html -->
-<p class="tk-word sp-stagger" role="img" aria-label="<?php echo esc_attr( toki_workshops_t( 'a03727ac4' ) ); ?>"><?php echo toki_workshops_word( 'a03727ac4' ); ?></p>
-<!-- /wp:html --><!-- wp:heading {"className":"tk-h2"} -->
+<div class="wp-block-group tk-in"><!-- wp:paragraph {"className":"tk-word sp-stagger"} -->
+<p class="tk-word sp-stagger"><?php echo esc_html( toki_workshops_t( 'a03727ac4' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"className":"tk-h2"} -->
 <h2 class="wp-block-heading tk-h2"><?php echo esc_html( toki_workshops_t( 'day_h' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"tk-lead"} -->
 <p class="tk-lead"><?php echo esc_html( toki_workshops_t( 'day_intro' ) ); ?></p>
