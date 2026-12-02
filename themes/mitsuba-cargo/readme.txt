@@ -14,7 +14,7 @@ A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-t
 
 The front page opens on a framed strip photograph beside a heavy headline, a caps line and one pill, with a three-cell booking bar docked underneath. It continues with a short narrative, three outlined run cards, a full-bleed parallax photo band, ruled reserved-for rows, four first-run figures that count up once with the price list, a second parallax band, three reservation steps in prose beside an FAQ, and a waitlist slot.
 
-Fonts: Outfit (headings, figures and buttons) and Public Sans (reading text, navigation and forms), both under the SIL Open Font License 1.1.
+Fonts: Outfit (headings, figures and buttons), Public Sans (reading text, navigation and forms) and Noto Sans TC (zh-TW headings, subset), all under the SIL Open Font License 1.1.
 
 == Installation ==
 
@@ -60,6 +60,7 @@ Mitsuba Cargo WordPress theme, Copyright 2026 ShipPress. Licensed under GPL-2.0-
 
 - assets/fonts/outfit-variable-latin.woff2: Outfit, SIL Open Font License 1.1 (assets/fonts/OFL-Outfit.txt)
 - assets/fonts/public-sans-variable-latin.woff2: Public Sans, SIL Open Font License 1.1 (assets/fonts/OFL-PublicSans.txt)
+- assets/fonts/noto-sans-tc-zh-tw-700.woff2: Noto Sans TC, SIL Open Font License 1.1 (assets/fonts/OFL-NotoSansTC.txt)
 
 == Changelog ==
 
