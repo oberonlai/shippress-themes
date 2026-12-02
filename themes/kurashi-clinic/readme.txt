@@ -71,6 +71,9 @@ Kurashi Clinic WordPress Theme, (C) 2026 ShipPress
 Kurashi Clinic is distributed under the terms of the GNU GPL v2 or later.
 
 == Changelog ==
+= 1.0.2 =
+* Fix dead links: the stat tiles of the sample content linked to #main, an id the template no longer has since 1.0.1. They now link to the main element (#wp--skip-link--target).
+
 = 1.0.1 =
 * Fix dead link: the wide page template gave its main element a fixed id, so the skip-to-content link (#wp--skip-link--target) pointed at nothing on inner pages. The id is now added by WordPress, like on the front page.
 
