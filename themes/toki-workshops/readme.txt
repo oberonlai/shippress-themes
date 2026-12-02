@@ -14,7 +14,7 @@ A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-t
 
 The home page is one long conversion page. It opens on a photo window inset on a night frame; four thin vermilion lines are drawn from the colleagues to the question being pinned, three scenes cross-fade, a solid vermilion panel holds the headline, and a booking bar of three cohorts (with a pause disc) sits underneath. It continues with a narrow promise column, three open ruled cells for a day, a parallax photograph of the room, four dated hairline rows, who the series is for, three cohorts on night, a dotted-leader fee panel, the facilitators, three participant stories, five questions and one enrolment block. Every section opens with a vermilion Latin word that appears letter by letter.
 
-Fonts: Fraunces (headings), Source Serif 4 (reading text, navigation, buttons and forms), under the SIL Open Font License 1.1.
+Fonts: Fraunces (headings), Source Serif 4 (reading text, navigation, buttons and forms), Noto Serif TC and Noto Serif JP (subsets of the Traditional Chinese and Japanese headings), under the SIL Open Font License 1.1.
 
 == Installation ==
 
@@ -60,4 +60,4 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 
 == Copyright ==
 
-Toki Workshops WordPress theme, (C) 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs in assets/images are AI-generated for this theme and released under GPL-2.0-or-later / CC0. Bundled fonts are under the SIL Open Font License 1.1 (see assets/fonts/OFL-*.txt). Fonts: Fraunces, Source Serif 4.
+Toki Workshops WordPress theme, (C) 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs in assets/images are AI-generated for this theme and released under GPL-2.0-or-later / CC0. Bundled fonts are under the SIL Open Font License 1.1 (see assets/fonts/OFL-*.txt). Fonts: Fraunces, Source Serif 4, Noto Serif TC, Noto Serif JP.

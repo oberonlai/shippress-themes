@@ -458,3 +458,35 @@ html:not(.sp-no-motion) .tk-mw .tk-seg--1 .tk-fill, .tk-mw .tk-seg--1 .tk-fill {
 .tk-h2 + .tk-lead { margin-top: 20px; }
 .tk-row--long .tk-row__t > .tk-row__p:first-child { margin-top: 2px; }
 .tk-h2 + .tk-p, .tk-h2 + .tk-lead { margin-top: 20px; }
+
+/* Languages: zh-TW and ja use a bundled Noto Serif subset for headings (CJK characters only; Latin and figures stay in Fraunces / Source Serif 4) */
+:root:lang(zh) {
+	--wp--preset--font-family--display: "Fraunces", "Noto Serif TC", "Noto Serif CJK TC", serif;
+	--wp--preset--font-family--body: "Source Serif 4", "Songti TC", "PMingLiU", "Noto Serif CJK TC", serif;
+}
+:root:lang(ja) {
+	--wp--preset--font-family--display: "Fraunces", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+	--wp--preset--font-family--body: "Source Serif 4", "Hiragino Mincho ProN", "Yu Mincho", "Noto Serif CJK JP", serif;
+}
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; letter-spacing: .03em; line-break: strict; }
+:is(:lang(zh), :lang(ja)) :is(h1, h2, h3, h4, .tk-word, .tk-brand) { letter-spacing: .02em; }
+:is(:lang(zh), :lang(ja)) :is(em, i, cite, .tk-quote__q) { font-style: normal; }
+:is(:lang(zh), :lang(ja)) :is(.tk-eyebrow, .tk-seg__n, .tk-footer__h) { letter-spacing: .1em; text-transform: none; }
+:is(:lang(zh), :lang(ja)) .tk-h1 { font-size: 3.375rem; line-height: 1.2; letter-spacing: .02em; }
+:is(:lang(zh), :lang(ja)) .tk-h1--page { font-size: clamp(1.75rem, 4vw, 2.5rem); }
+:is(:lang(zh), :lang(ja)) .tk-mw__panel .tk-h1 { font-size: 2.5rem; line-height: 1.25; }
+:is(:lang(zh), :lang(ja)) .tk-h2 { font-size: 1.95rem; line-height: 1.5; }
+:is(:lang(zh), :lang(ja)) .tk-h2--on-red { font-size: 1.7rem; }
+:is(:lang(zh), :lang(ja)) .tk-word { font-size: 1.7rem; line-height: 1.3; }
+:is(:lang(zh), :lang(ja)) .tk-close__t { font-size: 1.5rem; line-height: 1.5; }
+:is(:lang(zh), :lang(ja)) .tk-h3 { font-size: 1.25rem; line-height: 1.5; }
+:is(:lang(zh), :lang(ja)) .tk-room__t { font-size: 1.3rem; line-height: 1.5; }
+:is(:lang(zh), :lang(ja)) .tk-p, :is(:lang(zh), :lang(ja)) .tk-prose__in :is(p, li) { line-height: 1.9; }
+:is(:lang(zh), :lang(ja)) .tk-lead { line-height: 1.85; }
+@media (max-width: 781px) {
+	:is(:lang(zh), :lang(ja)) .tk-h1 { font-size: 2.1rem; }
+	:is(:lang(zh), :lang(ja)) .tk-mw__panel .tk-h1 { font-size: 1.75rem; }
+	:is(:lang(zh), :lang(ja)) .tk-h2 { font-size: clamp(1.5rem, 6vw, 1.7rem); }
+	:is(:lang(zh), :lang(ja)) .tk-room__t { font-size: 1.15rem; }
+}
+:lang(ja) :is(.tk-h1, .tk-h2, .tk-close__t, .tk-lead, .tk-sub) { word-break: auto-phrase; }
