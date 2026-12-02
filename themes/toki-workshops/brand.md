@@ -67,7 +67,7 @@ Payment: 30% deposit to hold a place, balance 14 days before Day 1. Cancellation
 
 ## Pages
 - Home: framed window with a solid panel and booking bar, promise, a day in three movements, the room, the four days, who it is for, dates, fees, people, stories, FAQ, enrolment.
-- About, The Series, Facilitators, Enrol, News (posts), Waitlist (newsletter), Contact, Privacy, Terms, Thanks.
+- Inner pages share a mini photo-window head (night band, 2.36:1 window capped at 420px, vermilion title panel, three-segment index bar). About, The Series, Facilitators, Enrol, News (posts), Waitlist (newsletter), Contact, Privacy, Terms, Thanks.
 
 ## Fixed facts
 Founded 2019; studio Lloydkade 40, 3024 Rotterdam; 4 workshop Thursdays per series; 12 places and 2 facilitators per cohort; full series €1,280; single day €360; team of three €3,450; reduced place €880; in-house day €4,200; coaching call €140; office hours Mon–Fri 10:00–17:00 CET.

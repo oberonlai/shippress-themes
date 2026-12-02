@@ -28,6 +28,8 @@ Optional forms: the waitlist page, the footer signup and the contact and enrol p
 
 Scroll effects use the bundled sp-scroll files (assets/sp-scroll.css and assets/sp-scroll.js): letter-by-letter section words, rising ruled cells and two slow parallax photographs. They respect prefers-reduced-motion. The hero slideshow is CSS only; assets/toki-hero.js handles the pause button.
 
+Inner pages (About, The Series, Facilitators, Enrol, News, Waitlist, Contact, Privacy, Terms, Thanks) share one head: a photo window capped at 420px on a night band, a solid vermilion panel with the page title and a three-segment index bar. They continue the home page's letter-by-letter section words, open ruled cells and hairline rows; the series page has a parallax lunch band.
+
 The studio, its people, places and prices are fictional.
 
 == Photographs ==
@@ -48,6 +50,9 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p12.webp (home people portrait); GPL-2.0-or-later / CC0
 - assets/images/p13.webp (home stories banner); GPL-2.0-or-later / CC0
 - assets/images/p14.webp (home enrolment window (parallax)); GPL-2.0-or-later / CC0
+- assets/images/p15.webp (about page head: the studio door); GPL-2.0-or-later / CC0
+- assets/images/p16.webp (waitlist page head); GPL-2.0-or-later / CC0
+- assets/images/p17.webp (series page: parallax lunch band); GPL-2.0-or-later / CC0
 - assets/images/demo/post-spring.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 - assets/images/demo/post-paper.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 - assets/images/demo/post-questions.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
