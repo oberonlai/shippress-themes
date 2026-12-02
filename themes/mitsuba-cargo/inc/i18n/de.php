@@ -134,7 +134,7 @@ return array(
 	'forms_mail_subject' => 'Wartelisten-Anfrage: Mitsuba Cargo, erste Serie',
 	'forms_subscribe' => 'Auf die Warteliste',
 	'hero_caps' => 'Die erste Serienfertigung',
-	'hero_h1' => 'Vierzig Räder. Ein Straßenrand.',
+	'hero_h1' => 'Vierzig Räder. Ein Straßen­rand.',
 	'hero_lead' => 'Vierzig Räder in der ersten Serie, reserviert für Läden, die ab Mai 2027 direkt vor der eigenen Tür laden.',
 	'hero_link' => 'Zur Last →',
 	'home_label' => 'Mitsuba Cargo Startseite',
