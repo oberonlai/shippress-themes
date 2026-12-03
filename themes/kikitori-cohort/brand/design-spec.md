@@ -48,7 +48,7 @@ All three come from https://www.kikagaku.co.jp/ (home first screen + page source
 | 2 | One wide-tracked headline | H1 below the photo, Bricolage Grotesque 700, 4.5rem, 2 lines, tracking -0.01em; eyebrow above it tracked 0.12em | under the sheet, left column | none (hero: no reveal) | – |
 | 3 | Rounded header card, outline + solid pill | White inset header, "Syllabus" outline + "Join the cohort" ink pill | top, inset 16px | none (sticky) | – |
 | 4 | Pinned hero, sheets slide over it | Sunflower 12-week timeline sheet overlapping frame foot by 72px | bottom of frame | photo parallax beneath a static sheet; week counter `sp-count` 0→12 | – |
-| 5 | Grey-to-ink section words | Two-tone counter "12" in the sheet (grey `#6B675E` "weeks" label, ink numeral), Bricolage 700 3rem | sheet, left | `sp-count` 0→12, 1.2s | – |
+| 5 | Grey-to-ink section words | Two-tone counter "12" in the sheet (grey `#5F6673` "weeks" label, ink numeral), Bricolage 700 3rem | sheet, left | `sp-count` 0→12, 1.2s | – |
 | 6 | Single dark CTA pill | Ink "Join the cohort" pill in header + a second one right of the H1 with the next start date | header + hero text row right | none | – |
 
 Item 5 is visible on the first screen as the sheet counter; the full 6.25rem two-tone numerals continue in block 3.
@@ -61,7 +61,7 @@ Item 5 is visible on the first screen as the sheet counter; the full 6.25rem two
 
 - **framed-window:** P01 in a framed window, content width 1200px centred, aspect 16:9 (at 1440 → 1200×675 is too tall for one screen, so desktop frame height is fixed at **min(56vh, 520px)** with `object-fit:cover`, focus 50% 40%), radius 16px, top margin 112px (header 80 + inset 16 + 16). Ground around it `#FAFAF7`. Never full-bleed; ≥120px ground visible left/right at 1440.
 - **hero_footer: timeline:** the sunflower sheet (T1) overlaps the frame bottom by 72px, inset 64px each side. Contents: left `12 weeks` (sp-count) + "Cohort 10 · starts 15 Feb 2027"; centre 12 week cells grouped 4/4/4 with phase labels; right "Demo day · 10 May 2027". Sheet height 120px desktop.
-- **hero_text: below-photo:** below the sheet, 2-column row (7/5): left = eyebrow "UX research bootcamp · 12-week cohort" (Figtree 600 13px, 0.12em, `#6B675E`) + H1 "Sit with your customers before you write the survey." (4.5rem / line-height 1.02 / 2 lines at 1440); right = 2-line lead (Figtree 18px/1.6) + ink pill "Join the cohort" + text link "See the syllabus →" in `#B87400`.
+- **hero_text: below-photo:** below the sheet, 2-column row (7/5): left = eyebrow "UX research bootcamp · 12-week cohort" (Figtree 600 13px, 0.12em, `#5F6673`) + H1 "Sit with your customers before you write the survey." (4.5rem / line-height 1.02 / 2 lines at 1440); right = 2-line lead (Figtree 18px/1.6) + ink pill "Join the cohort" + text link "See the syllabus →" in `#B87400`.
 - At 1440×900 the H1's first line must be above the fold; the CTA row may sit just below.
 - **Mobile 390px:** header 64px; frame full width minus 16px margins, aspect 4:3, radius 12; sheet overlaps by 40px, inset 12px, shows "12 weeks" + 12 ticks only (phase labels and dates move to a line under the sheet, normal flow). H1 2.5rem, 4 lines max. **No vertical text, no absolutely positioned labels over text**; the sheet is in normal flow with negative top margin, not absolute.
 - No form, table or search on the first screen.
@@ -127,7 +127,7 @@ Category + tag archives use `archive.html` / `tag.html`.
 | Ground off-white | `#FAFAF7` | ~50% | plan; replaces reference white `#FFFFFF` (+2% warmth) |
 | Sunflower primary | `#F5A300` | ~30% overall, ≤35% of first screen | plan row hex |
 | Ink | `#1F1F1F` | ~15% | reference charcoal `#2F2F2F` −5% lightness (stronger contrast on sunflower) |
-| Warm grey (support text) | `#6B675E` | – | stage-a |
+| Cool grey (support text) | `#5F6673` | – | stage-a |
 | Deep amber (links on light) | `#B87400` | – | stage-a; 4.6:1 on `#FAFAF7` |
 | Numeral grey | `#C9C5BC` | – | T2 grey of the grey-to-ink fill |
 | Hairline | `#E4E0D6` | – | – |
