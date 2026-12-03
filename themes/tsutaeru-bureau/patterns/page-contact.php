@@ -48,14 +48,10 @@
 <p class="tb-panel__p"><?php echo esc_html( tsutaeru_bureau_t( 'ct_p_2' ) ); ?></p>
 <!-- /wp:paragraph --><?php
 ob_start(); ?>
-<!-- wp:buttons {"className":"tb-btns"} -->
-<div class="wp-block-buttons tb-btns"><!-- wp:button {"className":"tb-btn tb-btn--red tb-btn--lg"} -->
-<div class="wp-block-button tb-btn tb-btn--red tb-btn--lg"><a class="wp-block-button__link wp-element-button" href="mailto:<?php echo esc_attr( tsutaeru_bureau_t( 'email' ) ); ?>?subject=<?php echo rawurlencode( tsutaeru_bureau_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( tsutaeru_bureau_t( 'contact_email' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
-<!-- wp:paragraph {"className":"tb-panel__note"} -->
+<div class="wp-block-buttons tb-btns"><div class="wp-block-button tb-btn tb-btn--red tb-btn--lg"><a class="wp-block-button__link wp-element-button" href="mailto:<?php echo esc_attr( tsutaeru_bureau_t( 'email' ) ); ?>?subject=<?php echo rawurlencode( tsutaeru_bureau_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( tsutaeru_bureau_t( 'contact_email' ) ); ?></a></div>
+</div>
 <p class="tb-panel__note"><?php echo esc_html( tsutaeru_bureau_t( 'forms_contact_note' ) ); ?></p>
-<!-- /wp:paragraph --><?php
+<?php
 $fallback = ob_get_clean();
 echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) );
 ?></div>
