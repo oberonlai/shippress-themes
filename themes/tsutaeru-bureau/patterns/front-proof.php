@@ -118,7 +118,7 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"tb-empty","layout":{"type":"default"}} -->
-<div class="wp-block-group tb-empty" aria-hidden="true"></div>
+<div class="wp-block-group tb-empty"></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
