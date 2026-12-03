@@ -20,14 +20,8 @@
 
 <?php
 ob_start(); ?>
-<!-- wp:buttons {"className":"hm-btn-wrap","layout":{"type":"flex"}} -->
-<div class="wp-block-buttons hm-btn-wrap"><!-- wp:button {"className":"hm-btn hm-btn--lamp"} -->
-<div class="wp-block-button hm-btn hm-btn--lamp"><a class="wp-block-button__link wp-element-button" href="mailto:hello@hamon-studio.example?subject=<?php echo rawurlencode( hamon_studio_t( 'forms_request_subject' ) ); ?>"><?php echo esc_html( hamon_studio_t( 'request_email' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
-<!-- wp:paragraph {"className":"hm-form-note"} -->
+<div class="wp-block-buttons hm-btn-wrap"><div class="wp-block-button hm-btn hm-btn--lamp"><a class="wp-block-button__link wp-element-button" href="mailto:hello@hamon-studio.example?subject=<?php echo rawurlencode( hamon_studio_t( 'forms_request_subject' ) ); ?>"><?php echo esc_html( hamon_studio_t( 'request_email' ) ); ?></a></div></div>
 <p class="hm-form-note"><?php echo esc_html( hamon_studio_t( 'forms_request_note' ) ); ?></p>
-<!-- /wp:paragraph -->
 <?php
 $fallback = ob_get_clean();
 echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) );
