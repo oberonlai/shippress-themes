@@ -27,7 +27,7 @@
 <div class="wp-block-group kc-footer__c"><!-- wp:paragraph {"className":"kc-footer__h"} -->
 <p class="kc-footer__h"><?php echo esc_html( kikitori_cohort_t( 'ft_h_go' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:html -->
-<ul class="kc-footer__links"><li><a href="<?php echo esc_url( home_url( '/#syllabus' ) ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l1' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#dates' ) ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l2' ) ); ?></a></li><li><a href="<?php echo esc_url( home_url( '/#fees' ) ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l3' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/admissions/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l4' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/newsletter/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l5' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/news/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l6' ) ); ?></a></li></ul>
+<ul class="kc-footer__links"><li><a href="<?php echo kikitori_cohort_url( '/syllabus/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l1' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/dates/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l2' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/fees/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l3' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/admissions/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l4' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/newsletter/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l5' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/news/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l6' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/about/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l7' ) ); ?></a></li><li><a href="<?php echo kikitori_cohort_url( '/contact/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l8' ) ); ?></a></li></ul>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kc-footer__c kc-footer__c--form","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-footer__c kc-footer__c--form"><!-- wp:paragraph {"className":"kc-footer__h"} -->
@@ -38,5 +38,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"kc-wide kc-footer__copy"} -->
 <p class="kc-wide kc-footer__copy"><?php echo esc_html( kikitori_cohort_t( 'ft_copy' ) ); ?></p>
-<!-- /wp:paragraph --></div>
+<!-- /wp:paragraph --><!-- wp:html -->
+<p class="kc-wide kc-footer__legal"><a href="<?php echo kikitori_cohort_url( '/privacy/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l9' ) ); ?></a> · <a href="<?php echo kikitori_cohort_url( '/terms/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_l10' ) ); ?></a></p>
+<!-- /wp:html --></div>
 <!-- /wp:group -->
