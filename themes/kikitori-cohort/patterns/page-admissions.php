@@ -75,12 +75,6 @@ ob_start(); ?>
 <?php
 $kikitori_cohort_fallback = ob_get_clean();
 echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $kikitori_cohort_fallback ) );
-?><!-- wp:group {"className":"kc-split__cta","layout":{"type":"default"}} -->
-<div class="wp-block-group kc-split__cta"><!-- wp:buttons {"className":"kc-btns"} -->
-<div class="wp-block-buttons kc-btns"><!-- wp:button {"className":"kc-pill"} -->
-<div class="wp-block-button kc-pill"><a class="wp-block-button__link wp-element-button" href="#enquiry"><?php echo esc_html( kikitori_cohort_t( 'cta' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons --></div>
-<!-- /wp:group --></div>
+?></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
