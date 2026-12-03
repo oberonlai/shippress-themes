@@ -53,6 +53,8 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/h17-letters.webp (Brief Letter page head); GPL-2.0-or-later / CC0
 - assets/images/h18-pinboard.webp (Ninety days page head); GPL-2.0-or-later / CC0
 - assets/images/demo/post-bench.webp (featured image of a sample post, copy of h06-engineer.webp); GPL-2.0-or-later / CC0
+- assets/images/demo/post-pinboard.webp (featured image of a sample post); GPL-2.0-or-later / CC0
+- assets/images/demo/post-pump.webp (featured image of a sample post); GPL-2.0-or-later / CC0
 
 == Copyright ==
 
