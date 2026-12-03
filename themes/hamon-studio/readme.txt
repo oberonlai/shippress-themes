@@ -27,7 +27,7 @@ The studio, its people, addresses, telephone numbers and prices are fictional.
 == Copyright ==
 
 Hamon Studio is distributed under the terms of the GNU GPL v2 or later.
-Fonts: Fraunces (OFL-1.1), Latin variable, roman and italic; Nunito Sans (OFL-1.1), Latin variable; all WOFF2, see assets/fonts/.
+Fonts: Fraunces (OFL-1.1), Latin variable, roman and italic; Nunito Sans (OFL-1.1), Latin variable; Noto Serif TC (OFL-1.1), subset to the characters of the Traditional Chinese sample text (weights 300 and 400); all WOFF2, see assets/fonts/.
 
 = Images =
 
