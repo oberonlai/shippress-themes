@@ -32,7 +32,9 @@
 <!-- /wp:group --><!-- wp:group {"className":"kc-footer__c kc-footer__c--form","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-footer__c kc-footer__c--form"><!-- wp:paragraph {"className":"kc-footer__h"} -->
 <p class="kc-footer__h"><?php echo esc_html( kikitori_cohort_t( 'ft_h_wait' ) ); ?></p>
-<!-- /wp:paragraph --><?php echo shippress_form_slot( array( 'kind' => 'newsletter', 'email' => 'hello@kikitori-cohort.example', 'label' => kikitori_cohort_t( 'forms_email' ), 'submit' => kikitori_cohort_t( 'forms_subscribe' ), 'notice' => kikitori_cohort_t( 'forms_mail_notice' ), 'subject' => kikitori_cohort_t( 'forms_mail_subject' ) ) ); ?></div>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kc-footer__wait"} -->
+<p class="kc-footer__wait"><?php echo esc_html( kikitori_cohort_t( 'ft_wait_p' ) ); ?> <a href="<?php echo kikitori_cohort_url( '/newsletter/' ); ?>"><?php echo esc_html( kikitori_cohort_t( 'ft_wait_link' ) ); ?></a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"kc-wide kc-footer__copy"} -->
 <p class="kc-wide kc-footer__copy"><?php echo esc_html( kikitori_cohort_t( 'ft_copy' ) ); ?></p>

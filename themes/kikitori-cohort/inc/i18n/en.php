@@ -240,6 +240,8 @@ return array(
 	'ft_h_visit' => 'Studio',
 	'ft_h_go' => 'Go to',
 	'ft_h_wait' => 'Waitlist',
+	'ft_wait_p' => 'Cohort 11 opens in September. Get a note the day the dates are set.',
+	'ft_wait_link' => 'Join the waitlist',
 	'ft_copy' => '© 2019–2026 Kikitori Cohort. Photographs are illustrative.',
 	'ft_l1' => 'Syllabus',
 	'ft_l2' => 'Cohort dates',

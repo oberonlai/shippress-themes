@@ -92,7 +92,7 @@ img { max-width: 100%; height: auto; display: block; }
 
 /* ---------- hero: framed window, sunflower sheet, text below ---------- */
 .kc-hero { padding: 16px 0 72px; }
-.kc-frame { width: min(1200px, calc(100% - 32px)); margin-inline: auto; height: min(52vh, 500px); border-radius: 16px; background: var(--kc-rule); --sp-par: 12%; }
+.kc-frame { width: min(1200px, calc(100% - 32px)); margin-inline: auto; height: min(42vh, 400px); border-radius: 16px; background: var(--kc-rule); --sp-par: 12%; }
 .kc-frame__fig { margin: 0; height: 100%; }
 .kc-frame__fig img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
 .kc-sheet { position: relative; z-index: 2; width: min(1072px, calc(100% - 96px)); margin: -72px auto 0; min-height: 120px; background: var(--kc-sun); color: var(--kc-ink); border-radius: 16px; padding: 28px 40px; display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 36px; }
@@ -109,16 +109,17 @@ img { max-width: 100%; height: auto; display: block; }
 .kc-ph__c { display: grid; grid-template-columns: repeat(4, 1fr); }
 .kc-wk { height: 22px; border-left: 2px solid var(--kc-ink); }
 .kc-sheet-note { display: none; width: calc(100% - 48px); margin: 10px auto 0; justify-content: space-between; gap: 8px; font-size: 0.75rem; font-weight: 600; line-height: 1.3; }
-.kc-hero__text { display: block; padding-top: 40px; }
-.kc-hero__text .kc-h1 { max-width: none; }
-.kc-hero__r { display: grid; grid-template-columns: 7fr 5fr; gap: 56px; align-items: center; margin-top: 28px; }
+.kc-hero__text { display: grid; grid-template-columns: 7fr 5fr; gap: 56px; align-items: start; padding-top: 32px; }
+.kc-hero__text .kc-h1 { max-width: none; font-size: clamp(2.75rem, 4.4vw, 4rem); margin-top: 10px; }
+.kc-hero__l .kc-eyebrow { margin: 0; }
+.kc-hero__r { display: grid; gap: 24px; align-content: start; padding-top: 26px; }
 .kc-hero__r .kc-lead { margin: 0; max-width: 34em; }
 .kc-hero__act { display: flex; align-items: center; gap: 28px; flex-wrap: wrap; }
 @media (max-width: 1099px) {
 	.kc-sheet { grid-template-columns: auto 1fr; padding: 24px 28px; }
 	.kc-sheet__r { grid-column: 1 / -1; text-align: left; }
 }
-@media (max-width: 899px) { .kc-hero__r { grid-template-columns: 1fr; gap: 20px; } }
+@media (max-width: 899px) { .kc-hero__text { grid-template-columns: 1fr; gap: 20px; } .kc-hero__r { padding-top: 0; } }
 @media (max-width: 781px) {
 	.kc-hero { padding-bottom: 48px; }
 	.kc-frame { width: calc(100% - 24px); height: auto; aspect-ratio: 4 / 3; border-radius: 12px; --sp-par: 7%; }
@@ -130,7 +131,7 @@ img { max-width: 100%; height: auto; display: block; }
 	.kc-sheet-note { display: flex; }
 	.kc-wk { height: 18px; }
 	.kc-hero__text { padding-top: 28px; }
-	.kc-h1 { font-size: 2.5rem; }
+	.kc-h1, .kc-hero__text .kc-h1 { font-size: 2.5rem; }
 	.kc-hero__text.kc-wide { width: calc(100% - 32px); }
 }
 
@@ -328,3 +329,8 @@ img { max-width: 100%; height: auto; display: block; }
 /* external / article links carry the reference arrow */
 .kc-footer a[href$="/news/"]::after { content: " \2197"; }
 .kc-footer a[href^="mailto:"]::after { content: " \2197"; }
+
+/* stage 2: single primary CTA in the enrol band; waitlist submit is an outline */
+.kc-enrol .kc-dark :is(button[type="submit"], input[type="submit"], .sp-form-submit) { background: transparent !important; color: var(--kc-base) !important; border: 1.5px solid var(--kc-base) !important; }
+.kc-enrol .kc-dark :is(button[type="submit"], input[type="submit"], .sp-form-submit):hover { background: var(--kc-base) !important; color: var(--kc-ink) !important; }
+.kc-footer__wait { color: var(--kc-grey); max-width: 30ch; }
