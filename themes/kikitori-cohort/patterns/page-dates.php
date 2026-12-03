@@ -16,7 +16,7 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kc-sheet kc-sheet--key","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-sheet kc-sheet--key"><!-- wp:html -->
-<p class="kc-sheet__n"><span class="kc-sheet__num sp-count">18</span> <span class="kc-sheet__u"><?php echo esc_html( kikitori_cohort_t( 'pg_dates_unit' ) ); ?></span></p><ul class="kc-keys"><li><b>C10</b><span><?php echo esc_html( kikitori_cohort_t( 'pg_dates_c10' ) ); ?></span></li><li><b>C11</b><span><?php echo esc_html( kikitori_cohort_t( 'pg_dates_c11' ) ); ?></span></li><li><b>C12</b><span><?php echo esc_html( kikitori_cohort_t( 'pg_dates_c12' ) ); ?></span></li></ul>
+<p class="kc-sheet__n"><span class="kc-sheet__num sp-count">18</span> <span class="kc-sheet__u"><?php echo esc_html( kikitori_cohort_t( 'pg_dates_unit' ) ); ?></span></p><ul class="kc-keys"><li><b><?php echo wp_kses_post( kikitori_cohort_t( 'kda162747' ) ); ?></b><span><?php echo esc_html( kikitori_cohort_t( 'pg_dates_c10' ) ); ?></span></li><li><b><?php echo wp_kses_post( kikitori_cohort_t( 'ka42f23ef' ) ); ?></b><span><?php echo esc_html( kikitori_cohort_t( 'pg_dates_c11' ) ); ?></span></li><li><b><?php echo wp_kses_post( kikitori_cohort_t( 'ke7ad6576' ) ); ?></b><span><?php echo esc_html( kikitori_cohort_t( 'pg_dates_c12' ) ); ?></span></li></ul>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kc-hero__text kc-wide","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-hero__text kc-wide"><!-- wp:group {"className":"kc-hero__l","layout":{"type":"default"}} -->
@@ -36,7 +36,7 @@
 <div class="wp-block-group kc-wide"><!-- wp:group {"className":"kc-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split"><!-- wp:group {"className":"kc-split__h","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split__h"><!-- wp:html -->
-<p class="kc-num kc-num--c sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'dt1_aria' ); ?>"><span class="kc-num__a" aria-hidden="true">C</span><span class="kc-num__b" aria-hidden="true">10</span></p>
+<p class="kc-num kc-num--c sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'dt1_aria' ); ?>"><span class="kc-num__a" aria-hidden="true"><?php echo wp_kses_post( kikitori_cohort_t( 'k0d61f837' ) ); ?></span><span class="kc-num__b" aria-hidden="true">10</span></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"kc-h2 kc-h2--split sp-reveal sp-reveal--up"} -->
 <h2 class="wp-block-heading kc-h2 kc-h2--split sp-reveal sp-reveal--up"><?php echo esc_html( kikitori_cohort_t( 'pg_dates_s1_h' ) ); ?></h2>
 <!-- /wp:heading --></div>
@@ -62,9 +62,9 @@
 <!-- /wp:group --><!-- wp:group {"className":"kc-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split"><!-- wp:group {"className":"kc-split__h","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split__h"><!-- wp:html -->
-<p class="kc-num kc-num--c sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'dt2_aria' ); ?>"><span class="kc-num__a" aria-hidden="true">C</span><span class="kc-num__b" aria-hidden="true">11</span></p>
+<p class="kc-num kc-num--c sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'dt2_aria' ); ?>"><span class="kc-num__a" aria-hidden="true"><?php echo wp_kses_post( kikitori_cohort_t( 'k0d61f837' ) ); ?></span><span class="kc-num__b" aria-hidden="true">11</span></p>
 <!-- /wp:html --><!-- wp:html -->
-<p class="kc-num kc-num--c sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'dt3_aria' ); ?>"><span class="kc-num__a" aria-hidden="true">C</span><span class="kc-num__b" aria-hidden="true">12</span></p>
+<p class="kc-num kc-num--c sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'dt3_aria' ); ?>"><span class="kc-num__a" aria-hidden="true"><?php echo wp_kses_post( kikitori_cohort_t( 'k0d61f837' ) ); ?></span><span class="kc-num__b" aria-hidden="true">12</span></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"kc-h2 kc-h2--split sp-reveal sp-reveal--up"} -->
 <h2 class="wp-block-heading kc-h2 kc-h2--split sp-reveal sp-reveal--up"><?php echo esc_html( kikitori_cohort_t( 'pg_dates_s3_h' ) ); ?></h2>
 <!-- /wp:heading --></div>

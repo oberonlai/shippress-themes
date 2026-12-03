@@ -38,7 +38,7 @@
 <div class="wp-block-group kc-wide"><!-- wp:group {"className":"kc-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split"><!-- wp:group {"className":"kc-split__h","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split__h"><!-- wp:html -->
-<p class="kc-num kc-num--c kc-num--fee sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'pg_fees_aria' ); ?>"><span class="kc-num__a" aria-hidden="true">3×</span><span class="kc-num__b" aria-hidden="true">800</span></p>
+<p class="kc-num kc-num--c kc-num--fee sp-reveal sp-reveal--wipe" role="img" aria-label="<?php echo kikitori_cohort_a( 'pg_fees_aria' ); ?>"><span class="kc-num__a" aria-hidden="true"><?php echo wp_kses_post( kikitori_cohort_t( 'k14f40127' ) ); ?></span><span class="kc-num__b" aria-hidden="true">800</span></p>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"kc-h2 kc-h2--split sp-reveal sp-reveal--up"} -->
 <h2 class="wp-block-heading kc-h2 kc-h2--split sp-reveal sp-reveal--up"><?php echo esc_html( kikitori_cohort_t( 'pg_fees_s2_h' ) ); ?></h2>
 <!-- /wp:heading --></div>
