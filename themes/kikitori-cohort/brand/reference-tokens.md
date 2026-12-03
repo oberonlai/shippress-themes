@@ -1,0 +1,9 @@
+# Reference tokens: kikagaku.co.jp (primary), measured 1440x900 first screen + page source
+Limits: Chrome CDP scroll capture hung, so only the first screen was captured; typography and motion come from page source classes. Marked (src) = from markup, (shot) = from screenshot, (plan) = from design-plan row.
+(a) Colour: the reference first screen is pale sky blue / steel blue photo (shot), white rounded header bar, charcoal `#2F2F2F` solid pill CTA (shot). The brief's "bold yellow" is NOT visible on the home first screen; our sunflower comes from the plan: primary `#F5A300` (plan), ink `#1F1F1F`, ground `#FAFAF7`. Ratio target: ground 55 / ink 15 / sunflower 30 (first screen max 55 percent).
+(b) Type: headings Figtree 600 at 4rem mobile / 6.25rem desktop, line-height 1 (src, `font-figtree text-[4rem] md:text-[6.25rem]`); hero H1 bold 36/40/44/54px, tracking 12px at xl (src); body Noto Sans-like (shot). Ours: Bricolage Grotesque display + Figtree body.
+(c) Spacing: header bar inset 16px from the viewport edge, height ~80px, radius ~12px (shot). Section words 100px with tight leading.
+(d) Radius/border: header 12px; nav outline pill 1px charcoal radius 999; CTA pill solid charcoal (shot). No shadows except soft text-shadow on H1 `0 0 10px rgba(152,162,179,.5)` (src).
+(e) IMAGERY = photo. Full-bleed aerial city photograph, cool blue grade, hero H1 white centred over it. Ours: framed documentary photo, 16:9 inset window, radius 14-18, warm natural light.
+(f) Decoration: colourful pinwheel logo mark, chevron-down on nav items, external-link glyph (shot). No lines/dots.
+(g) Motion (src): hero H1 is `fixed top-0 -z-10 h-screen`: the hero stays pinned and the content sheets slide up over it. Section words carry `data-scroll-clip` + `data-scroll-delay` (clip-path reveal, delay 1) and `data-scroll-gradient-gray/white` (grey-to-ink fill). ScrollTrigger present in the bundle (GSAP). Exact easing/duration not measured.
