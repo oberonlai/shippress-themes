@@ -123,9 +123,14 @@ section[id] { scroll-margin-top: 100px; }
 .tb-hero__panel a:focus-visible, .tb-cta a:focus-visible, .tb-opener a:focus-visible, .tb-tile a:focus-visible, .tb-hero__foot a:focus-visible { outline-color: #fff; }
 @media (max-width: 1099px) { .tb-btn--hdr .wp-block-button__link { height: 40px; padding: 0 14px; font-size: 0.8125rem; } }
 
+/* de / fr: long words, keep the question on three lines, never auto-hyphenate */
+.tb-hero .tb-h1 { hyphens: manual; overflow-wrap: normal; word-break: keep-all; }
+.tb-hero .tb-h1:lang(de), .tb-hero .tb-h1:lang(fr) { font-size: clamp(1.625rem, 2.6vw, 2.5rem); letter-spacing: 0.14em; }
+@media (max-width: 781px) { .tb-hero .tb-h1:lang(de), .tb-hero .tb-h1:lang(fr) { font-size: 1.875rem; letter-spacing: 0.12em; } }
+
 /* ---------- hero: vermilion panel beside three photo columns, ink timeline foot ---------- */
 .tb-hero { background: var(--tb-ink); }
-.tb-hero__main { display: grid; grid-template-columns: 36fr 64fr; height: clamp(560px, calc(100svh - 230px), 760px); }
+.tb-hero__main { display: grid; grid-template-columns: 36fr 64fr; align-items: stretch; min-height: clamp(560px, calc(100svh - 230px), 760px); }
 .tb-hero__panel { background: var(--tb-accent); color: #fff; padding: 70px 48px 56px; box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; }
 .tb-h1 { font-family: var(--tb-display); font-weight: 800; font-size: var(--wp--preset--font-size--hero); line-height: 1.2; letter-spacing: 0.18em; text-transform: uppercase; margin: 0; }
 .tb-hero .tb-h1, .tb-cta .tb-h1 { color: #fff; }
@@ -133,7 +138,7 @@ section[id] { scroll-margin-top: 100px; }
 .tb-rule--red { background: var(--tb-accent); width: 30px !important; height: 2px !important; margin: 14px 0 24px !important; }
 .tb-tagline { font-family: var(--tb-body); font-weight: 700; font-size: 1.25rem; line-height: 1.6; max-width: 22rem; margin: 0 0 40px; color: #fff; }
 .tb-hero__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; min-width: 0; }
-.tb-hero__col { position: relative; height: 100%; min-width: 0; }
+.tb-hero__col { position: relative; height: 100%; min-width: 0; min-height: 0; }
 .tb-hero__col .wp-block-image, .tb-hero__col figure { margin: 0; height: 100%; }
 .tb-hero__col .wp-block-image img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .tb-hero__grid > :nth-child(1) img { object-position: 50% 40%; }
@@ -562,3 +567,8 @@ body .tb-dark :is(label, legend) { color: var(--tb-stone); }
 	.tb-card:hover .tb-card__img img, .tb-tile:hover .tb-tile__img img { transform: none; }
 }
 .editor-styles-wrapper .tb-header { position: relative; }
+
+/* Brief Letter: past letters and how a request works share one row height */
+.tb-cols { align-items: stretch; }
+.tb-cols > .tb-logpanel--past, .tb-cols > .tb-story { height: auto; min-height: 100%; box-sizing: border-box; }
+.tb-cols > .tb-logpanel--past { max-height: none; }

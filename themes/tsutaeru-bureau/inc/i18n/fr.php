@@ -141,7 +141,7 @@ return array(
 	'fx_vat_2' => 'Hannah Kovač tient le calendrier de quatre-vingt-dix jours et indiquera quels jalons sont déjà livrés. Les jalons livrés sont facturés d\'après cette liste. Les jalons non commencés ne sont pas facturés comme s\'ils l\'avaient été. Le studio est fermé le samedi, le dimanche, les jours fériés et du 24 décembre au 1 janvier ; ces jours ne comptent pas comme jours ouvrés pour la réponse.',
 	'hero_l1' => 'VOTRE',
 	'hero_l2' => 'BRIEF',
-	'hero_l3' => 'EST PRÊT ?',
+	'hero_l3' => 'EST PRÊT ?',
 	'hero_tag' => 'Du contenu pour les pièces que personne n\'explique en une phrase.',
 	'home_label' => 'Tsutaeru Bureau, accueil',
 	'hw_label' => 'COMMENT NOUS ÉCRIVONS',
