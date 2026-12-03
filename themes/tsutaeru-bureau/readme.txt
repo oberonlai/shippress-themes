@@ -48,9 +48,11 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/h12-studio.webp (home proof half tile); GPL-2.0-or-later / CC0
 - assets/images/h13-floor.webp (home floor band (parallax)); GPL-2.0-or-later / CC0
 - assets/images/h14-desk.webp (home how we write panel); GPL-2.0-or-later / CC0
+- assets/images/h15-team.webp (Studio page head); GPL-2.0-or-later / CC0
+- assets/images/h16-briefpack.webp (Send a brief page head); GPL-2.0-or-later / CC0
+- assets/images/h17-letters.webp (Brief Letter page head); GPL-2.0-or-later / CC0
+- assets/images/h18-pinboard.webp (Ninety days page head); GPL-2.0-or-later / CC0
 - assets/images/demo/post-bench.webp (featured image of a sample post, copy of h06-engineer.webp); GPL-2.0-or-later / CC0
-- assets/images/demo/post-pump.webp (featured image of a sample post, copy of h08-pump.webp); GPL-2.0-or-later / CC0
-- assets/images/demo/post-ninety.webp (featured image of a sample post, copy of h07-workshop.webp); GPL-2.0-or-later / CC0
 
 == Copyright ==
 

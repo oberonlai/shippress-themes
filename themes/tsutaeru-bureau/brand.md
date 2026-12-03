@@ -52,8 +52,19 @@ Brief workshop €1,200 · Spec-to-story sheet €2,400 · Product photography d
 4. **Ternway Coatings**, anti-corrosion coatings: a landing page in three languages (8 weeks, 2026).
 No result percentages, awards or guarantees are claimed.
 
+## Pages (English slugs, same in every language)
+- **Home** `/`: vermilion question beside three photographs, ninety-day timeline, services, the ninety-day story, case tiles, brief log, six fees, questions, one brief band.
+- **Studio** `/studio/` (about): the founding in a machine shop, what Tsutaeru means, Kellbridge, a day at the studio, facts and hours, the seven people, a tile row.
+- **Ninety days** `/ninety-days/`: the five marks at large size, what you hand us and what you get, three deliverables (boards, page, sheets), four questions.
+- **Work** `/work/`: four cases (`#case-1` to `#case-4`) with the brief, what was made, what changed and one client line; no result figures.
+- **Fees** `/fees/`: all eight prices (`#fee-1` to `#fee-8`, items 7 and 8 are add-ons), VAT, travel, payment 40/60, cancellation, and what workshop, writing and printing include.
+- **Send a brief** `/send-a-brief/` (contact): the contact form slot (mailto button when no form plugin is active), what happens next, address and hours.
+- **The Brief Letter** `/brief-letter/` (newsletter): one email a month, one example, no tracking pixels; a request opens the visitor's email app and does not subscribe them.
+- **Notes** `/notes/` (news, the posts page): the notes archive with category chip, date, title and excerpt; one sample note, categories and tags.
+- **Thank you** `/thanks/`, **Privacy** `/privacy/`, **Terms** `/terms/`.
+
 ## Photography
-High-key bright documentary photographs: printed boards and proofs with only abstract blocks, machined parts on white benches, trade-fair stands, factory floors. Saturated vermilion appears only in small props (pins, a red pen, tape, calipers). No text, logos or brand marks in any photograph.
+High-key bright documentary photographs: printed boards and proofs with only abstract blocks, machined parts on white benches, trade-fair stands, factory floors. Eighteen photographs in total, none repeated on a page. Saturated vermilion appears only in small props (pins, a red pen, tape, calipers). No text, logos or brand marks in any photograph.
 
 ## Colour and type
 Vermilion `#D21C22` (bars, chips, buttons, the hero panel), ink `#111111`, stone `#E9E8E6`, white. Square corners, no shadows. Manrope for headings and labels, Public Sans for reading text, Noto Sans TC and Noto Sans JP for Chinese and Japanese.
