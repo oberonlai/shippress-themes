@@ -58,6 +58,4 @@ Mon–Fri 10:00–18:00
 4. Receive an offer within 5 working days.
 
 ## Pages
-Home (landing), Admissions, Waitlist (newsletter), News (field notes). Stage 2 adds Syllabus, Dates, Fees, About, Contact, Privacy, Terms and Thanks.
-
-No guarantees, no placement promises, no real companies, media or awards.
+Home (landing, anchor menu), Syllabus, Cohorts and dates, Fees, Admissions, About, News (field notes, the posts page), Waitlist (newsletter), Contact, Privacy, Terms and Thanks, plus one field-note article (Field notes from a bakery counter). Syllabus, Cohorts and dates, Admissions and About open with a framed photo window and an overlapping sunflower key sheet; the Syllabus also has a full-bleed parallax photo band. Week, step and cohort numerals use the two-tone grey-to-ink treatment. Every page that asks for action ends on the one pill, Join the cohort.

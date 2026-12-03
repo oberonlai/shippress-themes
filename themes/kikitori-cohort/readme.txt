@@ -46,9 +46,14 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/p10.webp (home mentor Hana Lindqvist); GPL-2.0-or-later / CC0
 - assets/images/p11.webp (home story Priya); GPL-2.0-or-later / CC0
 - assets/images/p12.webp (home story Jonas); GPL-2.0-or-later / CC0
+- assets/images/p13.webp (about header window); GPL-2.0-or-later / CC0
+- assets/images/p14.webp (syllabus header window); GPL-2.0-or-later / CC0
+- assets/images/p15.webp (admissions header window); GPL-2.0-or-later / CC0
+- assets/images/p16.webp (cohorts and dates header window); GPL-2.0-or-later / CC0
 - assets/images/demo/post-listening.webp (featured image of a sample post, copy of p02); GPL-2.0-or-later / CC0
 - assets/images/demo/post-wall.webp (featured image of a sample post, copy of p04); GPL-2.0-or-later / CC0
 - assets/images/demo/post-map.webp (featured image of a sample post, copy of p05); GPL-2.0-or-later / CC0
+- assets/images/demo/post-bakery.webp (featured image of a sample post, copy of p16); GPL-2.0-or-later / CC0
 
 == Copyright ==
 

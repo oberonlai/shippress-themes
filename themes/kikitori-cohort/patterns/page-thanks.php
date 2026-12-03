@@ -10,7 +10,7 @@
  */
 ?>
 <!-- wp:group {"className":"kc-phead","tagName":"section","align":"full","layout":{"type":"default"}} -->
-<section class="wp-block-group kc-phead"><!-- wp:group {"className":"kc-wide","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull kc-phead"><!-- wp:group {"className":"kc-wide","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-wide"><!-- wp:paragraph {"className":"kc-eyebrow"} -->
 <p class="kc-eyebrow"><?php echo esc_html( kikitori_cohort_t( 'wm' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"kc-h1"} -->
@@ -20,7 +20,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"kc-sec kc-sec--page kc-sec--split","tagName":"section","align":"full","layout":{"type":"default"}} -->
-<section class="wp-block-group kc-sec kc-sec--page kc-sec--split"><!-- wp:group {"className":"kc-wide","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull kc-sec kc-sec--page kc-sec--split"><!-- wp:group {"className":"kc-wide","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-wide"><!-- wp:group {"className":"kc-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split"><!-- wp:group {"className":"kc-split__h","layout":{"type":"default"}} -->
 <div class="wp-block-group kc-split__h"><!-- wp:heading {"level":2,"className":"kc-h2 kc-h2--split"} -->
