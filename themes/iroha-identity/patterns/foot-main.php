@@ -34,7 +34,6 @@
 <p class="ii-foot__p"><a href="mailto:hello@iroha-identity.example">hello@iroha-identity.example</a></p>
 <!-- /wp:paragraph -->
 
-<?php if ( ! is_front_page() ) : ?>
 <!-- wp:group {"className":"ii-foot__letter ii-dark","layout":{"type":"default"}} -->
 <div class="wp-block-group ii-foot__letter ii-dark"><!-- wp:paragraph {"className":"ii-eyebrow"} -->
 <p class="ii-eyebrow"><?php echo esc_html( iroha_identity_t( 'foot_letter' ) ); ?></p>
@@ -42,7 +41,7 @@
 
 <?php echo shippress_form_slot( array( 'kind' => 'newsletter', 'email' => 'hello@iroha-identity.example', 'label' => iroha_identity_t( 'forms_email' ), 'submit' => iroha_identity_t( 'forms_subscribe' ), 'notice' => iroha_identity_t( 'forms_mail_notice' ), 'subject' => iroha_identity_t( 'forms_mail_subject' ) ) ); ?></div>
 <!-- /wp:group -->
-<?php endif; ?></div>
+</div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"ii-foot__col ii-foot__col--nav","layout":{"type":"default"}} -->
