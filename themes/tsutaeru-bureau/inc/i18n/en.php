@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_h01' => 'Hands pin a printed campaign board to a white wall with vermilion pins.',
 	'alt_h02' => 'Top-down view of landing-page proofs marked with a vermilion pen and a steel ruler.',
@@ -42,6 +42,7 @@ return array(
 	'ct_title' => 'SEND A BRIEF',
 	'ct_visit_h' => 'VISIT AND HOURS',
 	'cta' => '+ Send a brief',
+	'date_fmt' => 'j F Y',
 	'email' => 'brief@tsutaeru-bureau.example',
 	'f_addr_1' => 'Unit 4, Gauge Works',
 	'f_addr_2' => '21 Millrace Road, Kellbridge',
@@ -332,6 +333,7 @@ return array(
 	'pv_p3_2' => 'Server logs that the host keeps for security are the host\'s, and we do not use them to build a profile of who read which case. If that changes, this page will say so before the change, in plain sentences, with the date.',
 	'pv_p4_1' => 'Privacy questions go to brief@tsutaeru-bureau.example. You can also write to Tsutaeru Bureau, Unit 4, Gauge Works, 21 Millrace Road, Kellbridge, or call +00 120 4400 210 while the studio is open, Monday to Friday, 08:30 to 17:30. Ask for a copy of what we hold, a correction, or deletion of a letter address.',
 	'pv_p4_2' => 'A brief that is already in production stays on file until the job and the invoices are finished, because the datasheet and the storyline are the work. A letter address can be removed on the next working day. Saturday, Sunday, public holidays and 24 December to 1 January are closed.',
+	'search_results' => 'Search results for: %s',
 	'st_b1_1' => 'Mara Lindqvist was a trade-press editor. Tobias Wren was a technical writer who had spent nine years writing manuals for dosing pumps. In 2016 they started Tsutaeru Bureau in a rented corner of a machine shop, close to the benches where parts were still being made. The studio still writes for factories. It explains machines, parts and coatings to the people who buy them: printed campaign boards for trade fairs, a landing page for one product, and two-page spec-to-story sheets.',
 	'st_b1_2' => 'One brief covers one product line and runs for ninety days. Mara reads every draft aloud before it goes to the client. Tobias leads the writing.',
 	'st_b2_1' => 'Tsutaeru is the Japanese verb for to get something across. The studio keeps the word in the Latin wordmark, Tsutaeru Bureau, on every page and in every locale. The meaning is plain. A datasheet already lists the part. The work here is to get that part across to a buyer who was not in the room when the drawing was made: what it is, what the buyer doubts, and the one sentence the sales engineer can say.',
