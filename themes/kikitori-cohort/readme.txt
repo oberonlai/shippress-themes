@@ -14,7 +14,7 @@ A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-t
 
 The home page is one long conversion page. It opens on a rounded documentary photograph that drifts slowly under the page, a solid sunflower 12-week timeline sheet that overlaps its foot, and the headline underneath. It continues with a longform column on why to listen first, a three-phase syllabus with giant two-tone numerals, a sunflower stats band, a full-bleed parallax photograph of a Saturday in the field with an overlapping card, who the cohort is for, seven mentors, three ruled cohort dates, a four-row fee table, three stories, six questions and one enrolment block with a waitlist form. The one button throughout reads Join the cohort.
 
-Fonts: Bricolage Grotesque (headings and numerals) and Figtree (reading text, navigation, buttons and forms), under the SIL Open Font License 1.1.
+Fonts: Bricolage Grotesque (headings and numerals) and Figtree (reading text, navigation, buttons and forms), under the SIL Open Font License 1.1. Chinese and Japanese headings use bundled, character-subset Noto Sans TC and Noto Sans JP (OFL-1.1, assets/fonts/OFL-NotoSansTC.txt, assets/fonts/OFL-NotoSansJP.txt).
 
 == Installation ==
 
@@ -57,4 +57,4 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 
 == Copyright ==
 
-Kikitori Cohort WordPress theme, (C) 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs in assets/images are AI-generated for this theme and released under GPL-2.0-or-later / CC0. Bundled fonts are under the SIL Open Font License 1.1 (see assets/fonts/OFL-*.txt). Fonts: Bricolage Grotesque, Figtree.
+Kikitori Cohort WordPress theme, (C) 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs in assets/images are AI-generated for this theme and released under GPL-2.0-or-later / CC0. Bundled fonts are under the SIL Open Font License 1.1 (see assets/fonts/OFL-*.txt). Fonts: Bricolage Grotesque, Figtree, Noto Sans TC, Noto Sans JP.
