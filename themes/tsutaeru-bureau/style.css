@@ -411,18 +411,18 @@ body .tb-dark :is(label, legend) { color: var(--tb-stone); }
 
 /* ---------- inner pages (stage 2) ---------- */
 /* T2 head: vermilion question panel 36 % beside a parallax photo */
-.tb-head { background: var(--tb-ink); display: grid; grid-template-columns: 36fr 64fr; height: 520px; }
+.tb-head { background: var(--tb-ink); display: grid; grid-template-columns: 36fr 64fr; grid-template-rows: minmax(0, 1fr); height: 520px; overflow: hidden; }
 .tb-head__panel { background: var(--tb-accent); color: #fff; padding: 56px 48px 48px; box-sizing: border-box; display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-width: 0; }
 .tb-head .tb-h1 { color: #fff; font-size: clamp(2.25rem, 3.6vw, 3.5rem); overflow-wrap: anywhere; }
 .tb-head .tb-rule { margin: 28px 0 22px !important; }
 .tb-head .tb-tagline { margin: 0; font-size: 1.0625rem; max-width: 20rem; }
-.tb-head__ph { position: relative; height: 100%; min-width: 0; }
+.tb-head__ph { position: relative; height: 100%; min-width: 0; min-height: 0; overflow: hidden; }
 .tb-head__ph .wp-block-image, .tb-head__ph figure { margin: 0; height: 100%; }
 .tb-head__ph .wp-block-image img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
 .tb-head a:focus-visible { outline-color: #fff; }
 @media (max-width: 1099px) { .tb-head__panel { padding: 40px 28px; } }
 @media (max-width: 781px) {
-	.tb-head { grid-template-columns: 1fr; height: auto; }
+	.tb-head { grid-template-columns: 1fr; height: auto; grid-template-rows: auto; overflow: visible; }
 	.tb-head__panel { padding: 36px 20px 32px; }
 	.tb-head .tb-h1 { font-size: 2.5rem; letter-spacing: 0.16em; }
 	.tb-head__ph { height: auto; aspect-ratio: 4 / 3; }
@@ -572,3 +572,5 @@ body .tb-dark :is(label, legend) { color: var(--tb-stone); }
 .tb-cols { align-items: stretch; }
 .tb-cols > .tb-logpanel--past, .tb-cols > .tb-story { height: auto; min-height: 100%; box-sizing: border-box; }
 .tb-cols > .tb-logpanel--past { max-height: none; }
+
+.tb-head .tb-h1:lang(de), .tb-head .tb-h1:lang(fr) { font-size: clamp(1.75rem, 2.8vw, 2.75rem); letter-spacing: 0.14em; hyphens: manual; }

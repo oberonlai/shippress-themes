@@ -225,7 +225,7 @@ return array(
 	'nl_pr3' => 'Aucun pixel de suivi.',
 	'nl_q1' => 'ENVIE',
 	'nl_q2' => 'DE LA',
-	'nl_q3' => 'LETTRE ?',
+	'nl_q3' => 'LETTRE ?',
 	'nl_req_1' => 'Le formulaire demande un e-mail professionnel et envoie la demande à letter@tsutaeru-bureau.example. Cela ouvre votre messagerie. Envoyez le message pour demander la lettre du brief. Vous n\'êtes pas encore inscrit. L\'objet que nous utilisons est Demande de lettre du brief. S\'inscrire n\'est pas la même chose qu\'envoyer un brief. Un brief part à brief@tsutaeru-bureau.example et reçoit une réponse sous un jour ouvré.',
 	'nl_req_2' => 'La lettre est mensuelle, que vous ayez ou non un projet en cours. Le studio est fermé le samedi, le dimanche, les jours fériés et du 24 décembre au 1 janvier, donc une demande envoyée alors attend le jour ouvré suivant. Nous n\'ajoutons pas de pixels de suivi à la lettre une fois que vous êtes sur la liste.',
 	'nl_req_h' => 'Comment fonctionne une demande',
