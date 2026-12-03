@@ -123,6 +123,10 @@ body .hm-nav .wp-block-navigation__responsive-container.is-menu-open .wp-block-n
 body .hm-hero { display: grid; grid-template-columns: 60% 40%; grid-template-rows: minmax(560px, min(828px, calc(100svh - 184px))) auto; margin: 0; padding: 0; }
 body .hm-hero > * { margin: 0; }
 body .hm-hero__photo { --sp-par: 8%; position: relative; background: #d9dbd8; min-height: 0; }
+body .hm-hero__photo::after { content: ""; position: absolute; inset: 0; z-index: 1; background-image: url("assets/img/grain.png"); background-size: 256px 256px; opacity: .22; mix-blend-mode: overlay; pointer-events: none; }
+body .hm-hero__img img, body .hm-room img { filter: contrast(.9) saturate(.85) brightness(1.04); }
+body .hm-room { position: relative; }
+body .hm-room::after { content: ""; position: absolute; inset: 0; z-index: 1; background-image: url("assets/img/grain.png"); background-size: 256px 256px; opacity: .2; mix-blend-mode: overlay; pointer-events: none; }
 body .hm-hero__img { position: absolute; inset: 0; margin: 0; overflow: clip; }
 body .hm-hero__img img { width: 100%; height: 100%; object-fit: cover; object-position: 55% 40%; }
 body .hm-edge-label { position: absolute; z-index: 2; left: 32px; top: 48px; margin: 0; writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--hm-sans); font-size: .6875rem; font-weight: 600; letter-spacing: .5em; line-height: 1; text-transform: uppercase; color: rgba(28, 25, 23, .8); white-space: nowrap; }
@@ -169,7 +173,8 @@ body .hm-bar__cell--go a:hover { opacity: 1; }
 	body .hm-hero__foot { flex-wrap: wrap; }
 	body .hm-bar { display: block; }
 	body .hm-bar__cell { grid-template-areas: "l v" "n v"; grid-template-columns: 1fr auto; align-content: center; align-items: center; min-height: 64px; padding: 14px 20px; border-left: 0; }
-	body .hm-bar__cell + .hm-bar__cell { border-top: 1px solid rgba(244, 245, 243, .18); }
+	body .hm-bar__cell + .hm-bar__cell { border-left: 0; border-top: 1px solid rgba(244, 245, 243, .18); }
+	body .hm-hero__panel .hm-eyebrow { display: none; }
 	body .hm-bar__value { justify-self: end; margin: 0; font-size: 1.25rem; }
 	body .hm-bar__cell--go { grid-template-areas: "v" "n"; grid-template-columns: 1fr; min-height: 76px; }
 	body .hm-bar__cell--go .hm-bar__label { display: none; }
