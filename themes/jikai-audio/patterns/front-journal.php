@@ -30,7 +30,7 @@
 
 <!-- wp:post-terms {"term":"category","className":"ja-jcard__c"} /-->
 
-<!-- wp:post-terms {"term":"post_tag","className":"ja-jcard__h"} /--></div>
+<!-- wp:post-terms {"term":"post_tag","separator":" ","className":"ja-jcard__h"} /--></div>
 <!-- /wp:group -->
 <!-- /wp:post-template --></div>
 <!-- /wp:query --><!-- wp:html -->
