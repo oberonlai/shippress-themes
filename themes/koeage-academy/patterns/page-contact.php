@@ -48,7 +48,7 @@
 <!-- /wp:heading --><?php
 ob_start(); ?>
 <!-- wp:buttons {"className":"ka-btns"} -->
-<div class="wp-block-buttons ka-btns"><!-- wp:button {"className":"ka-btn ka-btn--sec"} -->
+<div class="wp-block-buttons ka-btns"><!-- wp:button {"className":"ka-btn ka-btn\u002d\u002dsec"} -->
 <div class="wp-block-button ka-btn ka-btn--sec"><a class="wp-block-button__link wp-element-button" href="mailto:<?php echo esc_attr( koeage_academy_t( 'email_hello' ) ); ?>?subject=<?php echo rawurlencode( koeage_academy_t( 'contact_subject' ) ); ?>"><?php echo esc_html( koeage_academy_t( 'contact_email' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
