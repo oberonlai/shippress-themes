@@ -12,6 +12,8 @@ Koeage Academy is a business theme for an in-person speaking studio that runs tw
 
 A WordPress block theme from ShipPress (https://github.com/oberonlai/shippress-themes). See brand/design-spec.md for the design notes.
 
+The inner pages (About, Program, Method, Cohorts and fees, Coaches, Graduates' talks, Studio and hours, Apply, FAQ, Contact, Rehearsal Notes and the Journal index) each open on the same pale panel with a photograph behind a steep diagonal; most carry a compact twelve-week rail, and the fee table stacks into rows on phones.
+
 The home page opens on a pale solid panel with a two-line heading, a bold-led lead and one maroon button, beside a photograph of a founder at a small lectern that is cut by a steep diagonal and drifts slowly as you scroll. A dark twelve-week rail sits flush under it, then three icon columns and two captioned photo cards, a flat mint field holding a framed deck window with four peeking slides, studio hours, the coaches, a price card, graduates' talks, a full-bleed room band, journal rows with a newsletter panel and one close. The header is a deep celadon band with a rule-separated menu that stays at the top of the page and shrinks slightly once you scroll (not with reduced motion); the menu links to the Program, Method, Fees, Coaches, Talks, Studio and Journal pages.
 
 Fonts: Inter Tight (headings, numbers and prices), Plus Jakarta Sans (reading text, navigation, buttons and forms), Noto Sans TC and Noto Sans JP (subsets of the Traditional Chinese and Japanese headings), under the SIL Open Font License 1.1.
@@ -47,6 +49,10 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/g2.webp; GPL-2.0-or-later / CC0
 - assets/images/g3.webp; GPL-2.0-or-later / CC0
 - assets/images/r1.webp; GPL-2.0-or-later / CC0
+- assets/images/j1.webp; GPL-2.0-or-later / CC0
+- assets/images/j2.webp; GPL-2.0-or-later / CC0
+- assets/images/f1.webp; GPL-2.0-or-later / CC0
+- assets/images/d1.webp; GPL-2.0-or-later / CC0
 - assets/images/demo/post-outline.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 - assets/images/demo/post-recording.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
 - assets/images/demo/post-diagram.webp (featured image of a sample post, copy of a photograph above); GPL-2.0-or-later / CC0
