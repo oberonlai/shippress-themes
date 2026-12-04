@@ -30,7 +30,7 @@
 <div class="wp-block-group ja-opener"><!-- wp:heading {"level":2,"className":"ja-opener__l"} -->
 <h2 class="wp-block-heading ja-opener__l"><?php echo esc_html( jikai_audio_t( 'op_more' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ja-opener__r"} -->
-<p class="ja-opener__r"><a href="<?php echo jikai_audio_url( '/journal/' ); ?>"><?php echo esc_html( jikai_audio_t( 'op_journal_link' ) ); ?></a></p>
+<p class="ja-opener__r"><a href="<?php echo jikai_audio_url( '/news/' ); ?>"><?php echo esc_html( jikai_audio_t( 'op_journal_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
