@@ -34,7 +34,7 @@
 <!-- /wp:group -->
 <!-- /wp:post-template --></div>
 <!-- /wp:query --><!-- wp:html -->
-<div class="ja-jfoot"><a class="ja-pd ja-pd--sm" href="<?php echo jikai_audio_url( '/news/' ); ?>"><span class="ja-pd__pill"><?php echo esc_html( jikai_audio_t( 'jr_more' ) ); ?></span><span class="ja-pd__disc"><?php echo jikai_audio_arrow(); ?></span></a></div>
+<div class="ja-jfoot"><a class="ja-pd ja-pd--sm" href="<?php echo jikai_audio_url( '/news/' ); ?>"><span class="ja-pd__pill"><?php echo esc_html( jikai_audio_t( 'jr_more' ) ); ?></span><span class="ja-pd__disc"><svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h15M12.5 5.5L18 11l-5.5 5.5"/></svg></span></a></div>
 <!-- /wp:html --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

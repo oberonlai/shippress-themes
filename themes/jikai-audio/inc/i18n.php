@@ -114,12 +114,3 @@ function jikai_audio_icon( $name ) {
 	);
 	return isset( $paths[ $name ] ) ? $open . $paths[ $name ] . '</svg>' : '';
 }
-
-/**
- * The thin arrow used inside the arrow discs (static markup).
- *
- * @return string SVG markup.
- */
-function jikai_audio_arrow() {
-	return '<svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h15M12.5 5.5L18 11l-5.5 5.5"/></svg>';
-}

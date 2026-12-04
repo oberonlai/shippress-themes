@@ -18,7 +18,7 @@
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"ja-h2 sp-reveal sp-reveal--up"} -->
 <h2 class="wp-block-heading ja-h2 sp-reveal sp-reveal--up"><?php echo esc_html( jikai_audio_t( 'rs_h_a' ) ); ?> <span class="ja-h2__b"><?php echo esc_html( jikai_audio_t( 'rs_h_b' ) ); ?></span></h2>
 <!-- /wp:heading --><!-- wp:html -->
-<a class="ja-disc ja-disc--dark" href="<?php echo jikai_audio_url( '/about/' ); ?>" aria-label="<?php echo jikai_audio_a( 'rs_disc' ); ?>"><?php echo jikai_audio_arrow(); ?></a>
+<a class="ja-disc ja-disc--dark" href="<?php echo jikai_audio_url( '/about/' ); ?>" aria-label="<?php echo jikai_audio_a( 'rs_disc' ); ?>"><svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h15M12.5 5.5L18 11l-5.5 5.5"/></svg></a>
 <!-- /wp:html --><!-- wp:paragraph {"className":"ja-prose"} -->
 <p class="ja-prose"><?php echo esc_html( jikai_audio_t( 'rs_p1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ja-prose"} -->

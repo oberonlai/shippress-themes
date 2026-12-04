@@ -22,7 +22,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ja-book__facts"} -->
 <p class="ja-book__facts"><?php echo esc_html( jikai_audio_t( 'bk_facts' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:html -->
-<a class="ja-pd" href="<?php echo jikai_audio_url( '/book/' ); ?>"><span class="ja-pd__pill"><?php echo esc_html( jikai_audio_t( 'cta_book' ) ); ?></span><span class="ja-pd__disc"><?php echo jikai_audio_arrow(); ?></span></a>
+<a class="ja-pd" href="<?php echo jikai_audio_url( '/book/' ); ?>"><span class="ja-pd__pill"><?php echo esc_html( jikai_audio_t( 'cta_book' ) ); ?></span><span class="ja-pd__disc"><svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h15M12.5 5.5L18 11l-5.5 5.5"/></svg></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ja-book__r","layout":{"type":"default"}} -->
 <div class="wp-block-group ja-book__r"><!-- wp:heading {"level":3,"className":"ja-book__nh"} -->

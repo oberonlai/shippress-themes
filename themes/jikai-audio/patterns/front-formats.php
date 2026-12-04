@@ -20,7 +20,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ja-head__p"} -->
 <p class="ja-head__p"><?php echo esc_html( jikai_audio_t( 'fm_p' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:html -->
-<a class="ja-disc ja-disc--dark" href="<?php echo jikai_audio_url( '/seasons/' ); ?>" aria-label="<?php echo jikai_audio_a( 'fm_disc' ); ?>"><?php echo jikai_audio_arrow(); ?></a>
+<a class="ja-disc ja-disc--dark" href="<?php echo jikai_audio_url( '/seasons/' ); ?>" aria-label="<?php echo jikai_audio_a( 'fm_disc' ); ?>"><svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h15M12.5 5.5L18 11l-5.5 5.5"/></svg></a>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ja-panel","layout":{"type":"default"}} -->

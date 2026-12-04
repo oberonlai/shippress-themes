@@ -113,7 +113,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ja-point); outl
 .ja-hero { position: relative; display: grid; grid-template-rows: minmax(0, 1fr) auto; min-height: clamp(640px, calc(100vh - 104px), 796px); margin: 0; background: var(--ja-deep); overflow: clip; color: #F1EFEF; }
 .ja-hero__photo { --sp-par: 8%; grid-area: 1 / 1; position: relative; margin: 0; }
 .ja-hero__fig { position: absolute; inset: 0; margin: 0; }
-.ja-hero__fig img { width: 106%; height: 100%; max-width: none; margin-left: -5%; object-fit: cover; object-position: 0 50%; }
+.ja-hero__fig img { width: 106%; height: 100%; max-width: none; margin-left: -5%; object-fit: cover; object-position: 0 50%; transform-origin: 0 50%; }
 .ja-hero__fig::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(26, 18, 20, 0) 0%, rgba(26, 18, 20, 0.35) 100%); pointer-events: none; }
 .ja-hero__row { grid-area: 1 / 1; position: relative; z-index: 2; align-self: end; display: flex; margin: 0; pointer-events: none; }
 .ja-hero__panel { pointer-events: auto; box-sizing: border-box; width: 54%; margin-left: 46%; padding: 40px 64px 36px 56px; background: var(--ja-wine); color: #F1EFEF; display: flex; flex-direction: column; align-items: flex-start; }
@@ -125,7 +125,6 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ja-point); outl
 .ja-hero__division { align-self: flex-end; margin: 14px 0 0; font-size: 0.8125rem; line-height: 1.4; color: var(--ja-mauve); }
 .ja-hero__division u { text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .ja-hero__bar { grid-area: 2 / 1; position: relative; z-index: 3; box-sizing: border-box; display: flex; align-items: center; height: 160px; padding: 0 32px; margin: 0; background: var(--ja-deep); border-top: 1px solid rgba(241, 239, 239, 0.12); }
-.ja-hero__bar > .wp-block-html, .ja-hero__bar > div { display: contents; }
 
 /* ring-trace medallions (T1) */
 .ja-rings { display: flex; gap: 16px; flex: none; padding-right: 32px; margin-right: 0; border-right: 1px solid rgba(241, 239, 239, 0.2); }
@@ -179,6 +178,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ja-point); outl
 	.ja-ring { width: 104px; height: 104px; }
 	.ja-ring__svg { width: 104px; height: 104px; }
 	.ja-ring__n { font-size: 2.25rem; }
+	.ja-ring__l, .ja-ring__u { font-size: 0.625rem; }
+	.ja-ring.ja-ring--sm, .ja-ring--sm .ja-ring__svg { width: 88px; height: 88px; }
+	.ja-ring--sm .ja-ring__n { font-size: 1.75rem; }
+	.ja-rings--sm { justify-content: flex-start; margin-bottom: 32px; }
 	.ja-fcells { grid-template-columns: 1fr 1fr; }
 	.ja-fcell { min-height: 88px; padding: 14px 12px 14px 0; border-left: 0; border-top: 1px dotted rgba(241, 239, 239, 0.3); }
 	.ja-fcell:nth-child(2n) { padding-left: 14px; border-left: 1px dotted rgba(241, 239, 239, 0.3); }
