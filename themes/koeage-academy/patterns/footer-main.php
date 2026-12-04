@@ -6,7 +6,7 @@
  * Keywords: footer
  * Viewport Width: 1440
  * Inserter: no
- * Description: Deep footer: wordmark, address, studio hours, phone and email, two link columns and the Rehearsal Notes newsletter slot on the dark tokens.
+ * Description: Deep footer: wordmark, address, studio hours, phone and email, two link columns and a Rehearsal Notes link.
  */
 ?>
 <!-- wp:group {"className":"ka-footer ka-dark","align":"full","layout":{"type":"default"}} -->
@@ -38,14 +38,9 @@
 <p class="ka-footer__h"><?php echo esc_html( koeage_academy_t( 'newsletter_title' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ka-footer__p"} -->
 <p class="ka-footer__p"><?php echo esc_html( koeage_academy_t( 'newsletter_lead' ) ); ?></p>
-<!-- /wp:paragraph --><?php echo shippress_form_slot( array(
-	'kind'    => 'newsletter',
-	'email'   => koeage_academy_t( 'email_hello' ),
-	'label'   => koeage_academy_t( 'forms_email' ),
-	'submit'  => koeage_academy_t( 'forms_subscribe' ),
-	'notice'  => koeage_academy_t( 'forms_mail_notice' ),
-	'subject' => koeage_academy_t( 'forms_mail_subject' ),
-) ); ?></div>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"ka-footer__p"} -->
+<p class="ka-footer__p"><a href="<?php echo koeage_academy_url( '/newsletter/' ); ?>"><?php echo esc_html( koeage_academy_t( 'newsletter_title' ) ); ?> <span aria-hidden="true">&#8594;</span></a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ka-wrap ka-footer__bar","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-wrap ka-footer__bar"><!-- wp:paragraph {"className":"ka-footer__copy"} -->
