@@ -62,6 +62,9 @@ First screen from the aza.co.jp AV system page: a full-bleed dark room, ring cou
 9. **Book a discovery recording** (/book/) - the 90 minutes, slots, price, cancellation.
 10. **Contact** (/contact/), **Newsletter** (/newsletter/, The Listening Notes), **Privacy**, **News** (posts page; three notes).
 
+## Inner pages (en, stage 2)
+Every inner page opens with the inner head: a 460 px photograph with a slow parallax, a solid wine panel docked bottom-right (page name, two-tone headline, lede) and a deep info bar with three 96 px ring medallions. The ring-trace medallions run on all nine headed pages; the rounded four-card grey panel on Seasons, How we produce, Studio, About and Book; the dark show-index band with the icon rail on Shows, Stories, People and News; the phase circles on How we produce. Seasons carries the 8-line price table (full width from 782 px, stacked rows on phones). Book and Contact use the contact form slot with a mailto button as fallback; Newsletter has its own page with an email field and submit (it opens the email app and says the reader is not subscribed yet). One article (2026-11-25, Craft) plus two short notes fill the News list.
+
 ## Studio details (one synced source)
 Studio 2, Calder Works, 14 Foundry Lane, Brennholt - Monday to Friday 09:00-18:00 - +00 20 7946 0412 - hello@jikai-audio.example - bookings@jikai-audio.example. Tram 4 to Foundry Lane, 3 minutes on foot; 2 visitor parking spaces in the Calder Works yard.
 
