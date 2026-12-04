@@ -25,7 +25,7 @@
 <!-- /wp:paragraph --><!-- wp:html -->
 <a class="ja-pd ja-pd--light" href="<?php echo jikai_audio_url( '/book/' ); ?>"><span class="ja-pd__pill"><?php echo esc_html( jikai_audio_t( 'cta_book' ) ); ?></span><span class="ja-pd__disc"><svg viewBox="0 0 22 22" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 11h15M12.5 5.5L18 11l-5.5 5.5"/></svg></span></a>
 <!-- /wp:html --><!-- wp:paragraph {"className":"ja-hero__division"} -->
-<p class="ja-hero__division"><u><?php echo esc_html( jikai_audio_t( 'hero_division' ) ); ?></u></p>
+<p class="ja-hero__division"><a href="<?php echo jikai_audio_url( '/studio/' ); ?>"><u><?php echo esc_html( jikai_audio_t( 'hero_division' ) ); ?></u></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ja-hero__bar","layout":{"type":"default"}} -->

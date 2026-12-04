@@ -123,6 +123,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ja-point); outl
 .ja-hero__h1 .ja-l1 { color: var(--ja-mauve); }
 .ja-hero__lede { margin: 20px 0 28px; max-width: 34rem; font-size: 1.0625rem; line-height: 1.75; color: rgba(241, 239, 239, 0.88); }
 .ja-hero__division { align-self: flex-end; margin: 14px 0 0; font-size: 0.8125rem; line-height: 1.4; color: var(--ja-mauve); }
+.ja-hero__division a { color: inherit; text-decoration: none; }
 .ja-hero__division u { text-underline-offset: 4px; text-decoration-thickness: 1px; }
 .ja-hero__bar { grid-area: 2 / 1; position: relative; z-index: 3; box-sizing: border-box; display: flex; align-items: center; height: 160px; padding: 0 32px; margin: 0; background: var(--ja-deep); border-top: 1px solid rgba(241, 239, 239, 0.12); }
 
@@ -241,6 +242,17 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ja-point); outl
 .ja-reel__word { position: absolute; left: 0; right: 0; top: 50%; margin: 0; transform: translateY(-50%); overflow: clip; pointer-events: none; }
 .ja-reel__w { margin: 0; font-family: var(--ja-body); font-size: 6rem; font-weight: 700; line-height: 1; letter-spacing: 0; white-space: nowrap; color: var(--ja-mauve); }
 html.sp-no-motion .ja-reel__w[aria-hidden] { display: none; }
+html.sp-no-motion .ja-reel__w { font-size: clamp(2.5rem, 7vw, 6rem); text-align: center; }
+html.sp-no-motion .ja-reel__word .ja-reel__w { min-width: 100%; }
+@media (prefers-reduced-motion: reduce) { .ja-reel__w { font-size: clamp(2.5rem, 7vw, 6rem); text-align: center; } }
+/* reel box grows from inset toward full width while it crosses the viewport (CSS scroll-driven, final state only when supported) */
+@supports (animation-timeline: view()) {
+	@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+		html:not(.sp-no-motion) .ja-sec--reel { overflow: clip; }
+		html:not(.sp-no-motion) .ja-reel { animation: ja-reel-grow linear both; animation-timeline: view(); animation-range: entry 10% cover 45%; }
+	}
+}
+@keyframes ja-reel-grow { from { transform: scale(1); } to { transform: scale(1.1); } }
 .ja-reel__cap { margin: 16px 0 0; font-size: 0.8125rem; line-height: 1.5; color: var(--ja-muted); }
 @media (max-width: 1199px) { .ja-reel { margin: 0 var(--ja-pad); } .ja-reel__w { font-size: 4rem; } }
 @media (max-width: 781px) { .ja-sec--reel { padding-bottom: 72px; } .ja-reel { margin: 0 16px; } .ja-reel__box { aspect-ratio: 4 / 3; --sp-par: 6%; } .ja-reel__w { font-size: 2.75rem; } }
@@ -286,6 +298,7 @@ html.sp-no-motion .ja-reel__w[aria-hidden] { display: none; }
 .ja-sec--reasons { background: var(--ja-panel); border-radius: 40px 40px 0 0; margin-top: -40px; padding: 140px 0 120px; }
 .ja-reasons { display: grid; grid-template-columns: minmax(0, 1fr) 415px; gap: 105px; align-items: start; }
 .ja-reasons__l .ja-h2 { max-width: 40rem; }
+@media (min-width: 1024px) { .ja-reasons__l { position: sticky; top: 40px; align-self: start; } }
 .ja-reasons__l .ja-disc { margin: 32px 0 40px; }
 .ja-reason { padding-bottom: 48px; margin-bottom: 48px; border-bottom: 1px solid var(--ja-line); }
 .ja-reason:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
