@@ -269,6 +269,7 @@ return array(
 	'pg_fees_lead' => 'Prices include VAT. Pay in two parts. Full refund up to 14 days before week 1. Alumni open rehearsal on Thursdays is free. Next cohorts start 2 and 6 March.',
 	'pg_journal_h' => 'Journal',
 	'pg_journal_lead' => 'The studio journal publishes practice notes from the twelve-week arc. Posts sit in Practice or Studio, and they carry the tags outline, demo, voice and recording. This page is the index.',
+	'pg_journal_title' => 'Studio journal',
 	'pg_method_h' => 'Method',
 	'pg_method_lead' => 'Every cohort session lasts two hours and uses the same four steps: Draft, Rehearse, Record and Review. The Tuesday evening clock below is the one we publish; Saturday morning uses the same steps inside 09:30 to 11:30.',
 	'pg_newsletter_h' => 'Rehearsal Notes',

@@ -269,6 +269,7 @@ return array(
 	'pg_fees_lead' => 'Preise inklusive MwSt. Zahlung in zwei Raten. Volle Erstattung bis 14 Tage vor Woche 1. Die offene Probe für Alumni am Donnerstag ist kostenlos. Die nächsten Kohorten starten am 2. und 6. März.',
 	'pg_journal_h' => 'Journal',
 	'pg_journal_lead' => 'Das Studiojournal veröffentlicht Übungsnotizen aus dem Zwölf-Wochen-Bogen. Beiträge stehen unter Praxis oder Studio und tragen die Schlagwörter Gliederung, Demo, Stimme und Aufnahme. Diese Seite ist das Verzeichnis.',
+	'pg_journal_title' => 'Studio-Journal',
 	'pg_method_h' => 'Methode',
 	'pg_method_lead' => 'Jede Kohortensitzung dauert zwei Stunden und folgt denselben vier Schritten: Entwerfen, Proben, Aufnehmen und Auswerten. Der Dienstagabend-Ablauf unten ist der, den wir veröffentlichen; der Samstagvormittag nutzt dieselben Schritte zwischen 09:30 und 11:30.',
 	'pg_newsletter_h' => 'Rehearsal Notes',

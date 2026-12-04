@@ -22,7 +22,9 @@
 <div class="wp-block-group ka-phead__copy"><!-- wp:paragraph {"className":"ka-tab"} -->
 <p class="ka-tab"><?php echo esc_html( koeage_academy_t( 'tab_journal' ) ); ?></p>
 <!-- /wp:paragraph -->
-<!-- wp:query-title {"level":1,"className":"ka-h1"} /-->
+<!-- wp:heading {"level":1,"className":"ka-h1"} -->
+<h1 class="wp-block-heading ka-h1"><?php echo esc_html( koeage_academy_t( 'pg_journal_title' ) ); ?></h1>
+<!-- /wp:heading -->
 <!-- wp:paragraph {"className":"ka-lead"} -->
 <p class="ka-lead"><?php echo esc_html( koeage_academy_t( 'pg_journal_lead' ) ); ?></p>
 <!-- /wp:paragraph --></div>
