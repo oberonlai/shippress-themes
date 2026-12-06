@@ -49,6 +49,7 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-15.webp (home cohorts: a hot wash at a glass wall); GPL-2.0-or-later / CC0
 - assets/images/img-16.webp (home private tabletop: a team drilling in its own office); GPL-2.0-or-later / CC0
 - assets/images/img-17.webp (after-action notes pack (inner pages)); GPL-2.0-or-later / CC0
+- assets/images/demo/img-17.webp (sample post featured image: the after-action notes pack, a copy of img-17); GPL-2.0-or-later / CC0
 
 == Copyright ==
 
