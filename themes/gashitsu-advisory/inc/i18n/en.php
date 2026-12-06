@@ -1,0 +1,27 @@
+<?php
+/** en strings of the theme's patterns (semantic keys; the extractor adds hashed keys for pattern text). */
+return array(
+	'endonym'               => 'English',
+	'lang_de'               => 'German',
+	'lang_en'               => 'English',
+	'lang_fr'               => 'French',
+	'lang_ja'               => 'Japanese',
+	'lang_zh-TW'            => 'Chinese (TW)',
+	'contact_email'         => 'Write to Gashitsu Advisory',
+	'forms_email'           => 'Email address',
+	'forms_subscribe'       => 'Request The Rotation Note',
+	'forms_mail_notice'     => 'This opens your email app to send the request. You are not subscribed until we reply.',
+	'forms_mail_subject'    => 'Subscribe me to The Rotation Note',
+	'forms_contact_subject' => 'Walkthrough request',
+	'forms_name'            => 'Name',
+	'forms_organisation'    => 'Organisation',
+	'forms_phone'           => 'Phone (optional)',
+	'forms_address'         => 'Building address',
+	'forms_works'           => 'Approximate number of works',
+	'forms_floors'          => 'Number of floors',
+	'forms_day'             => 'Preferred walkthrough day',
+	'forms_message'         => 'Message',
+	'forms_error_required'  => 'Please fill in this field.',
+	'forms_error_email'     => 'Please enter a valid email address.',
+	'forms_success'         => 'Thank you. We reply within two working days.',
+);
