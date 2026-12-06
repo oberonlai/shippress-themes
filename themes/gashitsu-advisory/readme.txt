@@ -37,7 +37,15 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 * assets/images/img-09.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-10.webp: photograph generated for this theme, released under GPL v2 or later.
 
+* assets/images/demo/img-04.webp: copy of the photograph above, used as a sample-post featured image.
+* assets/images/demo/img-06.webp: copy of the photograph above, used as a sample-post featured image.
+* assets/images/demo/img-07.webp: copy of the photograph above, used as a sample-post featured image.
+
+== Copyright ==
+
+Gashitsu Advisory WordPress Theme, Copyright 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs generated for this theme; fonts are SIL Open Font License 1.1 (see assets/fonts).
+
 == Changelog ==
 
 = 1.0.0 =
-* First release.
+* Home page, stage 1.
