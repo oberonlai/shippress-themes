@@ -457,3 +457,14 @@ html.sp-js:not(.sp-no-motion) .hs-stage .sp-reveal--zoom { --sp-dur: .8s; }
 .hs-price-table thead th:last-child { font-size: .8125rem; }
 .wp-site-blocks .hs-stagetext .hs-stagetext__img { margin: 32px 0 0; }
 .hs-article .hs-post__body { max-width: 760px; }
+
+/* Languages: CJK headings in Noto Serif (bundled subset), body in system serif; French and German hyphenate. */
+:root:lang(zh) { --wp--preset--font-family--display: "Fraunces", "Noto Serif TC", "Songti TC", "PMingLiU", serif; --wp--preset--font-family--body: "Songti TC", "PMingLiU", "MingLiU", serif; --hs-serif: "Noto Serif TC", "Songti TC", "PMingLiU", serif; --hs-sans: "PingFang TC", "Microsoft JhengHei", "Noto Sans TC", sans-serif; --wp--preset--font-family--fraunces: "Songti TC", "PMingLiU", "MingLiU", serif; --wp--preset--font-family--outfit: "PingFang TC", "Microsoft JhengHei", sans-serif; }
+:root:lang(ja) { --wp--preset--font-family--display: "Fraunces", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif; --wp--preset--font-family--body: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif; --hs-serif: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif; --hs-sans: "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif; --wp--preset--font-family--fraunces: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", serif; --wp--preset--font-family--outfit: "Hiragino Sans", "Yu Gothic", sans-serif; }
+:is(:root:lang(zh), :root:lang(ja)) :is(h1, h2, h3, h4, h5, h6) { font-family: var(--hs-serif); }
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; line-break: strict; }
+:is(:lang(zh), :lang(ja)) .hs-h1 { font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 1.2; letter-spacing: 0; }
+:is(:lang(zh), :lang(ja)) .hs-pagehead__h1 { font-size: 3.125rem; line-height: 1.2; letter-spacing: 0; }
+:is(:lang(zh), :lang(ja)) .hs-caption { font-size: 1.75rem; line-height: 1.45; }
+:is(:lang(zh), :lang(ja)) .hs-ghost { font-size: 8.75rem; }
+:is(:lang(fr), :lang(de)) :is(body, h2, h3, p) { hyphens: auto; overflow-wrap: break-word; }

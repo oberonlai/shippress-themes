@@ -21,6 +21,8 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 
 * Fraunces (OFL 1.1): headings and body, variable roman and italic, Latin subset.
 * Outfit (OFL 1.1): labels, navigation, the folio pill, Latin subset.
+* Noto Serif TC (OFL 1.1): Traditional Chinese headings, CJK subset.
+* Noto Serif JP (OFL 1.1): Japanese headings, CJK subset.
 
 == Images ==
 
