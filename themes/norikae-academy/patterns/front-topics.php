@@ -1,0 +1,39 @@
+<?php
+/**
+ * Title: Home: topics panel
+ * Slug: norikae-academy/front-topics
+ * Categories: norikae-academy
+ * Viewport Width: 1440
+ * Description: White panel with two tile rows drifting in opposite directions, a centred statement and a full-width cobalt foot bar.
+ */
+?>
+<!-- wp:group {"tagName":"section","align":"full","className":"na-sec na-sec--topics","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull na-sec na-sec--topics"><!-- wp:group {"className":"na-in","layout":{"type":"default"}} -->
+<div class="wp-block-group na-in"><!-- wp:group {"className":"na-panel","layout":{"type":"default"}} -->
+<div class="wp-block-group na-panel"><!-- wp:group {"className":"na-panel__rows","layout":{"type":"default"}} -->
+<div class="wp-block-group na-panel__rows"><!-- wp:html -->
+<div class="na-marq sp-marquee"><div class="na-tiles"><span class="na-tile na-tile--word">Handover notes</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5h14l5 5v21H9z"/><path d="M23 5v5h5M13 17h11M13 22h11M13 27h7"/></svg></span><span class="na-tile na-tile--word">Health signals</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 31s-9-8.2-9-15a9 9 0 0118 0c0 6.8-9 15-9 15z"/><circle cx="18" cy="16" r="3.2"/></svg></span><span class="na-tile na-tile--word">Stakeholder map</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="8" width="24" height="22" rx="2"/><path d="M6 15h24M12 5v6M24 5v6M12 21h4M20 21h4M12 25h4"/></svg></span><span class="na-tile na-tile--word">Renewal calendar</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="13" cy="13" r="4.5"/><circle cx="25" cy="14" r="3.5"/><path d="M4 30c0-5 4-9 9-9s9 4 9 9M22 22c4 0 8 3 8 8"/></svg></span></div><div class="na-tiles" aria-hidden="true"><span class="na-tile na-tile--word">Handover notes</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5h14l5 5v21H9z"/><path d="M23 5v5h5M13 17h11M13 22h11M13 27h7"/></svg></span><span class="na-tile na-tile--word">Health signals</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 31s-9-8.2-9-15a9 9 0 0118 0c0 6.8-9 15-9 15z"/><circle cx="18" cy="16" r="3.2"/></svg></span><span class="na-tile na-tile--word">Stakeholder map</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="6" y="8" width="24" height="22" rx="2"/><path d="M6 15h24M12 5v6M24 5v6M12 21h4M20 21h4M12 25h4"/></svg></span><span class="na-tile na-tile--word">Renewal calendar</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="13" cy="13" r="4.5"/><circle cx="25" cy="14" r="3.5"/><path d="M4 30c0-5 4-9 9-9s9 4 9 9M22 22c4 0 8 3 8 8"/></svg></span></div></div>
+<!-- /wp:html -->
+<!-- wp:html -->
+<div class="na-marq sp-marquee na-marquee--rev"><div class="na-tiles"><span class="na-tile na-tile--word">QBR in one page</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6v24h24"/><path d="M11 24l6-7 5 4 7-10"/></svg></span><span class="na-tile na-tile--word">Escalation path</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 31V5"/><path d="M9 7h18l-4 6 4 6H9"/></svg></span><span class="na-tile na-tile--word">Usage review</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5h14l5 5v21H9z"/><path d="M23 5v5h5M13 17h11M13 22h11M13 27h7"/></svg></span><span class="na-tile na-tile--word">The first 90 days</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 31s-9-8.2-9-15a9 9 0 0118 0c0 6.8-9 15-9 15z"/><circle cx="18" cy="16" r="3.2"/></svg></span></div><div class="na-tiles" aria-hidden="true"><span class="na-tile na-tile--word">QBR in one page</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 6v24h24"/><path d="M11 24l6-7 5 4 7-10"/></svg></span><span class="na-tile na-tile--word">Escalation path</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 31V5"/><path d="M9 7h18l-4 6 4 6H9"/></svg></span><span class="na-tile na-tile--word">Usage review</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M9 5h14l5 5v21H9z"/><path d="M23 5v5h5M13 17h11M13 22h11M13 27h7"/></svg></span><span class="na-tile na-tile--word">The first 90 days</span><span class="na-tile na-tile--ico"><svg width="36" height="36" viewBox="0 0 36 36" fill="none" stroke="#2541D4" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 31s-9-8.2-9-15a9 9 0 0118 0c0 6.8-9 15-9 15z"/><circle cx="18" cy="16" r="3.2"/></svg></span></div></div>
+<!-- /wp:html -->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"na-panel__text","layout":{"type":"default"}} -->
+<div class="wp-block-group na-panel__text"><!-- wp:heading {"level":3,"className":"na-h3-lg"} -->
+<h3 class="wp-block-heading na-h3-lg">What the six weeks touch.</h3>
+<!-- /wp:heading -->
+<!-- wp:paragraph {"className":"na-body na-center"} -->
+<p class="na-body na-center">A handover is rarely missing data. It is missing a page someone else can read on a Friday afternoon. These eight subjects are the pages the cohort writes.</p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+<!-- wp:paragraph {"className":"na-foot na-foot--cobalt na-foot--64 na-foot--panel"} -->
+<p class="na-foot na-foot--cobalt na-foot--64 na-foot--panel"><a href="/curriculum/">See the six-week curriculum ›</a></p>
+<!-- /wp:paragraph -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
+<!-- /wp:group -->
