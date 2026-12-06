@@ -61,3 +61,6 @@ hello@gashitsu-advisory.example (general) - walkthroughs@gashitsu-advisory.examp
 
 ## Pages
 Home, About, Services, Method, Collections, Walkthroughs, Fees, People, Request a walkthrough, Contact, Newsletter, Journal (posts) with three posts: "Why we write a label for every work", "What a condition report actually says", "A night shift and a canvas".
+
+## Inner pages (en)
+About, Services, Method, Collections, Walkthroughs, Fees, People, Request a walkthrough, Contact and Newsletter are patterns (`page-*`) built from the same head (framed window, one satellite, info row), boxed stepped lines, ruled rows and ink-curtain photographs as the home page. Contact and Request use the shared form slot with a mailto fallback; Newsletter has its own page with an email field that opens the mail app and says plainly that the visitor is not yet subscribed. The Journal (posts page) lists notes as ruled rows with category chips; one full article is included.
