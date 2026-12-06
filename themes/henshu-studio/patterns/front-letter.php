@@ -10,10 +10,10 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"hs-letter-wrap","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull hs-letter-wrap"><!-- wp:group {"className":"hs-letter","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-letter"><!-- wp:heading {"level":2,"className":"hs-letter__t"} -->
-<h2 class="wp-block-heading hs-letter__t">Subscribe to The Flat-plan, our monthly letter on making magazines</h2>
+<h2 class="wp-block-heading hs-letter__t"><?php echo wp_kses_post( henshu_studio_t( 'k448968f9' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"hs-letter__s"} -->
-<p class="hs-letter__s">First Tuesday of each month: one spread, how it was made, what we learned at the press. The letter goes out at 08:00.</p>
+<p class="hs-letter__s"><?php echo wp_kses_post( henshu_studio_t( 'ke249ac53' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"hs-letter__form","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-letter__form"><?php echo shippress_form_slot( array(
