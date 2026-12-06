@@ -45,6 +45,10 @@
 
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ea-fringe ea-inset ea-inset--b"} -->
 <figure class="wp-block-image size-full ea-fringe ea-inset ea-inset--b"><img src="<?php echo enshu_academy_img( 'img-03.webp' ); ?>" alt="<?php echo enshu_academy_a( 'alt_img03' ); ?>"/></figure>
+<!-- /wp:image -->
+
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ea-fringe ea-inset ea-inset--c"} -->
+<figure class="wp-block-image size-full ea-fringe ea-inset ea-inset--c"><img src="<?php echo enshu_academy_img( 'img-05.webp' ); ?>" alt="<?php echo enshu_academy_a( 'alt_img05' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

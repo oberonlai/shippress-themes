@@ -9,6 +9,10 @@
  * Description: Ink footer on the faint grid: wordmark and address, hours, page links and contact, with a notice line.
  */
 ?>
+<!-- wp:html -->
+<nav class="ea-rail" aria-label="<?php echo esc_attr( enshu_academy_t( 'rail_label' ) ); ?>"><ol class="ea-rail__list"><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/' ); ?>">00</a></li><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/#drill-day' ); ?>">01</a></li><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/#scenarios' ); ?>">02</a></li><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/#cohorts' ); ?>">03</a></li><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/#facilitators' ); ?>">04</a></li><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/#private' ); ?>">05</a></li><li><a class="ea-rail__n" href="<?php echo enshu_academy_url( '/#journal' ); ?>">06</a></li></ol><span class="ea-rail__scroll" aria-hidden="true"><?php echo esc_html( enshu_academy_t( 'rail_scroll' ) ); ?></span></nav>
+<!-- /wp:html -->
+
 <!-- wp:group {"align":"full","className":"ea-footer","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull ea-footer"><!-- wp:group {"className":"ea-fcols","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-fcols"><!-- wp:group {"className":"ea-fcol","layout":{"type":"default"}} -->
