@@ -12,3 +12,23 @@ Design notes: `brand/design-spec.md`. Reference measurements: `brand/reference-t
 - Scenario masonry reads S1 to S6 in order on phones (columns collapse with `display: contents`).
 - Facilitator portraits are single-person close-ups; the third ghost line bleeds off the right edge.
 - Menu items point to the inner pages (The day, Scenarios, Cohorts & fees, Private tabletop, Facilitators, About, Contact).
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/enshu-academy/home-desktop.webp" width="640" alt="Enshu Academy home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/enshu-academy/home-mobile.webp" width="200" alt="Enshu Academy home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/enshu-academy/about-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/enshu-academy/news-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/enshu-academy/article-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/enshu-academy/category-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/enshu-academy/tag-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/enshu-academy/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/enshu-academy/contact-desktop.webp) · [mobile](https://shots.codotx.com/enshu-academy/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/enshu-academy/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/enshu-academy/ja/home-desktop.webp) · [fr](https://shots.codotx.com/enshu-academy/fr/home-desktop.webp) · [de](https://shots.codotx.com/enshu-academy/de/home-desktop.webp)
+<!-- screenshots:end -->
