@@ -19,15 +19,15 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:group {"className":"ea-ghost__l2 sp-marquee","layout":{"type":"default"}} -->
-<div class="wp-block-group ea-ghost__l2 sp-marquee" aria-hidden="true"><!-- wp:group {"className":"ea-ghost__strip","layout":{"type":"default"}} -->
+<div class="wp-block-group ea-ghost__l2 sp-marquee"><!-- wp:group {"className":"ea-ghost__strip","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-ghost__strip"><!-- wp:paragraph {"className":"ea-ghost__run"} -->
-<p class="ea-ghost__run"><?php echo esc_html( enshu_academy_t( 'g2' ) ); ?></p>
+<p class="ea-ghost__run" aria-hidden="true"><?php echo esc_html( enshu_academy_t( 'g2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"ea-ghost__strip","layout":{"type":"default"}} -->
-<div class="wp-block-group ea-ghost__strip" aria-hidden="true"><!-- wp:paragraph {"className":"ea-ghost__run"} -->
-<p class="ea-ghost__run"><?php echo esc_html( enshu_academy_t( 'g2' ) ); ?></p>
+<div class="wp-block-group ea-ghost__strip"><!-- wp:paragraph {"className":"ea-ghost__run"} -->
+<p class="ea-ghost__run" aria-hidden="true"><?php echo esc_html( enshu_academy_t( 'g2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->

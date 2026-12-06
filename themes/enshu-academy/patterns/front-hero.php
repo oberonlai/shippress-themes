@@ -17,7 +17,7 @@
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"ea-hero__lines","layout":{"type":"default"}} -->
-<div class="wp-block-group ea-hero__lines" aria-hidden="true"><!-- wp:group {"className":"ea-line ea-line--a","layout":{"type":"default"}} -->
+<div class="wp-block-group ea-hero__lines"><!-- wp:group {"className":"ea-line ea-line--a","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-line ea-line--a"></div>
 <!-- /wp:group -->
 
