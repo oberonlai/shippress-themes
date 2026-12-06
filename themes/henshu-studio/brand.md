@@ -59,3 +59,11 @@ studio@henshu-studio.example (general); commissions@henshu-studio.example (commi
 
 ## Pages
 Home, Work, Titles, Process, Services, Fees, About, People, Commission, Contact, Newsletter, Journal (posts), one post.
+
+## Inner pages (en)
+- Work: four cases as long essays (Quiet Acre, Brackwater, Fernhouse Review, Slow Ferry), each with a stage photograph, caption, ghost word and a white board of brief, format, since and lead; a light ruled shelf indexes them.
+- Titles: all fourteen titles in one ruled shelf (four with printed covers, ten typeset mastheads; no year or format is invented for the ten).
+- Process: five stages (reading 2 weeks, flat-plan 1 week, templates and type 3–4 weeks, issue make-up 3 weeks per issue, press check 1–2 days); the press check section opens on a full-width parallax photograph.
+- Services: four ways in (review €1,800; redesign from €14,500; new launch from €18,900; issue production from €4,200 per issue).
+- Fees: seven-row price table, what a fee covers, payment 40% on start and 60% on handover, print, paper, postage and VAT excluded.
+- About, People (seven people in a ruled grid), Commission (enquiry form slot with mailto fallback), Contact, Newsletter (The Flat-plan, first Tuesday at 08:00, standalone subscribe slot), Journal and one article, "How we flat-plan a 128-page quarterly".
