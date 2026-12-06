@@ -221,7 +221,7 @@ html.sp-no-motion .ea-ticks__list li:first-child span { color: var(--ea-amber); 
 
 /* ---------- sections and heads ---------- */
 .ea-sec { padding: 120px 0 160px; box-sizing: border-box; }
-.ea-head { display: grid; gap: 0; margin: 0 0 56px; }
+.ea-head { display: grid; gap: 0; margin: 0; padding-bottom: 56px; }
 .ea-head > * { margin: 0; }
 .ea-num { width: 34px; height: 34px; border: 1px solid rgba(230, 232, 235, 0.4); border-radius: 50%; display: grid; place-items: center; font-family: var(--ea-display); font-size: 0.8125rem; font-weight: 400; line-height: 1; color: var(--ea-text); margin-bottom: 20px !important; }
 .ea-word { font-family: var(--ea-display); font-size: 5rem; font-weight: 300; line-height: 1; letter-spacing: -0.01em; color: #fff; margin: 0; }
@@ -237,7 +237,7 @@ html.sp-no-motion .ea-ticks__list li:first-child span { color: var(--ea-amber); 
 	.ea-sec { padding: 72px 0 96px; }
 	.ea-word { font-size: 2.75rem; }
 	.ea-sub { font-size: 1.25rem; }
-	.ea-head { margin-bottom: 36px; }
+	.ea-head { padding-bottom: 36px; }
 }
 
 /* ---------- H2 drill day: stage + horizontal chapter line ---------- */
@@ -259,6 +259,7 @@ html.sp-no-motion .ea-ticks__list li:first-child span { color: var(--ea-amber); 
 .ea-chap__title { font-family: var(--wp--preset--font-family--body); font-size: 1rem !important; font-weight: 600 !important; line-height: 1.4; color: var(--ea-white); margin-top: 10px !important; letter-spacing: 0 !important; }
 .ea-chap__text { font-size: 0.9375rem; line-height: 1.7; color: var(--ea-muted); margin-top: 6px !important; }
 .ea-cols2 { display: grid; grid-template-columns: 1fr 1fr; gap: 64px; }
+.ea-cols2 > * { margin: 0; }
 .ea-cols2 > * > :last-child { margin-bottom: 0; }
 @media (max-width: 1199px) { .ea-chapters { grid-template-columns: repeat(3, 1fr); row-gap: 48px; } .ea-chapters::before { display: none; } .ea-chap::after { content: ""; position: absolute; left: 10px; right: -24px; top: 5px; height: 1px; background: rgba(230, 232, 235, 0.22); } }
 @media (max-width: 899px) { .ea-cols2 { grid-template-columns: 1fr; gap: 0; } .ea-stage { padding: 32px 24px 64px; } .ea-stage__prog { right: 24px; bottom: 28px; } }
@@ -275,7 +276,7 @@ html.sp-no-motion .ea-ticks__list li:first-child span { color: var(--ea-amber); 
 /* ---------- H3 scenarios: asymmetric masonry ---------- */
 .ea-head-row { display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: end; margin-bottom: 56px; }
 .ea-head-row > * { margin: 0; }
-.ea-head-row .ea-head { margin: 0; }
+.ea-head-row .ea-head { margin: 0; padding-bottom: 0; }
 .ea-intro { font-size: 1rem; line-height: 1.8; color: var(--ea-body-c); margin: 0 0 8px; }
 .ea-intro--solo { max-width: 38rem; margin-top: -24px; }
 .ea-mason { display: grid; grid-template-columns: repeat(12, 1fr); gap: 24px; align-items: start; }
@@ -304,7 +305,7 @@ html.sp-no-motion .ea-ticks__list li:first-child span { color: var(--ea-amber); 
 
 /* ---------- H4 ghost statement ---------- */
 .ea-ghost.wp-block-cover { min-height: 560px; padding: 0; overflow: clip; align-items: center; }
-.ea-ghost .wp-block-cover__image-background { filter: blur(14px) brightness(0.45) saturate(0.6); object-fit: cover; }
+.ea-ghost .wp-block-cover__image-background { filter: blur(14px) brightness(0.55) saturate(0.6); object-fit: cover; }
 .ea-ghost .wp-block-cover__background { background-color: var(--ea-ink) !important; opacity: 0 !important; }
 .ea-ghost .wp-block-cover__inner-container { width: 100%; max-width: none; padding: 72px 0; box-sizing: border-box; position: relative; z-index: 2; }
 .ea-ghost__in { margin: 0; overflow: clip; }
@@ -313,6 +314,8 @@ html.sp-no-motion .ea-ticks__list li:first-child span { color: var(--ea-amber); 
 .ea-ghost__l1 { margin-left: var(--ea-side) !important; }
 .ea-ghost__l2 { margin-left: 8vw; overflow: clip; }
 .ea-ghost__strip { padding-right: 6rem; }
+html.sp-no-motion .ea-ghost__strip:nth-child(2) { display: none; }
+@media (prefers-reduced-motion: reduce) { .ea-ghost__strip:nth-child(2) { display: none; } }
 .ea-ghost__strip > * { margin: 0; }
 html:not(.sp-no-motion) .ea-ghost .sp-marquee > * { animation-duration: 60s; }
 .ea-ghost__l3 { margin-left: 25vw !important; }
