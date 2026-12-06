@@ -27,7 +27,7 @@
 <div class="wp-block-group hs-rail"><!-- wp:html -->
 <nav class="hs-lang" aria-label="Language"><details><summary><?php echo esc_html( strtoupper( substr( henshu_studio_lang(), 0, 2 ) ) ); ?></summary><ul>
 <?php foreach ( array( 'en', 'zh-TW', 'ja', 'fr', 'de' ) as $henshu_code ) : ?>
-<li><a href="<?php echo esc_url( henshu_studio_url( $henshu_code ) ); ?>" lang="<?php echo esc_attr( $henshu_code ); ?>"><?php echo esc_html( henshu_studio_endonym( $henshu_code ) ); ?></a></li>
+<li><a href="<?php echo esc_url( henshu_studio_url( $henshu_code ) ); ?>" lang="<?php echo esc_attr( $henshu_code ); ?>"><?php echo esc_html( henshu_studio_t( "lang_" . $henshu_code ) ); ?></a></li>
 <?php endforeach; ?>
 </ul></details></nav>
 <!-- /wp:html -->

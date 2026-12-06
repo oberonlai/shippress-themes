@@ -22,6 +22,23 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 * Fraunces (OFL 1.1): headings and body, variable roman and italic, Latin subset.
 * Outfit (OFL 1.1): labels, navigation, the folio pill, Latin subset.
 
+== Images ==
+
+* assets/images/img-01.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-02.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-03.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-04.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-05.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-06.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-07.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-08.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-09.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-10.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-11.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-07.webp: copy of the photograph above, used as a sample-post featured image.
+* assets/images/demo/img-08.webp: copy of the photograph above, used as a sample-post featured image.
+* assets/images/demo/img-10.webp: copy of the photograph above, used as a sample-post featured image.
+
 == Copyright ==
 
 Henshu Studio WordPress Theme, Copyright 2026 ShipPress. Distributed under the terms of the GNU GPL v2 or later. Photographs generated for this theme; fonts are SIL Open Font License 1.1 (see assets/fonts).

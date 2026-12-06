@@ -62,7 +62,7 @@ Inner page head (all pages): same split as the hero — slate panel 42% with h1 
 **(2) Our translation (editorial design studio for independent magazines; same composition idea, same motion idea, same image type = documentary photography).** For a magazine studio the line is the **issue** itself: a magazine is read page by page, so the rail's pill becomes the **folio** ("p. 01" → "p. 09") and slides down as you read the site like an issue. The documentary photograph is the studio's equivalent of NDC's project in the field: **a flat-plan (rows of small thumbnail spreads) pinned to a pale wall above a steel table with stacked, folded printed signatures and a proof under a loupe**, hands of a designer moving a signature — the moment an issue is being put in order. Because the row fixes split-photo-right / on-solid-panel, NDC's white caption bottom-left becomes the **issue title on a solid slate panel** to the left of the photo, its ghost word ("flat-plan") sits faint at the panel's foot, and the hero foot carries the **logo row** of titles the studio has designed (the "years" of our reel). The photo drifts in parallax on scroll (our scroll-driven stand-in for the reel's stage motion); the pill travels on the rail as the page scrolls.
 
 **(3) KV checklist (all visible in the first screen at 1440×900; #1, #2, #6 also at 390×844)**
-| # | 參考站元素 Reference element | 我們的對應 Our counterpart | 位置 Position | 動態 Motion | 用哪張圖 Image |
+| # |  Reference element |  Our counterpart |  Position |  Motion |  Image |
 |---|---|---|---|---|---|
 | 1 | Full-height documentary photo of a client project (stage 1339×900, r0) | Documentary photo: flat-plan of thumbnail spreads pinned on a pale wall, steel table below with stacked folded signatures, a proof and loupe, a designer's hands moving a signature | right 58% of the content width (x 562→1339), y 0→760, r0, flush to top and to the rail | `sp-parallax` `--sp-par: 8%` (mobile 6%) | img-01 |
 | 2 | White caption h2 bottom-left on the stage (38px, 520) | Issue title on the solid panel #4A5964: eyebrow + h1 "Magazines that still go to print." Fraunces 4.75rem/1.02 300 white + lede + caps link | left 42% (x 0→562), y 0→760; text block bottom-aligned (padding-bottom 72px), like NDC's bottom-left caption | none (no reveal in hero) | — |
@@ -163,7 +163,7 @@ theme-meta `pages`: home, about, news (→ journal), article (→ post), categor
 |---|---|---|---|
 | Ground (page, rail, logo row, boards) | #FCFCFC | ~45% | tok(a) NDC ground #FCFCFC, unchanged |
 | Soft band (H6 strip, light shelves) | #F3F4F2 | ~10% | stage-a paper; NDC ground −3% lightness |
-| Panel (hero/inner heads) | #4A5964 | ~28% first screen, ~8% page | row hex (藍鼠); replaces NDC's photo-only chrome as the row requires a solid panel |
+| Panel (hero/inner heads) | #4A5964 | ~28% first screen, ~8% page | row hex (); replaces NDC's photo-only chrome as the row requires a solid panel |
 | Ink (text, rail line, pill outline) | #1A1A1A | text | tok(a)(f) NDC ink #1A1A1A |
 | Dark band (shelf, letter band) | #262626 | ~10% | tok(a) MagCulture ink band #262626 |
 | Shelf rules on dark | rgba(184,155,152,.45) | lines | tok(a)(d) MagCulture dusty rose rule #B89B98 |
@@ -180,7 +180,7 @@ Contrast: white on #4A5964 ≈ 7.2:1 ✔; #C9101A on #FCFCFC ≈ 5.8:1 ✔; whit
 ## 7. Type (font_direction: serif)
 
 - **Latin display + body:** Fraunces (variable: wght 100–900, opsz 9–144, roman + italic) — NDC sets body in a serif (Source Serif 4, tok(b)) and headings at 520; Fraunces covers both. **Latin labels / nav / caps / pill:** Outfit (variable wght 100–900). Both self-hosted woff2 in `assets/fonts/`, declared in theme.json `settings.typography.fontFamilies` with `fontFace` (editor iframe and front end load the same files); listed in theme-meta `fonts[].files` with license (OFL) + `licenseFile`; family names in readme.txt.
-- **CJK:** headings **Noto Serif TC** (zh-TW subset) / **Noto Serif JP** (ja subset) — 明體, bundled subset woff2 declared in theme.json fontFace (Hokuto/Hada subset workaround; the zh subset script is broken). CJK body uses system fonts (no bundled CJK font in body stacks, no Japanese font in the zh stack). style.css uses `:lang(` rules → copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it.
+- **CJK:** headings **Noto Serif TC** (zh-TW subset) / **Noto Serif JP** (ja subset) — , bundled subset woff2 declared in theme.json fontFace (Hokuto/Hada subset workaround; the zh subset script is broken). CJK body uses system fonts (no bundled CJK font in body stacks, no Japanese font in the zh stack). style.css uses `:lang(` rules → copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it.
 - **Stacks:**
   - heading en/fr/de: `"Fraunces", Georgia, "Times New Roman", serif`
   - body en/fr/de: `"Fraunces", Georgia, "Times New Roman", serif`
