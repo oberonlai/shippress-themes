@@ -41,6 +41,14 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 * assets/images/img-15.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-16.webp: photograph generated for this theme, released under GPL v2 or later.
 
+* assets/images/demo/img-07.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-08.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-09.webp: photograph generated for this theme, released under GPL v2 or later.
+
+== Copyright ==
+
+Norikae Academy, Copyright 2026 ShipPress. Distributed under GPL v2 or later. Fonts are OFL 1.1; photographs were generated for this theme.
+
 == Changelog ==
 
 = 1.0.0 =
