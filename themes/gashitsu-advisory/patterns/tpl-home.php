@@ -18,8 +18,9 @@
 <div class="wp-block-query gs-posts"><!-- wp:post-template -->
 <!-- wp:group {"className":"gs-post-row","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-post-row"><!-- wp:post-date {"className":"gs-post-row__d"} /-->
+<!-- wp:post-terms {"term":"category","className":"gs-chip gs-post-row__c"} /-->
 <!-- wp:post-title {"isLink":true,"level":3,"className":"gs-post-row__t"} /-->
-<!-- wp:post-excerpt {"excerptLength":28,"className":"gs-post-row__x"} /--></div>
+<!-- wp:post-excerpt {"excerptLength":28,"moreText":"Read →","className":"gs-post-row__x"} /--></div>
 <!-- /wp:group -->
 <!-- /wp:post-template -->
 <!-- wp:query-no-results -->

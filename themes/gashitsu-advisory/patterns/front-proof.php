@@ -7,8 +7,8 @@
  * Description: Full-bleed ink band with a parallax wide photograph, a white boxed pull line and three figures.
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"gs-band" id="proof","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull gs-band"><!-- wp:group {"className":"gs-inner","layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"gs-band","anchor":"proof","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull gs-band" id="proof"><!-- wp:group {"className":"gs-inner","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-inner"><!-- wp:group {"className":"gs-bar","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->

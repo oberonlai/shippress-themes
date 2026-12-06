@@ -7,8 +7,8 @@
  * Description: The single way in: fee hints and a full-width black call-to-action bar.
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"gs-request" id="request","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull gs-request"><!-- wp:group {"className":"gs-request__in","layout":{"type":"default"}} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"gs-request","anchor":"request","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull gs-request" id="request"><!-- wp:group {"className":"gs-request__in","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-request__in"><!-- wp:heading {"level":2,"className":"gs-request__h"} -->
 <h2 class="wp-block-heading gs-request__h">Request a walkthrough.</h2>
 <!-- /wp:heading -->

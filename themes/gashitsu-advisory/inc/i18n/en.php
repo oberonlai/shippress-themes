@@ -8,6 +8,7 @@ return array(
 	'lang_ja'               => 'Japanese',
 	'lang_zh-TW'            => 'Chinese (TW)',
 	'contact_email'         => 'Write to Gashitsu Advisory',
+	'request_email'         => 'Write to request a walkthrough',
 	'forms_email'           => 'Email address',
 	'forms_subscribe'       => 'Request The Rotation Note',
 	'forms_mail_notice'     => 'This opens your email app to send the request. You are not subscribed until we reply.',
