@@ -35,6 +35,11 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 * assets/images/img-09.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-10.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-11.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-13.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-14.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-15.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-16.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-07.webp: copy of the photograph above, used as a sample-post featured image.
 * assets/images/demo/img-08.webp: copy of the photograph above, used as a sample-post featured image.
 * assets/images/demo/img-10.webp: copy of the photograph above, used as a sample-post featured image.
