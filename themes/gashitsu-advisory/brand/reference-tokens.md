@@ -11,7 +11,7 @@ Secondary reference: https://tokyoatlas.jp/ (international art exhibition site; 
 | accent | #CC0022 | ~2 % | logo, bullet dots, arrows, news chip, back-to-top disc |
 | pale panel | #F2EACD (cream ellipse) | ~2 % | one ellipse behind the three circles |
 | news chip | #FF9595 | <1 % | pill |
-Our mapping: ground #FBFBF8, ink #161912, moss #5C6754 replaces the crimson accent (dots, arrows, chips, one filled CTA), pale moss #E3E7DC replaces the cream ellipse and band; one dark moss-ink band `#20251D`. First-screen saturated share: reference ~2 % (photo is desaturated, only logo red); ours target <= 8 %, limit min(30 %, reference).
+Our mapping: ground #FBFBF8, ink #0C0E0A, moss #5C6754 replaces the crimson accent (dots, arrows, chips, one filled CTA), pale moss #E3E7DC replaces the cream ellipse and band; one dark moss-ink band `#20251D`. First-screen saturated share: reference ~2 % (photo is desaturated, only logo red); ours target <= 8 %, limit min(30 %, reference).
 
 ## (b) Type
 - Display JP serif: Noto Serif JP 600 (hero 90 px / lh 99 px / ls -6.3 px = -0.07em; section word 115.2 px lh 132 px 600; h3 46.08 px 700 lh 64.5; row titles 34 px 700 ls 1.36).
