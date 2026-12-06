@@ -41,7 +41,7 @@
 <!-- wp:group {"className":"ea-chapters sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chapters sp-stagger"><!-- wp:group {"className":"ea-chap sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chap sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-chap__tick"} -->
-<p class="ea-chap__tick">T+00</p>
+<p class="ea-chap__tick"><?php echo wp_kses_post( enshu_academy_t( 'k9ba9ed78' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-chap__time"} -->
@@ -59,7 +59,7 @@
 
 <!-- wp:group {"className":"ea-chap sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chap sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-chap__tick"} -->
-<p class="ea-chap__tick">T+20</p>
+<p class="ea-chap__tick"><?php echo wp_kses_post( enshu_academy_t( 'k3f9b8b48' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-chap__time"} -->
@@ -77,7 +77,7 @@
 
 <!-- wp:group {"className":"ea-chap sp-reveal sp-reveal--up is-on","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chap sp-reveal sp-reveal--up is-on"><!-- wp:paragraph {"className":"ea-chap__tick"} -->
-<p class="ea-chap__tick">T+45</p>
+<p class="ea-chap__tick"><?php echo wp_kses_post( enshu_academy_t( 'k63aeceae' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-chap__time"} -->
@@ -95,7 +95,7 @@
 
 <!-- wp:group {"className":"ea-chap sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chap sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-chap__tick"} -->
-<p class="ea-chap__tick">T+90</p>
+<p class="ea-chap__tick"><?php echo wp_kses_post( enshu_academy_t( 'k4225347a' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-chap__time"} -->
@@ -113,7 +113,7 @@
 
 <!-- wp:group {"className":"ea-chap sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chap sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-chap__tick"} -->
-<p class="ea-chap__tick">T+180</p>
+<p class="ea-chap__tick"><?php echo wp_kses_post( enshu_academy_t( 'ka8e11abc' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-chap__time"} -->
@@ -131,7 +131,7 @@
 
 <!-- wp:group {"className":"ea-chap sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-chap sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-chap__tick"} -->
-<p class="ea-chap__tick">T+240</p>
+<p class="ea-chap__tick"><?php echo wp_kses_post( enshu_academy_t( 'k216bf916' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-chap__time"} -->

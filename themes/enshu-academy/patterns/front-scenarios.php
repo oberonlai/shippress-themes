@@ -34,7 +34,7 @@
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"ea-code"} -->
-<p class="ea-code">S1</p>
+<p class="ea-code"><?php echo wp_kses_post( enshu_academy_t( 'k67f6274e' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"className":"ea-tile__title"} -->
@@ -48,7 +48,7 @@
 
 <!-- wp:group {"className":"ea-tile ea-tile--text sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-tile ea-tile--text sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-code"} -->
-<p class="ea-code">S3</p>
+<p class="ea-code"><?php echo wp_kses_post( enshu_academy_t( 'ke2ab7c65' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"className":"ea-tile__title"} -->
@@ -72,7 +72,7 @@
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"ea-code"} -->
-<p class="ea-code">S2</p>
+<p class="ea-code"><?php echo wp_kses_post( enshu_academy_t( 'kb9eeaf6a' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"className":"ea-tile__title"} -->
@@ -86,7 +86,7 @@
 
 <!-- wp:group {"className":"ea-tile ea-tile--text sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-tile ea-tile--text sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ea-code"} -->
-<p class="ea-code">S4</p>
+<p class="ea-code"><?php echo wp_kses_post( enshu_academy_t( 'kd59a89ab' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"className":"ea-tile__title"} -->
@@ -110,7 +110,7 @@
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"ea-code"} -->
-<p class="ea-code">S5</p>
+<p class="ea-code"><?php echo wp_kses_post( enshu_academy_t( 'k79e6fb8f' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"className":"ea-tile__title"} -->
@@ -128,7 +128,7 @@
 <!-- /wp:image -->
 
 <!-- wp:paragraph {"className":"ea-code"} -->
-<p class="ea-code">S6</p>
+<p class="ea-code"><?php echo wp_kses_post( enshu_academy_t( 'ka1d6f480' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:heading {"level":3,"className":"ea-tile__title"} -->

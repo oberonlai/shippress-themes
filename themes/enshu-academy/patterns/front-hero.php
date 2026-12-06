@@ -52,17 +52,17 @@
 <!-- wp:group {"className":"ea-ticks","layout":{"type":"default"}} -->
 <div class="wp-block-group ea-ticks"><!-- wp:list {"ordered":true,"className":"ea-ticks__list"} -->
 <ol class="wp-block-list ea-ticks__list"><!-- wp:list-item -->
-<li><span>T+00</span></li>
+<li><span><?php echo wp_kses_post( enshu_academy_t( 'k9ba9ed78' ) ); ?></span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><span>T+20</span></li>
+<li><span><?php echo wp_kses_post( enshu_academy_t( 'k3f9b8b48' ) ); ?></span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><span>T+45</span></li>
+<li><span><?php echo wp_kses_post( enshu_academy_t( 'k63aeceae' ) ); ?></span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><span>T+90</span></li>
+<li><span><?php echo wp_kses_post( enshu_academy_t( 'k4225347a' ) ); ?></span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><span>T+180</span></li>
+<li><span><?php echo wp_kses_post( enshu_academy_t( 'ka8e11abc' ) ); ?></span></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><span>T+240</span></li>
+<li><span><?php echo wp_kses_post( enshu_academy_t( 'k216bf916' ) ); ?></span></li>
 <!-- /wp:list-item --></ol>
 <!-- /wp:list --></div>
 <!-- /wp:group -->

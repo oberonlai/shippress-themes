@@ -42,7 +42,7 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"ea-body"} -->
-<p class="ea-body"><?php echo esc_html( enshu_academy_t( 'f_phone' ) ); ?><br><a href="mailto:hello@enshu-academy.example">hello@enshu-academy.example</a></p>
+<p class="ea-body"><?php echo esc_html( enshu_academy_t( 'f_phone' ) ); ?><br><a href="mailto:hello@enshu-academy.example"><?php echo wp_kses_post( enshu_academy_t( 'kf152c38a' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

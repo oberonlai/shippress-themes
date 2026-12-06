@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_img01' => 'A long dark ops table in a darkened room: open laptops glowing cool, a printed incident checklist and index cards in the middle, a small warm desk lamp and four silhouettes leaning in at the far end.',
 	'alt_img02' => 'A pen ticking a box on a printed checklist under lamp light.',
@@ -54,6 +54,7 @@ return array(
 	'contact_email' => 'Write to us',
 	'ct_a' => 'The Drill Room, 3rd floor, 41 Ledger Lane, Harbourgate.<br>Office hours: Monday to Friday, 09:00–17:30.',
 	'ct_h' => 'Talk to us',
+	'date_fmt' => 'j F Y',
 	'dd_link' => 'The full day, hour by hour →',
 	'dd_p1' => 'Doors open at 08:30 and the clock starts at 09:30. Until then you get a coffee, a seat at one of two tables of six, and a role card: incident lead, engineering, fraud operations, communications, compliance, or the executive who has to say yes. Nobody gets a slide deck. You bring your plan on paper, and we read nothing out of it to you.',
 	'dd_p2' => 'At T+00 the first inject lands: a short card read aloud by the lead facilitator, then a second one twenty minutes later. Each card changes what you know. You decide, write the decision in the log, and the clock moves on whether you are ready or not.',
@@ -128,6 +129,19 @@ return array(
 	'jn_sub' => 'Notes from the drill room.',
 	'jn_word' => 'Journal',
 	'journal_h' => 'Notes from the drill room',
+	'k216bf916' => 'T+240',
+	'k3f9b8b48' => 'T+20',
+	'k4225347a' => 'T+90',
+	'k63aeceae' => 'T+45',
+	'k67f6274e' => 'S1',
+	'k79e6fb8f' => 'S5',
+	'k9ba9ed78' => 'T+00',
+	'ka1d6f480' => 'S6',
+	'ka8e11abc' => 'T+180',
+	'kb9eeaf6a' => 'S2',
+	'kd59a89ab' => 'S4',
+	'ke2ab7c65' => 'S3',
+	'kf152c38a' => 'hello@enshu-academy.example',
 	'later' => 'Later',
 	'lede' => 'A one-day incident-response tabletop for fintech teams who have a plan and have never run it out loud.',
 	'lede2' => 'Open cohorts on Thursdays in Harbourgate. Private tabletops at your office.',
