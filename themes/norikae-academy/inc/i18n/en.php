@@ -1,7 +1,7 @@
 <?php
 /** en strings of the theme's patterns (semantic keys for forms and language names). */
 return array(
-	'contact_email'        => 'Email us to hold a seat',
+	'contact_email'        => 'Email us your question',
 	'date_fmt'             => 'j F Y',
 	'endonym'              => 'English',
 	'enrol_email'          => 'Email us to hold a seat',
