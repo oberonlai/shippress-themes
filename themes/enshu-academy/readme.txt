@@ -37,8 +37,19 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/img-03.webp (home hero inset: a woman lit by a laptop); GPL-2.0-or-later / CC0
 - assets/images/img-04.webp (home booking bar: the Drill Room before nine); GPL-2.0-or-later / CC0
 - assets/images/img-05.webp (home film stage: a facilitator reading an inject card); GPL-2.0-or-later / CC0
-- assets/images/img-06.webp to img-09.webp (home scenario tiles); GPL-2.0-or-later / CC0
-- assets/images/img-10.webp (home ghost statement band: the empty Drill Room at dusk); GPL-2.0-or-later / CC0
-- assets/images/img-11.webp to img-14.webp (home facilitator squares); GPL-2.0-or-later / CC0
+- assets/images/img-06.webp (home scenario S1: a phone with an alert glow); GPL-2.0-or-later / CC0
+- assets/images/img-07.webp (home scenario S2: ledger sheets and a highlighter); GPL-2.0-or-later / CC0
+- assets/images/img-08.webp (home scenario S5: a dark back office); GPL-2.0-or-later / CC0
+- assets/images/img-09.webp (home scenario S6: a whiteboard of arrows); GPL-2.0-or-later / CC0
+- assets/images/img-10.webp (home ghost statement band: the Drill Room at dusk); GPL-2.0-or-later / CC0
+- assets/images/img-11.webp (home facilitator: Maren Voss); GPL-2.0-or-later / CC0
+- assets/images/img-12.webp (home facilitator: Kofi Asante); GPL-2.0-or-later / CC0
+- assets/images/img-13.webp (home facilitator: Priya Raman); GPL-2.0-or-later / CC0
+- assets/images/img-14.webp (home facilitator: Hana Kowalczyk); GPL-2.0-or-later / CC0
 - assets/images/img-15.webp (home cohorts: a hot wash at a glass wall); GPL-2.0-or-later / CC0
 - assets/images/img-16.webp (home private tabletop: a team drilling in its own office); GPL-2.0-or-later / CC0
+- assets/images/img-17.webp (after-action notes pack (inner pages)); GPL-2.0-or-later / CC0
+
+== Copyright ==
+
+Enshu Academy theme, Copyright 2026 ShipPress. Distributed under GPL-2.0-or-later. Photographs: AI-generated, GPL-2.0-or-later / CC0. Fonts: SIL Open Font License 1.1 (see assets/fonts/).
