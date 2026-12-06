@@ -12,35 +12,35 @@
 <div class="wp-block-group gs-ph__col"><!-- wp:group {"className":"gs-ph__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-ph__stage"><!-- wp:group {"className":"gs-ph__frame sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-ph__frame sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-11.webp' ); ?>" alt="A long pale table with condition reports, a laptop, a catalogue binder and crates by tall windows"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-11.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a3c304014' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-sat gs-ph__sat"} -->
-<figure class="wp-block-image size-full gs-sat gs-ph__sat"><img src="<?php echo gashitsu_advisory_img( 'img-10.webp' ); ?>" alt="A hand pinning a small blank label card on a wall beside a frame"/></figure>
+<figure class="wp-block-image size-full gs-sat gs-ph__sat"><img src="<?php echo gashitsu_advisory_img( 'img-10.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'aad01816d' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:heading {"level":1,"className":"gs-ph__h1"} -->
-<h1 class="wp-block-heading gs-ph__h1">Contact</h1>
+<h1 class="wp-block-heading gs-ph__h1"><?php echo wp_kses_post( gashitsu_advisory_t( 'kbbaff128' ) ); ?></h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-ph__lede"} -->
-<p class="gs-ph__lede">The office is on the 3rd floor of The Ropeworks, 9 Linden Wharf, Westerby. Write to hello@gashitsu-advisory.example for general mail, or call +00 20 7946 0731 on a weekday.</p>
+<p class="gs-ph__lede"><?php echo wp_kses_post( gashitsu_advisory_t( 'k2f1102c4' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-pinfo","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pinfo"><!-- wp:paragraph {"className":"gs-ib__place"} -->
-<p class="gs-ib__place">Gashitsu Advisory</p>
+<p class="gs-ib__place"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka2cbb5c3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-chip"} -->
-<p class="gs-chip">Contact</p>
+<p class="gs-chip"><?php echo wp_kses_post( gashitsu_advisory_t( 'kbbaff128' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-ph__sum"} -->
-<p class="gs-ph__sum">Tram 2 to Linden Wharf · Mon–Fri 09:00–17:30</p>
+<p class="gs-ph__sum"><?php echo wp_kses_post( gashitsu_advisory_t( 'k49366db0' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/newsletter/">Newsletter <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/newsletter/"><?php echo wp_kses_post( gashitsu_advisory_t( 'kffb7e666' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -52,18 +52,18 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Contact <em>(find us)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'kbbaff128' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'k435c9538' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">Address and how to get here</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'k8cf91ec8' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-split","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-split"><!-- wp:group {"className":"gs-split__a","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-split__a"><!-- wp:paragraph -->
-<p>You will find us on the 3rd floor, The Ropeworks, 9 Linden Wharf, Westerby. There is no map on this page. The direction is simple: tram 2 to Linden Wharf, then four minutes on foot. The building is a working office, not a gallery with a public floor. If you are coming to talk about a collection, write first so someone is at the long table. Hours are Monday to Friday, 09:00 to 17:30.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'kc52bbfb3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We are closed on weekends and public holidays. Between 10:00 and 15:00 two people are often out on site, so a morning note is the surest way to find the person you need. At 09:00 the team is in the office with the week's condition reports. At 17:00 the rotation crates are being checked. Those two ends of the day are the easiest hours to catch more than one of us.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'ka1280e7a' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -71,34 +71,34 @@
 <div class="wp-block-group gs-split__b"><!-- wp:group {"className":"gs-times gs-facts","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-times gs-facts"><!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Address</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'kdd7bf230' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>3rd floor, The Ropeworks<br>9 Linden Wharf, Westerby</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'ke98b1129' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Directions</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k987b3c77' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Tram 2 to Linden Wharf,<br>4 minutes on foot</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k715e9fb2' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Hours</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k6a7e7316' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Mon–Fri 09:00–17:30<br>Closed weekends and public holidays</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'ka65e49bb' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Phone</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'kbcc254b5' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
 <p>+00 20 7946 0731</p>
@@ -107,10 +107,10 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Email</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'kce8ae9da' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p><a href="mailto:hello@gashitsu-advisory.example">hello@gashitsu-advisory.example</a><br><a href="mailto:walkthroughs@gashitsu-advisory.example">walkthroughs@gashitsu-advisory.example</a></p>
+<p><a href="mailto:hello@gashitsu-advisory.example"><?php echo wp_kses_post( gashitsu_advisory_t( 'kbc35439f' ) ); ?></a><br><a href="mailto:walkthroughs@gashitsu-advisory.example"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf94ea260' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -130,10 +130,10 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Write <em>(form or email)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'k1129c0e4' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'kef73b27f' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">Phone, email, and the form</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka1fc562e' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-formgrid","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-formgrid"><!-- wp:group {"className":"gs-formgrid__f","layout":{"type":"default"}} -->
@@ -151,10 +151,10 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-formgrid__o","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-formgrid__o"><!-- wp:paragraph -->
-<p>Call +00 20 7946 0731 during office hours. For general correspondence use hello@gashitsu-advisory.example. For a walkthrough request use walkthroughs@gashitsu-advisory.example, which is also the address behind the request page. The form on this page is for a message to the office. If it cannot be delivered from the site, use the button that opens your email app to hello@gashitsu-advisory.example. You are writing to us.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'ke30e167e' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>You are not subscribed to anything by sending that message. Say who you are, the organisation, and whether the note is about an existing collection or a first conversation. Grace Osei handles requests and replies within two working days. A question about fees can be answered from the published list: the first walkthrough is free, and the audit up to 150 works is €3,800, excluding VAT. Other lines are on the fees page.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k45429a4b' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -170,17 +170,17 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Not sure? <em>(what to write)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'k5479f24d' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'k8138601a' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">What to write if you are unsure</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'k6dbbc2a9' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-cols2","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-cols2"><!-- wp:paragraph -->
-<p>If you are an office manager, a workplace or facilities lead, or a partner in a firm that already owns the art, you are the person we expect to hear from. You do not need a collection policy before you write. You need a building and works that already share it. Tell us the address of that building, about how many works you think are in it, and which floors matter.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'ke2332fe3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>If some pieces have been in store since a move, say so. We would rather hear an uncertain count than a polished brief. We will not ask you to buy from our stock, because we do not hold stock, and we will not take a commission from a gallery. The next step after a useful note is usually the free walkthrough, about two hours, with a written note inside a week.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k4896a5da' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

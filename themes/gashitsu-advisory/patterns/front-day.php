@@ -11,22 +11,22 @@
 <section class="wp-block-group alignfull gs-day"><!-- wp:group {"className":"gs-day__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-day__grid"><!-- wp:group {"className":"gs-day__photo","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-day__photo"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-curtain sp-reveal sp-reveal--wipe"} -->
-<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-09.webp' ); ?>" alt="A person with coffee pausing in a corridor before a mid-size abstract canvas"/></figure>
+<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-09.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'acd385877' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-sat gs-sat--3"} -->
-<figure class="wp-block-image size-full gs-sat gs-sat--3"><img src="<?php echo gashitsu_advisory_img( 'img-10.webp' ); ?>" alt="A hand pinning a blank label card on the wall beside a frame"/></figure>
+<figure class="wp-block-image size-full gs-sat gs-sat--3"><img src="<?php echo gashitsu_advisory_img( 'img-10.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a9027c144' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-day__text","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-day__text"><!-- wp:paragraph {"className":"gs-eyebrow gs-eyebrow--dot"} -->
-<p class="gs-eyebrow gs-eyebrow--dot"><span class="gs-dot"></span>A day with the collection</p>
+<p class="gs-eyebrow gs-eyebrow--dot"><span class="gs-dot"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'k448d2877' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-day__h"} -->
-<h2 class="wp-block-heading gs-day__h">What changes is the walk to the meeting room.</h2>
+<h2 class="wp-block-heading gs-day__h"><?php echo wp_kses_post( gashitsu_advisory_t( 'k06a4769d' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph -->
-<p>A placed work is part of a day: the corridor to a meeting, the wall behind a video call, the canvas the night shift sees at handover. We plan for those moments, write a short label for every work, and come back twice a year to check, clean and move what has gone invisible.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k4c4b0ebf' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-times","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-times"><!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
@@ -34,7 +34,7 @@
 <p class="gs-time__t">08:30</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-time__d"} -->
-<p class="gs-time__d">the night shift hands over in front of the same canvas</p>
+<p class="gs-time__d"><?php echo wp_kses_post( gashitsu_advisory_t( 'kba49c445' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -43,7 +43,7 @@
 <p class="gs-time__t">12:30</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-time__d"} -->
-<p class="gs-time__d">someone reads the label card for the first time</p>
+<p class="gs-time__d"><?php echo wp_kses_post( gashitsu_advisory_t( 'kd371434c' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -52,7 +52,7 @@
 <p class="gs-time__t">17:00</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-time__d"} -->
-<p class="gs-time__d">a rotation crate waits by the lift for Thursday</p>
+<p class="gs-time__d"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka7275861' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

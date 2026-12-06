@@ -12,35 +12,35 @@
 <div class="wp-block-group gs-ph__col"><!-- wp:group {"className":"gs-ph__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-ph__stage"><!-- wp:group {"className":"gs-ph__frame sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-ph__frame sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-17.webp' ); ?>" alt="An installation lead on a step ladder measuring a wall with a laser level"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-17.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'ad62ce816' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-sat gs-ph__sat"} -->
-<figure class="wp-block-image size-full gs-sat gs-ph__sat"><img src="<?php echo gashitsu_advisory_img( 'img-10.webp' ); ?>" alt="A hand pinning a small blank label card on a wall beside a frame"/></figure>
+<figure class="wp-block-image size-full gs-sat gs-ph__sat"><img src="<?php echo gashitsu_advisory_img( 'img-10.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'aad01816d' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:heading {"level":1,"className":"gs-ph__h1"} -->
-<h1 class="wp-block-heading gs-ph__h1">The Rotation Note</h1>
+<h1 class="wp-block-heading gs-ph__h1"><?php echo wp_kses_post( gashitsu_advisory_t( 'kacceb97c' ) ); ?></h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-ph__lede"} -->
-<p class="gs-ph__lede">The Rotation Note is a monthly letter from Gashitsu Advisory. It goes out on the first Monday of the month at 08:00, and each issue holds one work, one room and one rotation.</p>
+<p class="gs-ph__lede"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka4ed4259' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-pinfo","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pinfo"><!-- wp:paragraph {"className":"gs-ib__place"} -->
-<p class="gs-ib__place">Gashitsu Advisory</p>
+<p class="gs-ib__place"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka2cbb5c3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-chip"} -->
-<p class="gs-chip">Newsletter</p>
+<p class="gs-chip"><?php echo wp_kses_post( gashitsu_advisory_t( 'kffb7e666' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-ph__sum"} -->
-<p class="gs-ph__sum">Monthly · first Monday · 08:00</p>
+<p class="gs-ph__sum"><?php echo wp_kses_post( gashitsu_advisory_t( 'kd06736af' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/journal/">Journal <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/journal/"><?php echo wp_kses_post( gashitsu_advisory_t( 'k6b2b5614' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -52,17 +52,17 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Newsletter <em>(one work, one room, one rotation)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'kffb7e666' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'kbdf0f463' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">What the note contains</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'k25427c9e' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-cols2","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-cols2"><!-- wp:paragraph -->
-<p>Each issue is three things and no more: one work, one room, and one rotation. The work is a piece already in a collection under care. The room is the place it meets people during a working day. The rotation is the move, if there was one, or the reason it stayed. We do not use the note to announce stock, because we do not sell work from our own stock.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k0614add5' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>We do not attach a gallery offer. The letter is how a facilities lead who cannot attend a walkthrough still sees what a placed collection looks like a month later. It is sent monthly, on the first Monday, at 08:00. The address that receives subscription requests is walkthroughs@gashitsu-advisory.example. Sending a request opens your email app. You are not subscribed until we reply.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k4536a622' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -76,36 +76,36 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Back issues <em>(three listed)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf7ab8f9a' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'k87786de6' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">Past issues</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'k0a903c6e' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-times gs-past","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-times gs-past"><!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Issue 3</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4312da6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Forty-one works came out of the basement</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'kf9d5e883' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Issue 2</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'kbdeed6a7' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>The night shift asked for the blue one back</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k2cfd5e75' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-time","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-time"><!-- wp:paragraph {"className":"gs-time__t"} -->
-<p class="gs-time__t">Issue 1</p>
+<p class="gs-time__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k3b009932' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>Seven years, fourteen rotations</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k0f0fa668' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -113,10 +113,10 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-cols2","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-cols2"><!-- wp:paragraph -->
-<p>Three earlier issues stay listed so you can see the shape before you ask for the next one. The titles are Forty-one works came out of the basement, The night shift asked for the blue one back, and Seven years, fourteen rotations. They draw on Halden &amp; Weir, on Northline Water, and on Fenmoor Engineering. They do not add a new count or a new client.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'ke3847dee' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>An issue is short because the subject is one work in one room. If you want the longer record, the journal carries separate notes, including why a label is written for every work and what a condition report actually says. The Rotation Note will not repeat those essays. It will keep to the three-part form. Back issues are not a second catalogue, and they are not a price list. Fees stay on the fees page.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k43619978' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -130,10 +130,10 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Ask for it <em>(by email, not yet subscribed)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'k509330ba' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'kea6fe74a' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">How to ask for it</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'k35585b3a' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-formgrid","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-formgrid"><!-- wp:group {"className":"gs-formgrid__f","layout":{"type":"default"}} -->
@@ -151,10 +151,10 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-formgrid__o","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-formgrid__o"><!-- wp:paragraph -->
-<p>Use the form on this page. The field we need is your email. The button sends a subscription request through your own mail app to walkthroughs@gashitsu-advisory.example. The notice beside it is the whole legal tone we use: this opens your email app to send the request, and you are not subscribed until we reply. There is no form in the footer and none on the home page. This is the only place to ask.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k179ff2bb' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph -->
-<p>If you already correspond with Grace Osei about a walkthrough, you can say so in the same mailbox. The note itself is not a booking. Open walkthrough dates still need a separate request. Office hours for a reply are Monday to Friday, 09:00 to 17:30. We are closed on weekends and public holidays. The first Monday mailing time stays 08:00 even when that Monday is a quiet one in the studio.</p>
+<p><?php echo wp_kses_post( gashitsu_advisory_t( 'k673db111' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

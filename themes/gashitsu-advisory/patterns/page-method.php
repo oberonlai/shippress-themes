@@ -12,35 +12,35 @@
 <div class="wp-block-group gs-ph__col"><!-- wp:group {"className":"gs-ph__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-ph__stage"><!-- wp:group {"className":"gs-ph__frame sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-ph__frame sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-13.webp' ); ?>" alt="A registrar photographing a canvas on an easel with a grey card and tape measure"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-13.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a5ddc10fc' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-sat gs-ph__sat"} -->
-<figure class="wp-block-image size-full gs-sat gs-ph__sat"><img src="<?php echo gashitsu_advisory_img( 'img-02.webp' ); ?>" alt="Condition report, pencil, tape measure and glasses on a desk"/></figure>
+<figure class="wp-block-image size-full gs-sat gs-ph__sat"><img src="<?php echo gashitsu_advisory_img( 'img-02.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a59838244' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:heading {"level":1,"className":"gs-ph__h1"} -->
-<h1 class="wp-block-heading gs-ph__h1">Method</h1>
+<h1 class="wp-block-heading gs-ph__h1"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4c3880bb' ) ); ?></h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-ph__lede"} -->
-<p class="gs-ph__lede">The method runs in four steps: a free walkthrough, a collection audit, a placement plan, and installation followed by care. Each step has a duration, a named lead, and a document or a visit you can point to when it is finished.</p>
+<p class="gs-ph__lede"><?php echo wp_kses_post( gashitsu_advisory_t( 'k6fcc666d' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-pinfo","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pinfo"><!-- wp:paragraph {"className":"gs-ib__place"} -->
-<p class="gs-ib__place">Gashitsu Advisory</p>
+<p class="gs-ib__place"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka2cbb5c3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-chip"} -->
-<p class="gs-chip">Method</p>
+<p class="gs-chip"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4c3880bb' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-ph__sum"} -->
-<p class="gs-ph__sum">Four steps, each with a lead and a document</p>
+<p class="gs-ph__sum"><?php echo wp_kses_post( gashitsu_advisory_t( 'k08c3983f' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/collections/">Collections <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/collections/"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka9fc9193' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -52,37 +52,37 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Method <em>(four steps)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4c3880bb' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'kd5edffec' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-rows","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-rows"><!-- wp:group {"className":"gs-row gs-row--step","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row gs-row--step"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span>Step 01</p>
+<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'kc8d606ea' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Duration</strong><br>About 2 hours</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'ke02d2ae0' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'k00c62f2d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Led by</strong><br>Hana Park with your facilities lead</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k9bcdd847' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'k7c07c068' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>You receive</strong><br>A written note within a week · free</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k13863d91' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'k6f104150' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:heading {"level":2,"className":"gs-boxed__l gs-boxed__l--step"} -->
-<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step">01 Walkthrough</h2>
+<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step"><?php echo wp_kses_post( gashitsu_advisory_t( 'ke04b4672' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">The walkthrough takes about two hours and it is free. Hana Park walks the building with the person who looks after it, usually the facilities lead. We are there to see rooms in use: which corridors carry the morning, which meeting rooms hold clients, which walls have gone blank since the last fit-out. You do not need a budget figure to book it.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k9e1bfb09' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">Grace Osei answers a request within two working days and agrees a Tuesday or a Thursday, at 10:00 or at 15:00, or one of the dated open walkthroughs. Within one week of the walk you receive a written note. The note says what we saw and what a next step would be. It is not a quotation dressed as a visit. The first walkthrough of a building stays free even when later steps are declined.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k20d497ee' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-curtain gs-step__img sp-reveal sp-reveal--wipe"} -->
-<figure class="wp-block-image size-full gs-curtain gs-step__img sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-09.webp' ); ?>" alt="A person pausing in a sunlit corridor before an abstract canvas, coffee in hand"/></figure>
+<figure class="wp-block-image size-full gs-curtain gs-step__img sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-09.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a80507b77' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
@@ -91,28 +91,28 @@
 <!-- wp:group {"className":"gs-row gs-row--step","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row gs-row--step"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span>Step 02</p>
+<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'k6f9f0176' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Duration</strong><br>2–4 weeks</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'ke02d2ae0' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'kbb45b472' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Led by</strong><br>Daniel Mensah and Clara Weiss</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k9bcdd847' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'kba5c832e' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>You receive</strong><br>The catalogue · €3,800 up to 150 works</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k13863d91' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'k49d97e78' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:heading {"level":2,"className":"gs-boxed__l gs-boxed__l--step"} -->
-<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step">02 Collection audit</h2>
+<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step"><?php echo wp_kses_post( gashitsu_advisory_t( 'kd6cfd952' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">The collection audit takes two to four weeks. Every work is counted, photographed, measured and condition-checked, and the catalogue is delivered at the end. Daniel Mensah leads the audits. Clara Weiss holds the catalogue, the condition record and the insurance records. Up to 150 works is €3,800, excluding VAT, as a one-off. Each further 50 works is €900.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k7dfdc187' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">Payment is 50 percent when the audit starts and 50 percent when the catalogue is delivered. What you receive is the catalogue: locations, photographs, measurements and condition. What you do not receive is framing, transport beyond 50 kilometres, or insurance. The audit is the step that turns a memory of the move, or a stack of wrapped canvases, into a list the placement plan can use. No plan is written against a collection we have not counted.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf4abb38c' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -121,31 +121,31 @@
 <!-- wp:group {"className":"gs-row gs-row--step","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row gs-row--step"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span>Step 03</p>
+<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'kfa213deb' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Duration</strong><br>3 weeks</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'ke02d2ae0' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'ka415dae9' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Led by</strong><br>Hana Park</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k9bcdd847' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'k9d6f4db5' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>You receive</strong><br>The plan and the labels · €1,600 per floor</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k13863d91' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'kf218f340' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:heading {"level":2,"className":"gs-boxed__l gs-boxed__l--step"} -->
-<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step">03 Placement plan</h2>
+<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step"><?php echo wp_kses_post( gashitsu_advisory_t( 'k64076a71' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">The placement plan takes three weeks. It is written floor by floor and room by room, and it includes the label texts. The fee is €1,600 per floor, excluding VAT. Hana Park leads the plans. A label is short enough to read while someone waits for a meeting. It names the work in plain language and says why it is in that room. You receive the plan and the labels together.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'ka5879edf' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">Installation is the next step, not part of this fee. We plan for the corridor to a meeting, the wall behind a video call, and the canvas a night shift sees at handover. Quiet, low-contrast work belongs in some of those rooms. A large canvas belongs in others. The plan says which, and it says what stays in store only if there is a dated reason.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'kad9d37a9' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-curtain gs-step__img sp-reveal sp-reveal--wipe"} -->
-<figure class="wp-block-image size-full gs-curtain gs-step__img sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-16.webp' ); ?>" alt="A conservator’s hands cleaning the edge of a frame with a soft brush"/></figure>
+<figure class="wp-block-image size-full gs-curtain gs-step__img sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-16.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'ae91e5c64' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
@@ -154,28 +154,28 @@
 <!-- wp:group {"className":"gs-row gs-row--step","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row gs-row--step"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span>Step 04</p>
+<p class="gs-label"><span class="gs-dot" aria-hidden="true"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'k51725e51' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Duration</strong><br>1–3 install days per floor</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'ke02d2ae0' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'ka8f08dac' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>Led by</strong><br>Tomás Lindgren and Samir Haddad</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k9bcdd847' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'k875d59a9' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-fact"} -->
-<p class="gs-fact"><strong>You receive</strong><br>Install days, two care visits, the report and the rotation</p>
+<p class="gs-fact"><strong><?php echo wp_kses_post( gashitsu_advisory_t( 'k13863d91' ) ); ?></strong><br><?php echo wp_kses_post( gashitsu_advisory_t( 'kcabfe2b2' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:heading {"level":2,"className":"gs-boxed__l gs-boxed__l--step"} -->
-<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step">04 Installation and care</h2>
+<h2 class="wp-block-heading gs-boxed__l gs-boxed__l--step"><?php echo wp_kses_post( gashitsu_advisory_t( 'k2df449bd' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">Installation takes one to three days per floor. The day rate is €1,250, excluding VAT, for two handlers, tools and fixings. Tomás Lindgren leads installation. After the hang, care is two visits a year and one rotation, spring and autumn. The care year starts from €6,400, excluding VAT, including the condition report, invoiced yearly in advance. Samir Haddad leads the care visits.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k0a3ef31d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">You receive the install days you book, then the two visits, the report and the rotation. Framing, transport beyond 50 kilometres and insurance are not in these fees. On a rotation day a padded crate waits by the lift, the work is checked, and the label moves with it. The method ends when the work is back in a room, not when the crate is shut. We come back because rooms change and works go invisible.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'kfdf9db77' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -190,16 +190,16 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"gs-rot","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull gs-rot"><!-- wp:group {"className":"gs-rot__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-rot__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-14.webp' ); ?>" alt="A padded crate on a trolley by a lift door with a framed work half inside"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo gashitsu_advisory_img( 'img-14.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a92ef9c35' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-inner gs-rot__cap","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-inner gs-rot__cap"><!-- wp:paragraph {"className":"gs-eyebrow gs-eyebrow--dot"} -->
-<p class="gs-eyebrow gs-eyebrow--dot">Rotation day</p>
+<p class="gs-eyebrow gs-eyebrow--dot"><?php echo wp_kses_post( gashitsu_advisory_t( 'k8ee98f06' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-rot__p"} -->
-<p class="gs-rot__p">A padded crate waits by the lift, the work is checked, and the label moves with it. The method ends when the work is back in a room, not when the crate is shut.</p>
+<p class="gs-rot__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k3e2f5947' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -208,10 +208,10 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"gs-pcta","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull gs-pcta"><!-- wp:group {"className":"gs-pcta__in","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pcta__in"><!-- wp:paragraph {"className":"gs-pcta__p"} -->
-<p class="gs-pcta__p">The first walkthrough of your building is free.</p>
+<p class="gs-pcta__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k012d3eb7' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-cta gs-cta--full"} -->
-<p class="gs-cta gs-cta--full"><a href="/request/"><span>Request a walkthrough</span><span class="gs-disc" aria-hidden="true">→</span></a></p>
+<p class="gs-cta gs-cta--full"><a href="/request/"><span><?php echo wp_kses_post( gashitsu_advisory_t( 'kd0d6d81b' ) ); ?></span><span class="gs-disc" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

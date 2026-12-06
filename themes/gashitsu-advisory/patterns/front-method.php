@@ -13,35 +13,35 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Method <em>(how a collection is kept working)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4c3880bb' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'k59a8c80c' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-giant"} -->
-<h2 class="wp-block-heading gs-giant">Audit. Place. Rotate.</h2>
+<h2 class="wp-block-heading gs-giant"><?php echo wp_kses_post( gashitsu_advisory_t( 'kec582f45' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-rows sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-rows sp-stagger"><!-- wp:group {"className":"gs-row sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row sp-reveal sp-reveal--up"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot"></span>01 Every work counted</p>
+<p class="gs-label"><span class="gs-dot"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'kf7ca1ff4' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"gs-row__t"} -->
-<h3 class="wp-block-heading gs-row__t">Collection audit</h3>
+<h3 class="wp-block-heading gs-row__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k0d79dcef' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-sub"} -->
-<p class="gs-sub">Collection audit</p>
+<p class="gs-sub"><?php echo wp_kses_post( gashitsu_advisory_t( 'k0d79dcef' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">A collection audit photographs, measures and condition-checks each piece, then delivers a catalogue someone in the building can actually use. The count includes what is behind cabinets and what has been wrapped since the last move, so the plan starts from the works you already own.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k551ec6e7' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-pills","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pills"><!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/services/#audit">What the audit covers <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/services/#audit"><?php echo wp_kses_post( gashitsu_advisory_t( 'kb69f84cf' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/fees/">Fees <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/fees/"><?php echo wp_kses_post( gashitsu_advisory_t( 'k006300ef' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -52,23 +52,23 @@
 <!-- wp:group {"className":"gs-row sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row sp-reveal sp-reveal--up"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot"></span>02 The right room for each work</p>
+<p class="gs-label"><span class="gs-dot"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'kead75e73' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"gs-row__t"} -->
-<h3 class="wp-block-heading gs-row__t">Placement plan</h3>
+<h3 class="wp-block-heading gs-row__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf91a65b4' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-sub"} -->
-<p class="gs-sub">Placement plan</p>
+<p class="gs-sub"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf91a65b4' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">A placement plan goes floor by floor and room by room, matching a canvas to the corridor, the meeting room or the wall behind a video call, and writing a short label for every work.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4ef5c1f3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-pills","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pills"><!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/method/">How we plan a floor <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/method/"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4635310f' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -79,26 +79,26 @@
 <!-- wp:group {"className":"gs-row sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row sp-reveal sp-reveal--up"><!-- wp:group {"className":"gs-row__l","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__l"><!-- wp:paragraph {"className":"gs-label"} -->
-<p class="gs-label"><span class="gs-dot"></span>03 Twice a year, by hand</p>
+<p class="gs-label"><span class="gs-dot"></span><?php echo wp_kses_post( gashitsu_advisory_t( 'kc5d07ed0' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"gs-row__t"} -->
-<h3 class="wp-block-heading gs-row__t">Care and rotation</h3>
+<h3 class="wp-block-heading gs-row__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k7421602e' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"gs-sub"} -->
-<p class="gs-sub">Care and rotation</p>
+<p class="gs-sub"><?php echo wp_kses_post( gashitsu_advisory_t( 'k7421602e' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-row__r","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-row__r"><!-- wp:paragraph {"className":"gs-row__p"} -->
-<p class="gs-row__p">Care and rotation means two visits a year and one rotation, in spring and autumn, so a work that has gone invisible is checked, cleaned and moved. Each visit ends with a condition report in the catalogue.</p>
+<p class="gs-row__p"><?php echo wp_kses_post( gashitsu_advisory_t( 'k4355b715' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-pills","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-pills"><!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/services/#care">Care visits <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/services/#care"><?php echo wp_kses_post( gashitsu_advisory_t( 'k582ed456' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-pill"} -->
-<p class="gs-pill"><a href="/method/">Rotation <span class="gs-arrow" aria-hidden="true">→</span></a></p>
+<p class="gs-pill"><a href="/method/"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf1a42bd4' ) ); ?> <span class="gs-arrow" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -110,7 +110,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-cta-wrap","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-cta-wrap"><!-- wp:paragraph {"className":"gs-cta"} -->
-<p class="gs-cta"><a href="/method/"><span>See how the method runs</span><span class="gs-disc" aria-hidden="true">→</span></a></p>
+<p class="gs-cta"><a href="/method/"><span><?php echo wp_kses_post( gashitsu_advisory_t( 'k74175e14' ) ); ?></span><span class="gs-disc" aria-hidden="true">→</span></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

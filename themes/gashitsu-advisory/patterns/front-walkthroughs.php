@@ -13,40 +13,40 @@
 <div class="wp-block-group gs-bar"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-eyebrow"} -->
-<p class="gs-eyebrow">Walkthroughs <em>(see a working collection)</em></p>
+<p class="gs-eyebrow"><?php echo wp_kses_post( gashitsu_advisory_t( 'k5f77b5f7' ) ); ?> <em><?php echo wp_kses_post( gashitsu_advisory_t( 'k90220404' ) ); ?></em></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"gs-title"} -->
-<h2 class="wp-block-heading gs-title">Come and see one.</h2>
+<h2 class="wp-block-heading gs-title"><?php echo wp_kses_post( gashitsu_advisory_t( 'k0fedce81' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"gs-cards sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-cards sp-stagger"><!-- wp:group {"className":"gs-card sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-card sp-reveal sp-reveal--up"><!-- wp:group {"className":"gs-card__well","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-card__well"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-curtain sp-reveal sp-reveal--wipe"} -->
-<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-06.webp' ); ?>" alt="Six adults listening to a curator in a corridor before a framed print"/></figure>
+<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-06.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a79d261c7' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-card__d"} -->
-<p class="gs-card__d">Jan 14, 2027 · 10:00–11:30</p>
+<p class="gs-card__d"><?php echo wp_kses_post( gashitsu_advisory_t( 'k3a97346b' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-card__t"} -->
-<p class="gs-card__t">Halden &amp; Weir: a law firm’s working collection</p>
+<p class="gs-card__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k647f77eb' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-card__v"} -->
-<p class="gs-card__v">Venue: Halden &amp; Weir, 4 Mill Street, Westerby</p>
+<p class="gs-card__v"><?php echo wp_kses_post( gashitsu_advisory_t( 'k96b9ba32' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-tags","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-tags"><!-- wp:paragraph {"className":"gs-tag"} -->
-<p class="gs-tag">Walkthrough</p>
+<p class="gs-tag"><?php echo wp_kses_post( gashitsu_advisory_t( 'k5044ac1f' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-tags","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-tags"><!-- wp:paragraph {"className":"gs-tag gs-tag--2"} -->
-<p class="gs-tag gs-tag--2">Booking required</p>
+<p class="gs-tag gs-tag--2"><?php echo wp_kses_post( gashitsu_advisory_t( 'k32a7f2ab' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-tag gs-tag--2"} -->
-<p class="gs-tag gs-tag--2">Groups of 8</p>
+<p class="gs-tag gs-tag--2"><?php echo wp_kses_post( gashitsu_advisory_t( 'k1fb473f0' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -55,31 +55,31 @@
 <!-- wp:group {"className":"gs-card sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-card sp-reveal sp-reveal--up"><!-- wp:group {"className":"gs-card__well","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-card__well"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-curtain sp-reveal sp-reveal--wipe"} -->
-<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-07.webp' ); ?>" alt="Control room at dusk with operators and a blue-grey abstract canvas"/></figure>
+<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-07.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'aef25f873' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-card__d"} -->
-<p class="gs-card__d">Jan 28, 2027 · 15:00–16:00</p>
+<p class="gs-card__d"><?php echo wp_kses_post( gashitsu_advisory_t( 'kb2c81b5d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-card__t"} -->
-<p class="gs-card__t">Night shift: art in a control room</p>
+<p class="gs-card__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'k9d265739' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-card__v"} -->
-<p class="gs-card__v">Venue: Northline Water operations centre, Westerby</p>
+<p class="gs-card__v"><?php echo wp_kses_post( gashitsu_advisory_t( 'k8a09d0c6' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-tags","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-tags"><!-- wp:paragraph {"className":"gs-tag"} -->
-<p class="gs-tag">Walkthrough</p>
+<p class="gs-tag"><?php echo wp_kses_post( gashitsu_advisory_t( 'k5044ac1f' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-tags","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-tags"><!-- wp:paragraph {"className":"gs-tag gs-tag--2"} -->
-<p class="gs-tag gs-tag--2">Booking required</p>
+<p class="gs-tag gs-tag--2"><?php echo wp_kses_post( gashitsu_advisory_t( 'k32a7f2ab' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-tag gs-tag--2"} -->
-<p class="gs-tag gs-tag--2">Safety briefing</p>
+<p class="gs-tag gs-tag--2"><?php echo wp_kses_post( gashitsu_advisory_t( 'k3c4eb55e' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -88,31 +88,31 @@
 <!-- wp:group {"className":"gs-card sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-card sp-reveal sp-reveal--up"><!-- wp:group {"className":"gs-card__well","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-card__well"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gs-curtain sp-reveal sp-reveal--wipe"} -->
-<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-08.webp' ); ?>" alt="Two handlers lifting a framed work from a padded crate in a canteen"/></figure>
+<figure class="wp-block-image size-full gs-curtain sp-reveal sp-reveal--wipe"><img src="<?php echo gashitsu_advisory_img( 'img-08.webp' ); ?>" alt="<?php echo esc_attr( gashitsu_advisory_t( 'a7ba733b0' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-card__d"} -->
-<p class="gs-card__d">Feb 11, 2027 · 10:00–12:00</p>
+<p class="gs-card__d"><?php echo wp_kses_post( gashitsu_advisory_t( 'kc68686f3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-card__t"} -->
-<p class="gs-card__t">Rotation day at Fenmoor</p>
+<p class="gs-card__t"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf42a332b' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-card__v"} -->
-<p class="gs-card__v">Venue: Fenmoor Engineering campus, Building B</p>
+<p class="gs-card__v"><?php echo wp_kses_post( gashitsu_advisory_t( 'k5d58f98a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"gs-tags","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-tags"><!-- wp:paragraph {"className":"gs-tag"} -->
-<p class="gs-tag">Rotation</p>
+<p class="gs-tag"><?php echo wp_kses_post( gashitsu_advisory_t( 'kf1a42bd4' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"gs-tags","layout":{"type":"default"}} -->
 <div class="wp-block-group gs-tags"><!-- wp:paragraph {"className":"gs-tag gs-tag--2"} -->
-<p class="gs-tag gs-tag--2">Booking required</p>
+<p class="gs-tag gs-tag--2"><?php echo wp_kses_post( gashitsu_advisory_t( 'k32a7f2ab' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"gs-tag gs-tag--2"} -->
-<p class="gs-tag gs-tag--2">Hands-on</p>
+<p class="gs-tag gs-tag--2"><?php echo wp_kses_post( gashitsu_advisory_t( 'k8281be41' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -121,7 +121,7 @@
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"gs-btn"} -->
-<p class="gs-btn"><a href="/walkthroughs/">All walkthroughs</a></p>
+<p class="gs-btn"><a href="/walkthroughs/"><?php echo wp_kses_post( gashitsu_advisory_t( 'k9c6e6843' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
