@@ -14,6 +14,9 @@
 <div class="wp-block-group na-banner__text"><!-- wp:paragraph {"className":"na-eyebrow"} -->
 <p class="na-eyebrow">Cohort 07 · six weeks · live online</p>
 <!-- /wp:paragraph -->
+<!-- wp:html -->
+<p class="na-badge"><svg class="na-badge__laurel" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false"><path d="M11 1C4 4 1 9 3 21"/><path d="M8 5C5 7 4 9 4.5 12"/><path d="M7 11C5 12 4 14 4.5 16"/></svg><span>Next cohort · 12 Jan 2027 · 18 seats</span><svg class="na-badge__laurel na-badge__laurel--r" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false"><path d="M11 1C4 4 1 9 3 21"/><path d="M8 5C5 7 4 9 4.5 12"/><path d="M7 11C5 12 4 14 4.5 16"/></svg></p>
+<!-- /wp:html -->
 <!-- wp:paragraph {"className":"na-lead"} -->
 <p class="na-lead">A course for the people who inherit the accounts.</p>
 <!-- /wp:paragraph -->
@@ -27,9 +30,6 @@
 <!-- /wp:buttons -->
 </div>
 <!-- /wp:group -->
-<!-- wp:html -->
-<p class="na-badge"><svg class="na-badge__laurel" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false"><path d="M11 1C4 4 1 9 3 21"/><path d="M8 5C5 7 4 9 4.5 12"/><path d="M7 11C5 12 4 14 4.5 16"/></svg><span>Next cohort · 12 Jan 2027 · 18 seats</span><svg class="na-badge__laurel na-badge__laurel--r" width="14" height="22" viewBox="0 0 14 22" fill="none" stroke="currentColor" stroke-width="1" aria-hidden="true" focusable="false"><path d="M11 1C4 4 1 9 3 21"/><path d="M8 5C5 7 4 9 4.5 12"/><path d="M7 11C5 12 4 14 4.5 16"/></svg></p>
-<!-- /wp:html -->
 <!-- wp:group {"className":"na-hero__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group na-hero__photo sp-parallax"><!-- wp:group {"className":"na-hero__layer sp-parallax__layer","layout":{"type":"default"}} -->
 <div class="wp-block-group na-hero__layer sp-parallax__layer"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-hero__img na-hero__img--a"} -->
