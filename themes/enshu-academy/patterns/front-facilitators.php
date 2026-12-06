@@ -90,6 +90,10 @@
 <p class="ea-all"><a href="<?php echo enshu_academy_url( '/facilitators/' ); ?>"><?php echo esc_html( enshu_academy_t( 'p_all' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"ea-more"} -->
+<p class="ea-more"><a href="<?php echo enshu_academy_url( '/facilitators/' ); ?>"><?php echo esc_html( enshu_academy_t( 'p_all_link' ) ); ?></a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

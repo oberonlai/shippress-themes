@@ -127,6 +127,7 @@ return array(
 	'p4_n' => 'Hana Kowalczyk',
 	'p4_r' => 'Communications lead',
 	'p_all' => 'All seven facilitators ↗',
+	'p_all_link' => 'All seven facilitators →',
 	'pv_btn' => 'Commission a private tabletop',
 	'pv_p' => 'Some teams cannot leave the building, and some plans only make sense inside their own tools. A private tabletop takes the same six chapters to your office, written around your stack, with your vendors and your regulator. We sign your NDA before the scope call, and the after-action notes stay yours.',
 	'pv_price' => 'Half day from €6,400 · full day €9,800 · up to 16 people',
