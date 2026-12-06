@@ -49,7 +49,7 @@
 <p class="hs-mast hs-mast--slow"><a href="/titles/#slow-ferry"><?php echo wp_kses_post( henshu_studio_t( 'k7accdcf4' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"hs-mast hs-mast--marrow"} -->
-<p class="hs-mast hs-mast--marrow"><a href="/titles/#marrow-and-salt"><?php echo wp_kses_post( henshu_studio_t( 'k313677c4' ) ); ?></a></p>
+<p class="hs-mast hs-mast--marrow"><a href="/titles/#marrow-salt"><?php echo wp_kses_post( henshu_studio_t( 'k313677c4' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"hs-mast hs-mast--ledger"} -->
 <p class="hs-mast hs-mast--ledger"><a href="/titles/#ledger-of-small-things"><?php echo wp_kses_post( henshu_studio_t( 'k1a65cc3e' ) ); ?></a></p>
