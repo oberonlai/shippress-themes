@@ -31,7 +31,7 @@
 <figure class="wp-block-image size-large md-card__pic"><img src="<?php echo madoguchi_studio_img( '02-merged-window.webp' ); ?>" alt="Clerk's hands passing a folder across one counter window to a resident"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"md-card__text","layout":{"type":"default"}} -->
 <div class="wp-block-group md-card__text"><!-- wp:paragraph {"className":"md-card__eyebrow"} -->
-<p class="md-card__eyebrow">Pilot 01 · Brennick</p>
+<p class="md-card__eyebrow">01 · Brennick</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"md-card__title"} -->
 <p class="md-card__title"><a href="/pilots/#brennick">Two windows became one</a></p>
 <!-- /wp:paragraph --></div>
@@ -42,7 +42,7 @@
 <figure class="wp-block-image size-large md-card__pic"><img src="<?php echo madoguchi_studio_img( '03-appointment-slip.webp' ); ?>" alt="A resident's hand holding a blank paper appointment slip under a lamp"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"md-card__text","layout":{"type":"default"}} -->
 <div class="wp-block-group md-card__text"><!-- wp:paragraph {"className":"md-card__eyebrow"} -->
-<p class="md-card__eyebrow">Pilot 02 · Lowmarsh</p>
+<p class="md-card__eyebrow">02 · Lowmarsh</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"md-card__title"} -->
 <p class="md-card__title"><a href="/pilots/#lowmarsh">Appointments by the half hour</a></p>
 <!-- /wp:paragraph --></div>
@@ -53,7 +53,7 @@
 <figure class="wp-block-image size-large md-card__pic"><img src="<?php echo madoguchi_studio_img( '04-pictogram-form.webp' ); ?>" alt="Two pairs of hands over a pictogram form and a pen on the counter"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"md-card__text","layout":{"type":"default"}} -->
 <div class="wp-block-group md-card__text"><!-- wp:paragraph {"className":"md-card__eyebrow"} -->
-<p class="md-card__eyebrow">Pilot 03 · Harrowby</p>
+<p class="md-card__eyebrow">03 · Harrowby</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"md-card__title"} -->
 <p class="md-card__title"><a href="/pilots/#harrowby">One form in five languages</a></p>
 <!-- /wp:paragraph --></div>
@@ -62,7 +62,7 @@
 <!-- wp:group {"className":"md-card md-card--solid","layout":{"type":"default"}} -->
 <div class="wp-block-group md-card md-card--solid"><!-- wp:group {"className":"md-card__text","layout":{"type":"default"}} -->
 <div class="wp-block-group md-card__text"><!-- wp:paragraph {"className":"md-card__eyebrow"} -->
-<p class="md-card__eyebrow">Pilot 04 · Calderport</p>
+<p class="md-card__eyebrow">04 · Calderport</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"md-card__title"} -->
 <p class="md-card__title"><a href="/pilots/#calderport">The counter that stays open until 19:30</a></p>
 <!-- /wp:paragraph --></div>

@@ -54,3 +54,12 @@ function madoguchi_studio_pattern_categories() {
 	);
 }
 add_action( 'init', 'madoguchi_studio_pattern_categories' );
+
+// Newsletter fallback: the label is visually hidden, so mirror it as the input placeholder.
+add_filter( 'render_block_shippress/form', function ( $html ) {
+	if ( false === strpos( $html, 'sp-newsletter-fallback' ) || false !== strpos( $html, 'placeholder=' ) ) { return $html; }
+	if ( preg_match( '~<label[^>]*>(.*?)</label>~s', $html, $m ) ) {
+		$html = preg_replace( '~<input ~', '<input placeholder="' . esc_attr( wp_strip_all_tags( $m[1] ) ) . '" ', $html, 1 );
+	}
+	return $html;
+} );
