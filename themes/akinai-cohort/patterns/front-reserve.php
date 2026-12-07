@@ -13,7 +13,7 @@
 <div class="wp-block-group ak-reserve__in"><!-- wp:paragraph {"className":"ak-tab"} -->
 <p class="ak-tab">Fees & dates</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"ak-h2"} -->
-<h2 class="wp-block-heading ak-h2">Fees & dates</h2>
+<h2 class="wp-block-heading ak-h2">One price, four weeks in 2027</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-sub"} -->
 <p class="ak-sub">One price for the week, listed in full. Prices exclude VAT. A seat is held for five working days while you decide.</p>
 <!-- /wp:paragraph --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-reserve__img"} -->
@@ -109,7 +109,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:table {"className":"ak-fees","hasFixedLayout":true} -->
-<figure class="wp-block-table ak-fees"><table class="has-fixed-layout"><thead><tr><th>Item (excl. VAT)</th><th class="ak-price">Price</th></tr></thead><tbody><tr><td>Review Week seat — five days, one person, lunches and the printed line pack</td><td class="ak-price">€1,450</td></tr><tr><td>Second seat from the same shop, same week</td><td class="ak-price">€980</td></tr><tr><td>Line Clinic — one half-day online, bring one PDF line sheet</td><td class="ak-price">€240</td></tr><tr><td>Order-sheet markup — we read your draft order and return notes within 48 hours</td><td class="ak-price">€180</td></tr><tr><td>Private rail day — your team and your lines at the Rail Room, up to 6 people</td><td class="ak-price">€2,600</td></tr><tr><td>After-season call — 45 minutes, 8–10 weeks after your goods land</td><td class="ak-price">€90</td></tr></tbody></table></figure>
+<figure class="wp-block-table ak-fees"><table class="has-fixed-layout"><thead><tr><th>Item (excl. VAT)</th><th>Price</th></tr></thead><tbody><tr><td>Review Week seat — five days, one person, lunches and the printed line pack</td><td>€1,450</td></tr><tr><td>Second seat from the same shop, same week</td><td>€980</td></tr><tr><td>Line Clinic — one half-day online, bring one PDF line sheet</td><td>€240</td></tr><tr><td>Order-sheet markup — we read your draft order and return notes within 48 hours</td><td>€180</td></tr><tr><td>Private rail day — your team and your lines at the Rail Room, up to 6 people</td><td>€2,600</td></tr><tr><td>After-season call — 45 minutes, 8–10 weeks after your goods land</td><td>€90</td></tr></tbody></table></figure>
 <!-- /wp:table --><!-- wp:group {"className":"ak-reserve__cta","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-reserve__cta"><!-- wp:buttons {"className":"ak-cta ak-cta--hero"} -->
 <div class="wp-block-buttons ak-cta ak-cta--hero"><!-- wp:button -->

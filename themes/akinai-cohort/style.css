@@ -116,7 +116,7 @@ a { text-underline-offset: 3px; }
 
 /* ---------- hero (split-photo-right / beside-photo / booking-bar) ---------- */
 .ak-hero { position: relative; background: var(--ak-ground); padding: 0 0 24px; overflow: clip; isolation: isolate; }
-.ak-hero::after { content: ""; position: absolute; z-index: -1; left: calc(50% - 400px); bottom: -200px; width: 360px; height: 360px; border-radius: 50%; border: 40px solid transparent; background: conic-gradient(from 0deg, #F9C8B8, #F6A5C0, #DBECFF, #F9C8B8) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0); filter: blur(18px); opacity: .45; pointer-events: none; }
+.ak-hero::after { content: ""; position: absolute; z-index: -1; left: calc(50% - 160px); bottom: -270px; width: 360px; height: 360px; border-radius: 50%; border: 40px solid transparent; background: conic-gradient(from 0deg, #F9C8B8, #F6A5C0, #DBECFF, #F9C8B8) border-box; -webkit-mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0); mask: linear-gradient(#000 0 0) padding-box exclude, linear-gradient(#000 0 0); filter: blur(18px); opacity: .45; pointer-events: none; }
 .ak-hero__grid { display: grid; grid-template-columns: minmax(0, 1fr) 50%; min-height: 632px; }
 .ak-hero__text { box-sizing: border-box; padding: 40px 32px 30px var(--ak-side); min-width: 0; }
 .ak-h1 { margin: 0 0 20px; font-family: var(--ak-display); font-size: clamp(3rem, calc(4.2vw + .5rem), var(--wp--preset--font-size--display)); font-weight: 700; line-height: 1.12; letter-spacing: -.02em; color: var(--ak-blue); }
@@ -269,8 +269,8 @@ html.sp-no-motion .ak-ticker > [aria-hidden="true"] { display: none; }
 .ak-fees table { width: 100%; border-collapse: collapse; border: 0; table-layout: auto; }
 .ak-fees th { padding: 0 0 12px; border: 0; border-bottom: 1px solid var(--ak-ink); font-size: .8125rem; font-weight: 700; color: var(--ak-muted); text-align: left; }
 .ak-fees td { padding: 18px 0; border: 0; border-bottom: 1px solid var(--ak-line); font-size: 1rem; vertical-align: baseline; }
-.ak-fees .ak-price { min-width: 7rem; text-align: right; white-space: nowrap; font-family: var(--ak-display); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ak-ink); padding-left: 24px; }
-.ak-fees td.ak-price { font-size: 1.125rem; }
+.ak-fees th:last-child, .ak-fees td:last-child { min-width: 7rem; text-align: right; white-space: nowrap; font-family: var(--ak-display); font-weight: 700; font-variant-numeric: tabular-nums; color: var(--ak-ink); padding-left: 24px; }
+.ak-fees td:last-child { font-size: 1.125rem; }
 .ak-reserve__cta { display: flex; justify-content: center; margin-bottom: 48px; }
 .ak-faq { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; text-align: left; }
 .ak-faq__item { margin: 0; background: #FFFFFF; border: 1px solid var(--ak-pale); border-radius: 9999px; color: var(--ak-blue); font-weight: 700; font-size: .9375rem; box-shadow: 0 0 0 0 transparent; }
@@ -333,9 +333,11 @@ html.sp-no-motion .ak-ticker > [aria-hidden="true"] { display: none; }
 	.ak-booking__cell:nth-child(4)::before { display: none; }
 	.ak-booking__cta { flex: 1 1 100%; height: 56px; }
 	.ak-nav .wp-block-navigation__container { gap: 18px; }
+	.ak-nav .wp-block-navigation__container, .ak-nav .wp-block-navigation-item { flex-wrap: nowrap; white-space: nowrap; }
 	.ak-bar { gap: 16px; }
 }
 @media (max-width: 959px) {
+	.ak-wheelbox { order: -1; }
 	.ak-wheel { grid-template-columns: minmax(0, 1fr); row-gap: 24px; max-width: 420px; margin-inline: auto; }
 	.ak-wheelbox { width: 100%; height: auto; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 8px; justify-items: center; }
 	.ak-ringwrap { position: relative; left: auto; top: auto; grid-column: 1 / -1; width: 240px; height: 240px; margin: 0 auto 8px; }
@@ -346,6 +348,16 @@ html.sp-no-motion .ak-ticker > [aria-hidden="true"] { display: none; }
 	.ak-take__text { padding: 56px 20px 40px; }
 	.ak-take__photo { min-height: 0; aspect-ratio: 4 / 3; --sp-par: 6%; }
 	.ak-letter__grid, .ak-reserve__cols { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+}
+@media (min-width: 601px) and (max-width: 860px) {
+	.ak-nav .wp-block-navigation__container { gap: 10px; }
+	.ak-nav { font-size: .75rem; }
+	.ak-bar { gap: 10px; }
+	.ak-brand__name { font-size: .9375rem; }
+}
+@media (min-width: 601px) and (max-width: 700px) {
+	.ak-brand__name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+	.ak-hbtn .wp-block-button__link { width: auto; padding: 0 10px; }
 }
 @media (max-width: 781px) {
 	html { scroll-padding-top: 64px; }
@@ -364,7 +376,7 @@ html.sp-no-motion .ak-ticker > [aria-hidden="true"] { display: none; }
 	.ak-booking__cell { flex: 1 1 50%; padding: 0 16px; border-bottom: 1px solid var(--ak-line); }
 	.ak-booking__cell:nth-child(odd)::before { display: none; }
 	.ak-booking__cell:nth-child(even)::before { display: block; }
-	.ak-booking__value { font-size: 1rem; }
+	.ak-booking__value { font-size: 1rem; white-space: normal; overflow: visible; text-overflow: clip; overflow-wrap: anywhere; }
 	.ak-booking__cta { flex-basis: 100%; }
 	.ak-lines__cap { flex-direction: column; align-items: flex-start; gap: 4px; }
 	.ak-who { padding-bottom: 56px; }
@@ -385,7 +397,7 @@ html.sp-no-motion .ak-ticker > [aria-hidden="true"] { display: none; }
 	.ak-fees thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 	.ak-fees tr { padding: 16px 0; border-bottom: 1px solid var(--ak-line); }
 	.ak-fees td { padding: 0; border: 0; }
-	.ak-fees .ak-price, .ak-fees td.ak-price { min-width: 0; padding: 6px 0 0; text-align: left; font-size: 1.125rem; color: var(--ak-blue); }
+	.ak-fees td:last-child { min-width: 0; padding: 6px 0 0; text-align: left; font-size: 1.125rem; color: var(--ak-blue); }
 	.ak-footer__grid { grid-template-columns: minmax(0, 1fr); gap: 28px; }
 	.ak-rows .ak-row { grid-template-columns: 1fr; }
 	.ak-row__ex { grid-column: 1; }
