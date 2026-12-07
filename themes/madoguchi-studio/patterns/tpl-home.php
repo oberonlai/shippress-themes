@@ -8,15 +8,21 @@
  * Description: Posts list used by the posts page, index, search and archive templates.
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"md-pagehead","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull md-pagehead"><!-- wp:group {"className":"md-stripe md-stripe--head","layout":{"type":"default"}} -->
-<div class="wp-block-group md-stripe md-stripe--head"></div>
-<!-- /wp:group --><!-- wp:group {"className":"md-wrap md-pagehead__in","layout":{"type":"default"}} -->
-<div class="wp-block-group md-wrap md-pagehead__in"><!-- wp:heading {"level":1,"className":"md-h1 md-h1--inner"} -->
+<!-- wp:group {"tagName":"section","align":"full","className":"md-pagehead md-pagehead--photo","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull md-pagehead md-pagehead--photo"><!-- wp:group {"className":"md-head__photo sp-parallax","layout":{"type":"default"}} -->
+<div class="wp-block-group md-head__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
+<figure class="wp-block-image size-full"><img src="<?php echo madoguchi_studio_img( '15-studio-lane.webp' ); ?>" alt="The dark-walled studio in Ferrier Lane with blueprints pinned on the wall"/></figure>
+<!-- /wp:image --></div>
+<!-- /wp:group --><!-- wp:group {"className":"md-wrap md-pagehead__wrap","layout":{"type":"default"}} -->
+<div class="wp-block-group md-wrap md-pagehead__wrap"><!-- wp:group {"className":"md-stripe md-stripe--seam","layout":{"type":"default"}} -->
+<div class="wp-block-group md-stripe md-stripe--seam"></div>
+<!-- /wp:group --><!-- wp:group {"className":"md-pagehead__in","layout":{"type":"default"}} -->
+<div class="wp-block-group md-pagehead__in"><!-- wp:heading {"level":1,"className":"md-h1 md-h1--inner"} -->
 <h1 class="wp-block-heading md-h1 md-h1--inner">Field notes from the counter</h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"md-pagehead__lede"} -->
 <p class="md-pagehead__lede">The journal is the studio’s writing: what changed at a counter, what did not, and the pilots in more detail.</p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
 <!-- wp:group {"tagName":"section","className":"md-wrap md-journal","layout":{"type":"default"}} -->
