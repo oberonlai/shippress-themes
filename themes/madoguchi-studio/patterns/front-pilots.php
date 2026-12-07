@@ -29,7 +29,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"md-pilot sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group md-pilot sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"md-pilot__meta"} -->
-<p class="md-pilot__meta">Lowmarsh · parking and street permits · 2024</p>
+<p class="md-pilot__meta">Lowmarsh · parking permits · 2024</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"md-pilot__title"} -->
 <h3 class="wp-block-heading md-pilot__title">Appointments by the half hour</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"md-pilot__proof"} -->
@@ -42,7 +42,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"md-pilot sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group md-pilot sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"md-pilot__meta"} -->
-<p class="md-pilot__meta">Harrowby · residence registration · 2025</p>
+<p class="md-pilot__meta">Harrowby · registration · 2025</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"md-pilot__title"} -->
 <h3 class="wp-block-heading md-pilot__title">One form in five languages</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"md-pilot__proof"} -->
