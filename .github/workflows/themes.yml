@@ -3,6 +3,7 @@
 #   https://github.com/oberonlai/shippress-themes/releases/download/<slug>-v<Version>/<slug>.zip   never changes (ShipPress pins this + sha256)
 #   https://github.com/oberonlai/shippress-themes/releases/download/themes/<slug>.zip              always the newest (for people)
 #   https://github.com/oberonlai/shippress-themes/releases/download/themes/releases.json           slug, version, url, sha256 per theme
+# The moving release only receives the zips that changed (scripts/upload-moving-release.mjs), then releases.json.
 # Note: a squash merge that carries a "[skip ci]" line skips this run; republish with a PR that touches this file.
 # A theme whose files changed needs a new Version in its style.css: pull requests fail early, and a push never
 # replaces a published version (scripts/release-themes.mjs). Stock actions + the preinstalled gh CLI only.
@@ -25,6 +26,8 @@ permissions:
   contents: write
 
 # One publishing run at a time (two pushes must not race to create the same tag); pull requests check on their own.
+# main runs queue and never cancel: cancelling mid-upload would leave the moving release half-updated, and a queued run
+# builds the newest commit, so it republishes everything a superseded pending run would have.
 concurrency:
   group: ${{ github.event_name == 'pull_request' && format('themes-pr-{0}', github.ref) || 'themes-release' }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
@@ -57,7 +60,7 @@ jobs:
       - name: Check design plan
         run: node --test scripts/check-design-plan.test.mjs && python3 scripts/check-design-plan.py design-plan.json
       - name: Check themes
-        run: node --test scripts/check-themes.test.mjs scripts/release-themes.test.mjs scripts/komugi-bake-board.test.mjs scripts/sync-screenshots.test.mjs scripts/bump-released.test.mjs scripts/kensa-typography.test.mjs scripts/hazuki-hero-bar.test.mjs scripts/mimamori-hero-spacing.test.mjs scripts/mimamori-title-nav.test.mjs scripts/noboru-header.test.mjs scripts/hibari-logo.test.mjs scripts/genba-diary-fragments.test.mjs scripts/tana-hero.test.mjs scripts/senbatsu-hero.test.mjs && node scripts/check-themes.mjs
+        run: node --test scripts/check-themes.test.mjs scripts/release-themes.test.mjs scripts/upload-moving-release.test.mjs scripts/komugi-bake-board.test.mjs scripts/sync-screenshots.test.mjs scripts/bump-released.test.mjs scripts/kensa-typography.test.mjs scripts/hazuki-hero-bar.test.mjs scripts/mimamori-hero-spacing.test.mjs scripts/mimamori-title-nav.test.mjs scripts/noboru-header.test.mjs scripts/hibari-logo.test.mjs scripts/genba-diary-fragments.test.mjs scripts/tana-hero.test.mjs scripts/senbatsu-hero.test.mjs && node scripts/check-themes.mjs
       - name: Build one zip per theme
         run: |
           mkdir -p dist
@@ -80,4 +83,4 @@ jobs:
         if: env.PUBLISH == 'true'
         run: |
           gh release view themes >/dev/null 2>&1 || gh release create themes --title "Themes" --latest --notes "The newest zip of every theme, rebuilt on every push to main. Install: WordPress admin → Appearance → Themes → Add New Theme → Upload Theme. Each version also has its own release (<slug>-v<version>) whose download never changes; releases.json lists them with their sha256."
-          gh release upload themes dist/*.zip dist/releases.json --clobber
+          node scripts/upload-moving-release.mjs --dist dist
