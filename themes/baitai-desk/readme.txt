@@ -39,11 +39,15 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/09-listener-commute.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/10-sales-call.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/11-mixing-console.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/11-mixing-console.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
 * assets/images/12-studio-window.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/13-portrait-mara.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/14-case-saas.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/14-case-saas.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
 * assets/images/15-case-logistics.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/15-case-logistics.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
 * assets/images/16-case-fintech.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/16-case-fintech.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
 * assets/images/17-desk-team.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/18-headphones-shelf.webp: photograph generated for this theme, released under GPL v2 or later.
 
