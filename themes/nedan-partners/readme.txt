@@ -52,3 +52,8 @@ All photographs were generated with AI for this theme and are released under CC0
 
 = 1.0.0 =
 * First release: home page (English).
+
+== Copyright ==
+
+Nedan Partners, (C) 2026 ShipPress, licensed under GPL-2.0-or-later.
+Manrope, Public Sans, Noto Sans TC and Noto Sans JP are under the SIL Open Font License 1.1 (see assets/fonts). Photographs are AI-generated, CC0.
