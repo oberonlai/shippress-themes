@@ -26,16 +26,24 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"bd-footer__col","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-footer__col"><!-- wp:paragraph {"className":"bd-micro"} -->
-<p class="bd-micro">● On this page</p>
+<p class="bd-micro">● On this site</p>
 <!-- /wp:paragraph --><!-- wp:list {"className":"bd-footer__links"} -->
 <ul class="wp-block-list bd-footer__links"><!-- wp:list-item -->
-<li><a href="/#kit">Kit</a></li>
+<li><a href="/about/">The desk</a></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><a href="/#fit">Fit</a></li>
+<li><a href="/kit/">Sample kit</a></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><a href="/#rates">Rates</a></li>
+<li><a href="/rates/">Rates</a></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li><a href="/#request">Request</a></li>
+<li><a href="/shows/">Shows</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a href="/process/">How it works</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a href="/stories/">Case notes</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a href="/contact/">Contact</a></li>
+<!-- /wp:list-item --><!-- wp:list-item -->
+<li><a href="/newsletter/">Rate Notes</a></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
 <li><a href="/privacy/">Privacy</a></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
