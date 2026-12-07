@@ -10,3 +10,23 @@ A block theme for a pricing consultancy that works with bootstrapped software fo
 ## Notes
 
 - Fonts: Manrope (display) and Public Sans (body), both OFL, bundled in `assets/fonts`, plus Noto Sans TC / JP subsets for the Chinese and Japanese headings.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/nedan-partners/home-desktop.webp" width="640" alt="Nedan Partners home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/nedan-partners/home-mobile.webp" width="200" alt="Nedan Partners home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/nedan-partners/about-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/nedan-partners/news-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/nedan-partners/article-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/nedan-partners/category-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/nedan-partners/tag-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/nedan-partners/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/nedan-partners/contact-desktop.webp) · [mobile](https://shots.codotx.com/nedan-partners/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/nedan-partners/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/nedan-partners/ja/home-desktop.webp) · [fr](https://shots.codotx.com/nedan-partners/fr/home-desktop.webp) · [de](https://shots.codotx.com/nedan-partners/de/home-desktop.webp)
+<!-- screenshots:end -->
