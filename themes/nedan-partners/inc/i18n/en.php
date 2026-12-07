@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys; the L10N tools translate them). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'ab_c0_p' => 'The first two weeks are for listening. Priya Raman leads customer interviews. You introduce eight customers, and we ask them how they describe the product, what they compare it with, and where the current price makes them hesitate. We do not arrive with a tier chart. Three plans and a quiet contact-us tier are a common starting point, and they are often three guesses. Interview notes stay in your words. Synthesis comes back as a short account of what people already pay for, what they refuse, and which unit they use when they explain value to themselves. Listening is the whole of weeks 1 and 2. Decide waits until those words are on the table beside the billing export.',
 	'ab_c0_sub' => 'Habit one',
@@ -122,6 +122,7 @@ return array(
 	'ct_p3_p2' => 'You will be told which of them before the day. The memo follows within five working days. If you book an engagement within 30 days, the €650 is credited. There is no need to prepare slides.',
 	'ct_title' => 'Contact',
 	'cta_book' => 'Book a diagnostic',
+	'date_fmt' => 'j F Y',
 	'dg_fees' => 'All fees',
 	'dg_h' => 'Start with a 90-minute diagnostic.',
 	'dg_label' => 'START HERE',
@@ -267,6 +268,12 @@ return array(
 	'hero_name' => 'Nedan Partners',
 	'hero_weeks' => 'See the six weeks',
 	'home_label' => 'Nedan Partners, home',
+	'k1e9944df' => 'W1',
+	'k6614e146' => 'W4',
+	'k6636b1bc' => 'W2',
+	'k68e9a438' => 'W3',
+	'k6c7d3acc' => 'W5',
+	'ka23a487d' => 'W6',
 	'me_c0_p' => 'Priya Raman leads Week 1. We interview customers you introduce, using the eight introductions as the set for the engagement. The conversations are about their words for the product, the moment they decided to pay, and the moment they almost did not. We do not pitch a new price in these calls. What we do is listen and take notes that keep their phrasing. What you do is make the introductions and sit in on the conversations you want to hear. What you get is a first synthesis: the phrases customers already use, the comparisons they draw, and the objections that repeat. This week is interviews only. The billing export is opened properly in Week 2, so the words are not immediately bent to fit last quarter\'s invoices.',
 	'me_c0_sub' => 'Week 1',
 	'me_c0_t1' => 'Listen /',
@@ -372,6 +379,7 @@ return array(
 	'pv_p4_p2' => 'We keep enquiry mail for as long as the conversation is active and for a short archive after, and we keep invoices for the period our bookkeeping requires. You can ask what we hold, ask us to correct it, or ask us to delete the note subscription. Write to hello@nedanpartners.example. We reply within one working day.',
 	'pv_p5_p1' => 'The studio is open Monday to Thursday 09:00–17:30 and Friday 09:00–13:00, and closed Saturday, Sunday and public holidays. Privacy requests are read in those hours. This page is the whole of our notice. We do not use a separate consent banner vendor, and the newsletter form does not drop a tracking pixel. If we change this notice, the page will say so at the top in a dated line.',
 	'pv_p5_p2' => 'The current text applies to the site you are reading. Diagnostic sessions by video use the same rules as sessions at the studio: the memo, the export and the page are client materials, kept for the work and the invoice, and not for a mailing list.',
+	'search_results' => 'Search results for: %s',
 	'sg_next' => 'Next note',
 	'sg_prev' => 'Previous note',
 	'tl_eyebrow' => 'Six weeks, start to publish',
