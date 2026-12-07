@@ -16,8 +16,8 @@
 <p><?php echo esc_html( nedan_partners_t( 'gh_phrase' ) ); ?> <?php echo esc_html( nedan_partners_t( 'gh_phrase' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
-<!-- wp:group {"className":"np-marq__run","layout":{"type":"default"}} -->
-<div class="wp-block-group np-marq__run" aria-hidden="true"><!-- wp:paragraph -->
+<!-- wp:group {"className":"np-marq__run np-marq__dup","layout":{"type":"default"}} -->
+<div class="wp-block-group np-marq__run np-marq__dup"><!-- wp:paragraph -->
 <p><?php echo esc_html( nedan_partners_t( 'gh_phrase' ) ); ?> <?php echo esc_html( nedan_partners_t( 'gh_phrase' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
