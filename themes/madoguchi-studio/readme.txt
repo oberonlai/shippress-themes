@@ -37,8 +37,10 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/07-blueprint-wall.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/08-researcher.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/13-old-new-forms.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/14-closing-chairs.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/16-slip-trays.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/13-old-new-forms.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
+* assets/images/demo/14-closing-chairs.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
 * assets/images/demo/16-slip-trays.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
 
 == Changelog ==
