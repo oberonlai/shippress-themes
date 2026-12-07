@@ -86,3 +86,19 @@ function nedan_partners_img( $file ) {
 function nedan_partners_url( $path ) {
 	return esc_url( home_url( $path ) );
 }
+
+/**
+ * Link to the home page in one content language (WPML or Polylang permalink when present, ?lang= otherwise).
+ *
+ * @param string $code Language code.
+ * @return string
+ */
+function nedan_partners_lang_url( $code ) {
+	if ( function_exists( 'pll_the_languages' ) && function_exists( 'pll_home_url' ) ) {
+		return pll_home_url( $code );
+	}
+	if ( defined( 'ICL_SITEPRESS_VERSION' ) ) {
+		return apply_filters( 'wpml_permalink', home_url( '/' ), $code );
+	}
+	return add_query_arg( 'lang', $code, home_url( '/' ) );
+}

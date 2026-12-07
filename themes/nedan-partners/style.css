@@ -134,7 +134,14 @@ body::before {
 .np-nav .wp-block-navigation__container { gap: 28px; }
 .np-nav .wp-block-navigation-item__content { color: var(--np-text); text-decoration: none; transition: color 0.2s var(--np-ease); }
 .np-nav .wp-block-navigation-item__content:hover { color: var(--np-slate); }
-.np-header .np-btns { justify-self: end; }
+.np-header .np-hdr-r { justify-self: end; display: flex; align-items: center; gap: 12px; }
+.np-lang { position: relative; font: 600 0.8125rem/1 var(--np-display); }
+.np-lang summary { list-style: none; cursor: pointer; display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: #fff; border: 1px solid var(--np-dot); color: var(--np-text); box-sizing: border-box; }
+.np-lang summary::-webkit-details-marker { display: none; }
+.np-lang summary:hover, .np-lang[open] summary { border-color: var(--np-slate); }
+.np-lang ul { position: absolute; right: 0; top: calc(100% + 8px); z-index: 60; list-style: none; margin: 0; padding: 6px; background: #fff; border: 1px solid var(--np-dot); border-radius: 8px; min-width: 132px; }
+.np-lang a { display: block; padding: 8px 12px; color: var(--np-text); text-decoration: none; border-radius: 4px; font-weight: 500; font-size: 0.875rem; }
+.np-lang a:hover, .np-lang a[aria-current] { background: #F0F1F2; }
 .np-header-part, .np-footer-part { margin: 0; }
 
 /* T2 fixed note chip (inside the footer part) */
@@ -179,7 +186,8 @@ body:is(.np-page-diagnostic, .np-page-contact, .np-page-newsletter) .np-chipq { 
 .np-tl__eb { margin: 0 0 20px; }
 .np-tl__rail { position: relative; }
 .np-tl__list { position: relative; list-style: none; margin: 0; padding: 0; height: 72px; border-top: 1px solid var(--np-dot); }
-.np-tl__t { position: absolute; top: 0; left: calc(var(--i) * 20%); margin: 0; --tx: -50%; transform: translateX(var(--tx)); }
+.np-tl__t { position: absolute; top: 0; left: calc(var(--i) * 20%); margin: 0; --tx: -50%; transform: translateX(var(--tx)); white-space: nowrap; width: max-content; hyphens: manual; }
+.np-tl__t .np-tl__l, .np-tl__t .np-tl__n { hyphens: manual; overflow-wrap: normal; }
 .np-tl__t:first-child { --tx: 0%; }
 .np-tl__t:last-child { --tx: -100%; text-align: right; }
 .np-tl__t::before { content: ""; position: absolute; top: 0; left: 50%; width: 1px; height: 10px; background: var(--np-muted); }
@@ -360,7 +368,8 @@ html.sp-no-motion .np-marq__run.np-marq__dup { display: none; }
 @media (max-width: 781px) {
 	.np-header { grid-template-columns: 1fr auto auto; height: 64px; padding-inline: 20px; gap: 12px; }
 	.np-nav { order: 3; justify-self: end; }
-	.np-header .np-btns { order: 2; }
+	.np-header .np-hdr-r { order: 2; gap: 8px; }
+	.np-lang summary { width: 36px; height: 36px; }
 	.np-pill--hdr .wp-block-button__link { min-width: 0; height: 36px; padding: 0 16px; }
 	.np-hero__stage { display: block; padding-right: 0; min-height: 0; }
 	.np-hero__media { display: block; position: relative; margin-bottom: 36px; }
@@ -373,10 +382,10 @@ html.sp-no-motion .np-marq__run.np-marq__dup { display: none; }
 	.np-hero__act .np-btns, .np-hero__act .np-btn, .np-hero__act .np-btn .wp-block-button__link { width: 100%; justify-content: space-between; box-sizing: border-box; }
 	.np-tl { width: auto; margin: 32px 24px 48px; max-width: none; }
 	.np-tl__list { display: grid; grid-template-columns: repeat(6, 1fr); height: auto; }
-	.np-tl__t, .np-tl__t:first-child, .np-tl__t:last-child { position: relative; left: auto; --tx: 0; transform: none; text-align: center; }
+	.np-tl__t, .np-tl__t:first-child, .np-tl__t:last-child { position: relative; left: auto; --tx: 0; transform: none; text-align: center; white-space: normal; width: auto; }
 	.np-tl__t::before, .np-tl__t:first-child::before, .np-tl__t:last-child::before { left: 50%; right: auto; }
 	.np-tl__t a, .np-tl__t:first-child a, .np-tl__t:last-child a { align-items: center; padding: 16px 1px 0; }
-	.np-tl__l { font-size: 0.6875rem; hyphens: auto; overflow-wrap: anywhere; }
+	.np-tl__t .np-tl__l { font-size: 0.6875rem; hyphens: auto; overflow-wrap: anywhere; }
 	.np-problem { padding: 72px 0; }
 	.np-wrap { padding-inline: 20px; }
 	.np-problem__row { padding-inline: 20px; }

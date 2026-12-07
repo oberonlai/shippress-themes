@@ -317,6 +317,7 @@ return array(
 	'me_tk_eb' => 'Woche für Woche',
 	'me_tk_h' => 'Was wir tun, was Sie tun, was Sie bekommen.',
 	'menu_label' => 'Hauptmenü',
+	'lang_label' => 'Sprache',
 	'nav_about' => 'Über uns',
 	'nav_cases' => 'Fälle',
 	'nav_contact' => 'Kontakt',

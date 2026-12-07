@@ -317,6 +317,7 @@ return array(
 	'me_tk_eb' => 'Semaine par semaine',
 	'me_tk_h' => 'Ce que nous faisons, ce que vous faites, ce que vous obtenez.',
 	'menu_label' => 'Menu principal',
+	'lang_label' => 'Langue',
 	'nav_about' => 'À propos',
 	'nav_cases' => 'Cas',
 	'nav_contact' => 'Contact',

@@ -317,6 +317,7 @@ return array(
 	'me_tk_eb' => '逐週',
 	'me_tk_h' => '我們做什麼，你做什麼，你得到什麼。',
 	'menu_label' => '主選單',
+	'lang_label' => '語言',
 	'nav_about' => '關於',
 	'nav_cases' => '案例',
 	'nav_contact' => '聯絡',

@@ -317,6 +317,7 @@ return array(
 	'me_tk_eb' => '週ごとに',
 	'me_tk_h' => 'こちらがすること、あなたがすること、手元に残るもの。',
 	'menu_label' => 'メインメニュー',
+	'lang_label' => '言語',
 	'nav_about' => '私たち',
 	'nav_cases' => '事例',
 	'nav_contact' => '連絡',
