@@ -17,9 +17,11 @@
 <figure class="wp-block-image size-full np-hero__k1"><img src="<?php echo nedan_partners_img( 'k1.webp' ); ?>" alt="<?php echo nedan_partners_a( 'alt_k1' ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group -->
-<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"np-hero__k2"} -->
+<!-- wp:group {"className":"np-hero__k2w sp-parallax","layout":{"type":"default"}} -->
+<div class="wp-block-group np-hero__k2w sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"np-hero__k2"} -->
 <figure class="wp-block-image size-full np-hero__k2"><img src="<?php echo nedan_partners_img( 'k2.webp' ); ?>" alt="<?php echo nedan_partners_a( 'alt_k2' ); ?>"/></figure>
 <!-- /wp:image --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"np-hero__panel","layout":{"type":"default"}} -->
 <div class="wp-block-group np-hero__panel"><!-- wp:paragraph {"className":"np-eyebrow"} -->

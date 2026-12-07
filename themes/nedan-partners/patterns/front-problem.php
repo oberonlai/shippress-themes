@@ -12,9 +12,11 @@
 <section id="problem" class="wp-block-group alignfull np-problem">
 <!-- wp:group {"className":"np-wrap np-problem__row sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group np-wrap np-problem__row sp-stagger"><!-- wp:group {"className":"np-problem__a1 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
-<div class="wp-block-group np-problem__a1 sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"np-photo"} -->
+<div class="wp-block-group np-problem__a1 sp-reveal sp-reveal--up"><!-- wp:group {"className":"np-par np-par--a1 sp-parallax","layout":{"type":"default"}} -->
+<div class="wp-block-group np-par np-par--a1 sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"np-photo"} -->
 <figure class="wp-block-image size-full np-photo"><img src="<?php echo nedan_partners_img( 'a1.webp' ); ?>" alt="<?php echo nedan_partners_a( 'alt_a1' ); ?>"/></figure>
 <!-- /wp:image --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"np-problem__text sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group np-problem__text sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"np-eyebrow"} -->
@@ -39,9 +41,11 @@
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"np-problem__a2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
-<div class="wp-block-group np-problem__a2 sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"np-photo"} -->
+<div class="wp-block-group np-problem__a2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"np-par np-par--a2 sp-parallax","layout":{"type":"default"}} -->
+<div class="wp-block-group np-par np-par--a2 sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"np-photo"} -->
 <figure class="wp-block-image size-full np-photo"><img src="<?php echo nedan_partners_img( 'a2.webp' ); ?>" alt="<?php echo nedan_partners_a( 'alt_a2' ); ?>"/></figure>
 <!-- /wp:image --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 </section>
