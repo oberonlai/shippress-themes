@@ -466,6 +466,7 @@ Each theme is a complete, standalone WordPress **block theme** (full-site editin
 <tr>
 <td align="center" valign="top" width="33%"><a href="themes/nami-staffing"><img src="https://shots.codotx.com/nami-staffing/home-desktop.webp" width="260" alt="Nami Staffing"></a><br><a href="themes/nami-staffing">Nami Staffing</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/naru-clinic"><img src="https://shots.codotx.com/naru-clinic/home-desktop.webp" width="260" alt="Naru Clinic"></a><br><a href="themes/naru-clinic">Naru Clinic</a></td>
+<td align="center" valign="top" width="33%"><a href="themes/nedan-partners"><img src="https://shots.codotx.com/nedan-partners/home-desktop.webp" width="260" alt="Nedan Partners"></a><br><a href="themes/nedan-partners">Nedan Partners</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/neiro-hall"><img src="https://shots.codotx.com/neiro-hall/home-desktop.webp" width="260" alt="Neiro Hall"></a><br><a href="themes/neiro-hall">Neiro Hall</a></td>
 </tr>
 <tr>
