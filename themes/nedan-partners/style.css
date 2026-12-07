@@ -85,7 +85,6 @@ body::before {
 
 /* shared bits */
 .np-wrap { max-width: 1320px; margin-inline: auto; padding-inline: 60px; box-sizing: content-box; }
-.np-wrap { width: auto; max-width: calc(1320px - 120px); }
 .np-eyebrow { display: flex; align-items: center; gap: 10px; margin: 0; font-size: 0.875rem; line-height: 1.5; color: var(--np-muted); }
 .np-eyebrow::before { content: ""; flex: none; width: 6px; height: 6px; border-radius: 50%; background: var(--np-dot); }
 .np-h2 { margin: 20px 0 24px; font-size: 1.5rem; font-weight: 500; line-height: 1.6; }
@@ -285,7 +284,9 @@ html.sp-no-motion .np-marq__run[aria-hidden="true"] { display: none; }
 .np-row__m { min-width: 0; }
 .np-row__img { margin: 0; }
 .np-row__img img { width: 160px; height: 107px; object-fit: cover; }
-.np-news { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; margin-top: 64px; padding: 40px; border-radius: 8px; background: #fff; }
+/* the wrapper (not the first child) carries the gap: WP zeroes first-child margins in flow groups */
+.np-notes > .np-wrap + .np-wrap { margin-top: 64px; }
+.np-news { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; padding: 40px; border-radius: 8px; background: #fff; }
 .np-news__h { margin: 0 0 8px; font-size: 1.25rem; font-weight: 500; line-height: 1.5; }
 .np-news__p { margin: 0; font-size: 1rem; color: var(--np-muted); }
 .np-news__form .sp-newsletter-fallback { display: grid; grid-template-columns: 1fr auto; gap: 8px 12px; align-items: end; }
@@ -294,7 +295,7 @@ html.sp-no-motion .np-marq__run[aria-hidden="true"] { display: none; }
 
 /* footer */
 .np-f { background: var(--np-deep); color: #fff; padding: 96px 0 40px; }
-.np-f__top { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 48px; max-width: 1200px; margin-inline: auto; padding-inline: 60px; box-sizing: content-box; }
+.np-f__top { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 48px; max-width: 1320px; margin-inline: auto; padding-inline: 60px; box-sizing: content-box; }
 .np-brand--f { color: #fff; }
 .np-brand--f:hover { color: #fff; }
 .np-f__p { margin: 12px 0 0; font-size: 0.875rem; line-height: 1.6; color: rgba(255, 255, 255, 0.78); }
@@ -303,7 +304,7 @@ html.sp-no-motion .np-marq__run[aria-hidden="true"] { display: none; }
 .np-f__h { margin: 0 0 16px; font-size: 0.875rem; font-weight: 600; color: #fff; }
 .np-f__list { list-style: none; margin: 0; padding: 0; font-size: 0.875rem; line-height: 2; }
 .np-f__list a { color: rgba(255, 255, 255, 0.78); text-decoration: none; }
-.np-f__bottom { display: flex; justify-content: space-between; gap: 24px; max-width: 1200px; margin: 64px auto 0; padding: 24px 60px 0; border-top: 1px solid rgba(255, 255, 255, 0.14); box-sizing: content-box; }
+.np-f__bottom { display: flex; justify-content: space-between; gap: 24px; max-width: 1320px; margin: 64px auto 0; padding: 24px 60px 0; border-top: 1px solid rgba(255, 255, 255, 0.14); box-sizing: content-box; }
 .np-f__c { margin: 0; font-size: 0.8125rem; color: rgba(255, 255, 255, 0.7); }
 .np-f__c a { color: inherit; }
 
