@@ -28,7 +28,30 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 All photographs are generated for this theme and released under GPL v2 or later.
 
+* assets/images/01-hero-desk-light.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/02-hero-onesheet.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/03-hero-script.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/04-show-hosts-row.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/05-host-recording.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/06-kit-desk-sheet.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/07-onesheet-flatlay.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/08-script-pencil.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/09-listener-commute.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/10-sales-call.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/11-mixing-console.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/12-studio-window.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/13-portrait-mara.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/14-case-saas.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/15-case-logistics.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/16-case-fintech.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/17-desk-team.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/18-headphones-shelf.webp: photograph generated for this theme, released under GPL v2 or later.
+
 == Changelog ==
 
 = 1.0.0 =
 * First release.
+
+== Copyright ==
+
+Baitai Desk, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1.
