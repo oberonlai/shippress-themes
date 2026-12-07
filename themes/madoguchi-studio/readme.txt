@@ -28,7 +28,24 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 All photographs are generated for this theme and released under GPL v2 or later.
 
+* assets/images/01-evening-counter.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/02-merged-window.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/03-appointment-slip.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/04-pictogram-form.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/05-double-queue.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/06-window-three.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/07-blueprint-wall.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/08-researcher.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/13-old-new-forms.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/16-slip-trays.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/13-old-new-forms.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
+* assets/images/demo/16-slip-trays.webp: copy of the photograph above for the demo import, released under GPL v2 or later.
+
 == Changelog ==
 
 = 1.0.0 =
 * First release.
+
+== Copyright ==
+
+Madoguchi Studio, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1.
