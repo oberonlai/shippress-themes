@@ -43,9 +43,9 @@ All photographs were generated with AI for this theme and are released under CC0
 - assets/images/c3.webp (home case row 2); GPL-2.0-or-later / CC0
 - assets/images/c4.webp (home case row 3); GPL-2.0-or-later / CC0
 - assets/images/d1.webp (home diagnostic); GPL-2.0-or-later / CC0
-- assets/images/o1.webp (spare: empty studio, for inner page heads); GPL-2.0-or-later / CC0
-- assets/images/t1.webp (spare: team around the table, for inner page bodies); GPL-2.0-or-later / CC0
-- assets/images/f1.webp (spare: building entrance, for the contact page head); GPL-2.0-or-later / CC0
+- assets/images/o1.webp (About and Team heads, Team band, Notes head); GPL-2.0-or-later / CC0
+- assets/images/t1.webp (Team head, About row, Cases row); GPL-2.0-or-later / CC0
+- assets/images/f1.webp (Contact head); GPL-2.0-or-later / CC0
 - assets/images/demo/n1.webp (sample post 1 featured image); GPL-2.0-or-later / CC0
 - assets/images/demo/n2.webp (sample post 2 featured image); GPL-2.0-or-later / CC0
 - assets/images/demo/n3.webp (sample post 3 featured image); GPL-2.0-or-later / CC0
@@ -54,7 +54,7 @@ All photographs were generated with AI for this theme and are released under CC0
 == Changelog ==
 
 = 1.0.0 =
-* First release: home page (English).
+* First release: home page and inner pages (About, Method, Diagnostic, Fees, Cases, Team, FAQ, Contact, Newsletter, Privacy, Notes, one article), English.
 
 == Copyright ==
 

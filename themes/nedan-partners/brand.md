@@ -33,3 +33,6 @@ Four notes: "Why three tiers are one guess too many", "Grandfathering without ap
 
 ## Visual language
 Pale glowing ground (#F0F1F2 with cool and warm washes), solid slate (#3A4654) panels and band, deep slate (#2B3440) footer, mist (#DCE1E6) diagnostic band, one small accent (#B07A3A) for the timeline and dots only. Manrope (headings, light) and Public Sans (text). Documentary, high-key, low-saturation photographs of working sessions; no cutouts. Signature techniques: bleeding outline cell track, fixed note chip, pale glow ground.
+
+## Inner pages (en)
+About (studio, who we work with, three habits as an outline cell track, photo-text-photo studio row) - Method (six-week line plus six cells, one per week, with anchors week-1 to week-6) - Diagnostic (three-cell track, EUR 650 and its credit rule, booking block with the form slot and an email fallback) - Fees (four-cell track with prices, the six-row fee table, what is not included) - Cases (four long rows) - Team (six ruled rows, full-width studio photo) - FAQ (ten questions) - Contact (address, hours, form slot, how to get here) - Newsletter (subscribe card with the email slot; without a plugin it opens the email app and says the subscription is not complete yet) - Privacy (plain text) - Notes index, one article (Why three tiers are one guess too many), category and tag archives.
