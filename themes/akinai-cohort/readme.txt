@@ -28,6 +28,20 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 
 All photographs are generated for this theme and released under GPL v2 or later.
 
+* assets/images/img-01-hero-rail.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-02-owner-boutique.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-03-owner-homeware.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-04-owner-stationery.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-05-line-shirting.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-06-line-mugs.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-07-line-notebooks.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-08-line-soaps.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-09-line-tea.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-10-line-scarves.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-11-two-owners-sheet.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-12-rail-room.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-16-order-hands.webp: photograph generated for this theme, released under GPL v2 or later.
+
 == Copyright ==
 
 Akinai Cohort, (C) 2026 ShipPress. Distributed under the terms of the GNU General Public License v2 or later.
