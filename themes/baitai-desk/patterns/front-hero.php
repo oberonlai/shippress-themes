@@ -140,8 +140,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
-<!-- /wp:group --><!-- wp:group {"className":"bd-shows__set","layout":{"type":"default"}} -->
-<div class="wp-block-group bd-shows__set" aria-hidden="true"><!-- wp:group {"className":"bd-show","layout":{"type":"default"}} -->
+<!-- /wp:group --><!-- wp:group {"className":"bd-shows__set bd-shows__set--copy","layout":{"type":"default"}} -->
+<div class="wp-block-group bd-shows__set bd-shows__set--copy"><!-- wp:group {"className":"bd-show","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-show"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"bd-show__av bd-show__av--1"} -->
 <figure class="wp-block-image size-full bd-show__av bd-show__av--1"><img src="<?php echo baitai_desk_img( '04-show-hosts-row.webp' ); ?>" alt=""/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"bd-show__body","layout":{"type":"default"}} -->

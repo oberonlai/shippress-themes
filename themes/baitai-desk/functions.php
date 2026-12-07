@@ -54,3 +54,12 @@ function baitai_desk_pattern_categories() {
 	);
 }
 add_action( 'init', 'baitai_desk_pattern_categories' );
+
+/* The marquee's second copy is decoration for the loop: hide it from assistive tech at render time
+   (aria-hidden is not a core/group attribute, so it cannot live in the saved block markup). */
+add_filter( 'render_block_core/group', function ( $html ) {
+	if ( false !== strpos( $html, 'bd-shows__set--copy' ) ) {
+		$html = preg_replace( '/<div class="([^"]*bd-shows__set--copy[^"]*)"/', '<div class="$1" aria-hidden="true"', $html, 1 );
+	}
+	return $html;
+} );

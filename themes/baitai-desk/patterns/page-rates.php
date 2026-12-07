@@ -90,7 +90,7 @@
 <h2 class="wp-block-heading bd-h2 bd-rule">The rate table</h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-body bd-rates__note"} -->
 <p class="bd-body bd-rates__note">Slot, length, placement, price per episode, and price per quarter of four episodes sit in one table. Pre-roll, 15 seconds, opening of the episode, €280 per episode. Mid-roll, 60 seconds, inside the episode, €640 per episode, or €2,300 as the quarter package of four episodes. Mid-roll host-read, 90 seconds, inside the episode, €820 per episode. Post-roll, 30 seconds, after the episode, €190 per episode.</p>
-<!-- /wp:paragraph --><!-- wp:table {"hasFixedLayout":false,"className":"bd-table"} -->
+<!-- /wp:paragraph --><!-- wp:html -->
 <figure class="wp-block-table bd-table"><table><thead><tr><th>Slot</th><th>Length</th><th>Placement</th><th class="bd-price">Per episode</th><th class="bd-price">Per quarter (4 ep.)</th></tr></thead><tbody>
 <tr><td data-label="Slot">Pre-roll</td><td data-label="Length">15 s</td><td data-label="Placement">Pre-roll</td><td class="bd-price" data-label="Per episode">€280</td><td class="bd-price" data-label="Per quarter (4 ep.)">—</td></tr>
 <tr><td data-label="Slot">Mid-roll</td><td data-label="Length">60 s</td><td data-label="Placement">Mid-roll</td><td class="bd-price" data-label="Per episode">€640</td><td class="bd-price" data-label="Per quarter (4 ep.)">€2,300</td></tr>
@@ -99,7 +99,7 @@
 <tr><td data-label="Slot">Episode presenting sponsor</td><td data-label="Length">Episode</td><td data-label="Placement">Presenting</td><td class="bd-price" data-label="Per episode">€1,450</td><td class="bd-price" data-label="Per quarter (4 ep.)">—</td></tr>
 <tr><td data-label="Slot">Quarter package</td><td data-label="Length">60 s mid-roll</td><td data-label="Placement">Four episodes</td><td class="bd-price" data-label="Per episode">—</td><td class="bd-price" data-label="Per quarter (4 ep.)">€2,300</td></tr>
 </tbody></table></figure>
-<!-- /wp:table --><!-- wp:paragraph {"className":"bd-body bd-rates__note"} -->
+<!-- /wp:html --><!-- wp:paragraph {"className":"bd-body bd-rates__note"} -->
 <p class="bd-body bd-rates__note">Episode presenting sponsor, the episode as a whole, €1,450 per episode. The quarter line is the only package price on the card. Other slots are booked per episode at the figure in the per-episode column. All prices are in euros. The card does not list a range.</p>
 <!-- /wp:paragraph --><!-- wp:buttons {"className":"bd-cta"} -->
 <div class="wp-block-buttons bd-cta"><!-- wp:button -->
