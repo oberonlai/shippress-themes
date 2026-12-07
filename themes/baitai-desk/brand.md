@@ -28,7 +28,7 @@ Seven people cover the work: the rate desk, sponsor accounts, show onboarding, s
 - **Aiyana Moreau** - Kit design. Designs the host-desk sheet, the sponsor one-sheet and the script page.
 
 ## Shows on the desk (12, fictional)
-Ledger Hours, Fleet Notes, Stack & Margin, The Procurement Room, Quiet Compliance, Shift Report, Unit Economics Weekly, The Freight Desk (and four more).
+Ledger Hours, Fleet Notes, Stack & Margin, The Procurement Room, Quiet Compliance, Shift Report, Unit Economics Weekly, The Freight Desk (and four more). Show cards: Ledger Hours B2B finance 38 eps, Fleet Notes logistics 41, Stack & Margin SaaS 52, The Procurement Room purchasing 33, Quiet Compliance risk 29, Shift Report operations 27, Unit Economics Weekly SaaS finance 46, The Freight Desk logistics 35.
 
 ## Rates (per episode, EUR)
 - Pre-roll 15 s: EUR 280
