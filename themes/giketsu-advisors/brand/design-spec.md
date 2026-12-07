@@ -161,7 +161,7 @@ First-screen saturation: see §3 (reference ≈3 % → limit 3 %, target ≤2 %)
 ## 7. Type (font_direction: serif)
 
 - **Latin display / headings:** Source Serif 4 (variable, wght 200–900, opsz 8–60; roman + italic). **Latin body / nav / labels / buttons:** IBM Plex Sans (400, 500, 700; roman + 400 italic) — Georgeson pairs a sans body (Arial) with display headings, Hermes a serif display; we follow the row. Both self-hosted woff2 in `assets/fonts/`, declared in theme.json `settings.typography.fontFamilies` with `fontFace` (editor iframe and front end load the same files); listed in theme-meta `fonts[].files` with license (OFL) + `licenseFile`; family names in readme.txt.
-- **CJK (Mincho serif):** headings **Noto Serif TC** (zh-TW subset) / **Noto Serif JP** (ja subset), bundled subset woff2 in theme.json fontFace (Hokuto/Hada subset workaround; the zh subset script is broken). CJK body uses system 明體 only (no bundled CJK font in body stacks, no Japanese font in the zh stack). style.css uses `:lang(` → copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it.
+- **CJK (Mincho serif):** headings **Noto Serif TC** (zh-TW subset) / **Noto Serif JP** (ja subset), bundled subset woff2 in theme.json fontFace (Hokuto/Hada subset workaround; the zh subset script is broken). CJK body uses system Mincho serif only (no bundled CJK font in body stacks, no Japanese font in the zh stack). style.css uses `:lang(` → copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it.
 - **Stacks:**
   - heading en/fr/de: `"Source Serif 4", Georgia, "Times New Roman", serif`
   - body en/fr/de: `"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Arial, sans-serif`
