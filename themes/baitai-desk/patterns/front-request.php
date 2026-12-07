@@ -12,31 +12,31 @@
 <section id="request" class="wp-block-group alignfull bd-sec bd-request"><!-- wp:group {"className":"bd-sec__in bd-panel","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-sec__in bd-panel"><!-- wp:group {"className":"bd-panel__text","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-panel__text"><!-- wp:paragraph {"className":"bd-micro"} -->
-<p class="bd-micro">● One way in</p>
+<p class="bd-micro"><?php echo wp_kses_post( baitai_desk_t( 'k4238481d' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"bd-h2 bd-rule"} -->
-<h2 class="wp-block-heading bd-h2 bd-rule">Request the sample kit</h2>
+<h2 class="wp-block-heading bd-h2 bd-rule"><?php echo wp_kses_post( baitai_desk_t( 'k2f85d7f9' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-body"} -->
-<p class="bd-body">Mara Lindqvist, on the rate desk, reads each request. If the show is under 3,000 verified listeners, the fit check will say so.</p>
+<p class="bd-body"><?php echo wp_kses_post( baitai_desk_t( 'kd563bdec' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:list {"className":"bd-receive"} -->
 <ul class="wp-block-list bd-receive"><!-- wp:list-item -->
-<li>The host-desk sheet for your episode</li>
+<li><?php echo wp_kses_post( baitai_desk_t( 'k0cbff686' ) ); ?></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>The sponsor one-sheet with the published slot price</li>
+<li><?php echo wp_kses_post( baitai_desk_t( 'k1a242efe' ) ); ?></li>
 <!-- /wp:list-item --><!-- wp:list-item -->
-<li>The mid-roll script with the length marked</li>
+<li><?php echo wp_kses_post( baitai_desk_t( 'k80e39d1f' ) ); ?></li>
 <!-- /wp:list-item --></ul>
 <!-- /wp:list --><!-- wp:group {"className":"bd-person","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-person"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"bd-person__img"} -->
-<figure class="wp-block-image size-full bd-person__img"><img src="<?php echo baitai_desk_img( '13-portrait-mara.webp' ); ?>" alt="Mara Lindqvist, in her forties, seated at her desk"/></figure>
+<figure class="wp-block-image size-full bd-person__img"><img src="<?php echo baitai_desk_img( '13-portrait-mara.webp' ); ?>" alt="<?php echo esc_attr( baitai_desk_t( 'a9676b50b' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"bd-person__name"} -->
-<p class="bd-person__name"><strong>Mara Lindqvist</strong><br>Founder, rate desk</p>
+<p class="bd-person__name"><strong><?php echo wp_kses_post( baitai_desk_t( 'k149d25b5' ) ); ?></strong><br><?php echo wp_kses_post( baitai_desk_t( 'k762d7783' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"bd-formcard","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-formcard"><?php
 ob_start(); ?>
 <!-- wp:paragraph {"className":"bd-body bd-formcard__note"} -->
-<p class="bd-body bd-formcard__note">Send the show name, your work email and your average listeners per episode. The desk replies within two working days.</p>
+<p class="bd-body bd-formcard__note"><?php echo wp_kses_post( baitai_desk_t( 'k0f4cb67f' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"className":"bd-cta"} -->
 <div class="wp-block-buttons bd-cta"><!-- wp:button -->

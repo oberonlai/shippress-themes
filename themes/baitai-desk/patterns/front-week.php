@@ -11,49 +11,49 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"bd-sec bd-sec--white bd-week","layout":{"type":"default"},"anchor":"week"} -->
 <section id="week" class="wp-block-group alignfull bd-sec bd-sec--white bd-week"><!-- wp:group {"className":"bd-sec__in","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-sec__in"><!-- wp:paragraph {"className":"bd-micro"} -->
-<p class="bd-micro">● How a desk week runs</p>
+<p class="bd-micro"><?php echo wp_kses_post( baitai_desk_t( 'k72eefa93' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"bd-h2 bd-rule"} -->
-<h2 class="wp-block-heading bd-h2 bd-rule">Monday to Thursday on the desk</h2>
+<h2 class="wp-block-heading bd-h2 bd-rule"><?php echo wp_kses_post( baitai_desk_t( 'kbdf72b2c' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:group {"className":"bd-steps sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-steps sp-stagger">
 <!-- wp:group {"className":"bd-step sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-step sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"bd-step__img"} -->
-<figure class="wp-block-image size-full bd-step__img"><img src="<?php echo baitai_desk_img( '10-sales-call.webp' ); ?>" alt="An account lead on a video call, seated at a desk"/></figure>
+<figure class="wp-block-image size-full bd-step__img"><img src="<?php echo baitai_desk_img( '10-sales-call.webp' ); ?>" alt="<?php echo esc_attr( baitai_desk_t( 'a97329fad' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"bd-step__n"} -->
 <p class="bd-step__n">01</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"bd-h3 bd-h3--step"} -->
-<h3 class="wp-block-heading bd-h3 bd-h3--step">Fit check</h3>
+<h3 class="wp-block-heading bd-h3 bd-h3--step"><?php echo wp_kses_post( baitai_desk_t( 'kb2a79187' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-step__p"} -->
-<p class="bd-step__p">Monday is for fit checks. A show gets a 30-minute call on listeners, slot count, and whether the host will hold a published price. Desk hours are 09:00–17:30 CET. Under 3,000 verified listeners, the call stops.</p>
+<p class="bd-step__p"><?php echo wp_kses_post( baitai_desk_t( 'kf1b75cff' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"bd-step sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-step sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"bd-step__n"} -->
 <p class="bd-step__n">02</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"bd-h3 bd-h3--step"} -->
-<h3 class="wp-block-heading bd-h3 bd-h3--step">Kit build</h3>
+<h3 class="wp-block-heading bd-h3 bd-h3--step"><?php echo wp_kses_post( baitai_desk_t( 'k07171275' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-step__p"} -->
-<p class="bd-step__p">Tuesday is kit work. Aiyana Moreau lays out the host-desk sheet and the sponsor one-sheet. Kenji Oduya marks the mid-roll script to the slot length on the card. This work sits in week 1 and week 2.</p>
+<p class="bd-step__p"><?php echo wp_kses_post( baitai_desk_t( 'k2518ae13' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"bd-step sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-step sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"bd-step__img"} -->
-<figure class="wp-block-image size-full bd-step__img"><img src="<?php echo baitai_desk_img( '11-mixing-console.webp' ); ?>" alt="Hands adjusting levels on a small mixing console"/></figure>
+<figure class="wp-block-image size-full bd-step__img"><img src="<?php echo baitai_desk_img( '11-mixing-console.webp' ); ?>" alt="<?php echo esc_attr( baitai_desk_t( 'a62cba6c7' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"bd-step__n"} -->
 <p class="bd-step__n">03</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"bd-h3 bd-h3--step"} -->
-<h3 class="wp-block-heading bd-h3 bd-h3--step">Sponsor outreach</h3>
+<h3 class="wp-block-heading bd-h3 bd-h3--step"><?php echo wp_kses_post( baitai_desk_t( 'kc2ddfe08' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-step__p"} -->
-<p class="bd-step__p">Wednesday is sponsor outreach. Tobias Achterberg sends the one-sheet with the slot and the published price. He does not open a side rate. For a new show, outreach runs from week 2 to week 4.</p>
+<p class="bd-step__p"><?php echo wp_kses_post( baitai_desk_t( 'k80b28aee' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"bd-step sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-step sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"bd-step__n"} -->
 <p class="bd-step__n">04</p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"bd-h3 bd-h3--step"} -->
-<h3 class="wp-block-heading bd-h3 bd-h3--step">Reads and reporting</h3>
+<h3 class="wp-block-heading bd-h3 bd-h3--step"><?php echo wp_kses_post( baitai_desk_t( 'kb39db66a' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-step__p"} -->
-<p class="bd-step__p">Thursday covers reads already sold and the report after each episode. The script is checked against the slot length. The report goes out within 7 days. Friday is the writing day, and the desk is closed.</p>
+<p class="bd-step__p"><?php echo wp_kses_post( baitai_desk_t( 'kc2553c9d' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 </div>

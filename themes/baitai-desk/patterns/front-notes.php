@@ -11,9 +11,9 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"bd-sec bd-sec--white bd-notes","layout":{"type":"default"},"anchor":"notes"} -->
 <section id="notes" class="wp-block-group alignfull bd-sec bd-sec--white bd-notes"><!-- wp:group {"className":"bd-sec__in","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-sec__in"><!-- wp:paragraph {"className":"bd-micro"} -->
-<p class="bd-micro">● Case notes</p>
+<p class="bd-micro"><?php echo wp_kses_post( baitai_desk_t( 'k2e163311' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"bd-h2 bd-rule"} -->
-<h2 class="wp-block-heading bd-h2 bd-rule">Prices that held, show by show</h2>
+<h2 class="wp-block-heading bd-h2 bd-rule"><?php echo wp_kses_post( baitai_desk_t( 'k27cb8ed0' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:query {"queryId":2,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"className":"bd-cards"} -->
 <div class="wp-block-query bd-cards"><!-- wp:post-template {"className":"sp-stagger","layout":{"type":"default"}} -->
 <!-- wp:group {"className":"bd-note sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -28,9 +28,9 @@
 <!-- /wp:query --><!-- wp:group {"className":"bd-news","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-news"><!-- wp:group {"className":"bd-news__text","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-news__text"><!-- wp:heading {"level":3,"className":"bd-h3"} -->
-<h3 class="wp-block-heading bd-h3">Rate Notes</h3>
+<h3 class="wp-block-heading bd-h3"><?php echo wp_kses_post( baitai_desk_t( 'k6b0e2765' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-body"} -->
-<p class="bd-body">The waitlist is for the 2027 rate card. Leave an email and send it from your mail app. You are not subscribed yet.</p>
+<p class="bd-body"><?php echo wp_kses_post( baitai_desk_t( 'kf1622849' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"bd-news__form","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-news__form"><?php echo shippress_form_slot( array(

@@ -11,18 +11,18 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"bd-sec bd-problem","layout":{"type":"default"},"anchor":"problem"} -->
 <section id="problem" class="wp-block-group alignfull bd-sec bd-problem"><!-- wp:group {"className":"bd-sec__in bd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-sec__in bd-split"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"bd-split__img"} -->
-<figure class="wp-block-image size-full bd-split__img"><img src="<?php echo baitai_desk_img( '05-host-recording.webp' ); ?>" alt="Host mid-sentence at a microphone, lit from the side"/></figure>
+<figure class="wp-block-image size-full bd-split__img"><img src="<?php echo baitai_desk_img( '05-host-recording.webp' ); ?>" alt="<?php echo esc_attr( baitai_desk_t( 'a55b82afa' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"bd-split__text","layout":{"type":"default"}} -->
 <div class="wp-block-group bd-split__text"><!-- wp:paragraph {"className":"bd-micro"} -->
-<p class="bd-micro">● The problem</p>
+<p class="bd-micro"><?php echo wp_kses_post( baitai_desk_t( 'k8d337f84' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"bd-h2 bd-rule"} -->
-<h2 class="wp-block-heading bd-h2 bd-rule">Listeners are already there. The price is not.</h2>
+<h2 class="wp-block-heading bd-h2 bd-rule"><?php echo wp_kses_post( baitai_desk_t( 'ke1aa5fd8' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"bd-body"} -->
-<p class="bd-body">A B2B show can ship episode after episode and still sell the mid-roll for whatever a sponsor offers that month. No one holds a rate card, so a 60-second read drifts, or it is given away to keep a relationship warm.</p>
+<p class="bd-body"><?php echo wp_kses_post( baitai_desk_t( 'k57ad6d62' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"bd-body"} -->
-<p class="bd-body">Listeners are not the missing piece. The desk takes shows that already clear 3,000 verified listeners an episode. What is missing is four named slots, priced before the recording, and someone who will turn down one more.</p>
+<p class="bd-body"><?php echo wp_kses_post( baitai_desk_t( 'k23663481' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"bd-body"} -->
-<p class="bd-body">Free reads cost the most. The Freight Desk came in to clear them. Ledger Hours had been at €150 for a mid-roll; the same slot on this card is €640. The change is one written price, used every episode.</p>
+<p class="bd-body"><?php echo wp_kses_post( baitai_desk_t( 'k2071b98a' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
