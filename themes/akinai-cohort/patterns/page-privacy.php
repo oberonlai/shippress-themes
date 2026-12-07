@@ -1,7 +1,7 @@
 <?php
 /**
  * Title: Page: Privacy
- * Slug: akinai-cohort/page-privacy-policy
+ * Slug: akinai-cohort/page-privacy
  * Categories: akinai-cohort
  * Inserter: no
  * Viewport Width: 1440

@@ -100,7 +100,7 @@
 <h3 class="wp-block-heading ak-rule__t">One rail</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"ak-rule__b"} -->
-<p class="ak-rule__b">if a line is under discussion, it is on that rail, where you can handle the cloth.</p>
+<p class="ak-rule__b">If a line is under discussion, it is on that rail, where you can handle the cloth.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-rule sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -111,7 +111,7 @@
 <h3 class="wp-block-heading ak-rule__t">One order of questions</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"ak-rule__b"} -->
-<p class="ak-rule__b">cloth, then cost, then margin, then minimum, then lead time, then fit with the shop. The sheet answers some of these. The rail answers the rest. When both halves agree, the line can go on the order.</p>
+<p class="ak-rule__b">Cloth, then cost, then margin, then minimum, then lead time, then fit with the shop. The sheet answers some of these. The rail answers the rest. When both halves agree, the line can go on the order.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-rule sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -122,7 +122,7 @@
 <h3 class="wp-block-heading ak-rule__t">Nobody sells to you in the room</h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"ak-rule__b"} -->
-<p class="ak-rule__b">makers are not pitching, and the leads are not there as agents for a line.</p>
+<p class="ak-rule__b">Makers are not pitching, and the leads are not there as agents for a line.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-rule sp-reveal sp-reveal--up","layout":{"type":"default"}} -->

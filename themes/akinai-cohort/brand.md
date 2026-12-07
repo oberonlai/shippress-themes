@@ -62,3 +62,6 @@ hello@akinai-cohort.example (general); seats@akinai-cohort.example (seat request
 
 ## Pages
 Home (landing: one long conversion page with anchor menu and one repeated CTA "Reserve a seat"), About, The week, How a line is read, Fees & dates, Reserve a seat, Leads, Shop stories, FAQ, Contact, Newsletter (early-access letter), Privacy, Terms, Thanks, Journal (posts), one post.
+
+## Inner pages
+About, The week, How a line is read, Fees & dates, Reserve a seat, Leads, Shop stories, FAQ, Contact, The order-week letter (newsletter), Privacy, Terms and Thank you, plus the Journal list and one post ("Review Week dates for February to September 2027"). Every inner page except the legal and thank-you pages opens with the split head (text left, photo flush right, 420 px, slow parallax); Fees, The week and Reserve add the booking bar; the cobalt "Reserve a seat" band closes About, The week, How a line is read, Fees, Leads, Shop stories and FAQ. The line-card ticker returns on The week, How a line is read, Shop stories and Fees; the reading wheel on How a line is read (full), The week, Leads and About (compact).

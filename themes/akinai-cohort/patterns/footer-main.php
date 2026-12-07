@@ -56,7 +56,7 @@
 <div class="wp-block-group ak-fcol"><!-- wp:heading {"level":3,"className":"ak-fh"} -->
 <h3 class="wp-block-heading ak-fh">Legal and contact</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-fl"} -->
-<p class="ak-fl"><a href="/privacy-policy/">Privacy</a></p>
+<p class="ak-fl"><a href="/privacy/">Privacy</a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-fl"} -->
 <p class="ak-fl"><a href="/terms/">Terms</a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-fp"} -->

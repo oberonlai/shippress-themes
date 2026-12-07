@@ -41,6 +41,11 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/img-11-two-owners-sheet.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-12-rail-room.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-16-order-hands.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-13-lead-cloth.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-14-lead-cost.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-15-group-rail.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-17-shop-after.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-15-group-rail.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 
