@@ -11,59 +11,59 @@
 <!-- wp:group {"className":"ak-week","layout":{"type":"default"},"tagName":"section","align":"full"} -->
 <section id="week" class="wp-block-group alignfull ak-week"><!-- wp:group {"className":"ak-week__in","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-week__in"><!-- wp:paragraph {"className":"ak-tab"} -->
-<p class="ak-tab">The week</p>
+<p class="ak-tab"><?php echo wp_kses_post( akinai_cohort_t( 'kd40ce7f4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"ak-h2"} -->
-<h2 class="wp-block-heading ak-h2">Five days, one order</h2>
+<h2 class="wp-block-heading ak-h2"><?php echo wp_kses_post( akinai_cohort_t( 'k4d77da8b' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-sub"} -->
-<p class="ak-sub">Monday to Friday, doors at 09:15, lunch at 12:30 and the order desk from 16:00. Each day takes one or two of the six questions, and every day ends with a note you write for yourself.</p>
+<p class="ak-sub"><?php echo wp_kses_post( akinai_cohort_t( 'k84ee7f50' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"ak-days sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-days sp-stagger"><!-- wp:group {"className":"ak-day sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-day sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ak-day__d"} -->
-<p class="ak-day__d">MON</p>
+<p class="ak-day__d"><?php echo wp_kses_post( akinai_cohort_t( 'kb8a17e84' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"ak-day__t"} -->
-<h3 class="wp-block-heading ak-day__t">Cloth & make</h3>
+<h3 class="wp-block-heading ak-day__t"><?php echo wp_kses_post( akinai_cohort_t( 'k729f6220' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-day__p"} -->
-<p class="ak-day__p">Tomas Reyes opens the rail. You feel, weigh and pull every sample, and write down what each cloth really is.</p>
+<p class="ak-day__p"><?php echo wp_kses_post( akinai_cohort_t( 'k083560da' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-day__h"} -->
 <p class="ak-day__h">09:30–16:30</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ak-day sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-day sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ak-day__d"} -->
-<p class="ak-day__d">TUE</p>
+<p class="ak-day__d"><?php echo wp_kses_post( akinai_cohort_t( 'kefba4476' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"ak-day__t"} -->
-<h3 class="wp-block-heading ak-day__t">Cost & price</h3>
+<h3 class="wp-block-heading ak-day__t"><?php echo wp_kses_post( akinai_cohort_t( 'k32253bef' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-day__p"} -->
-<p class="ak-day__p">Priya Raman takes you from wholesale price to landed cost, line by line, with your own sell-through beside it.</p>
+<p class="ak-day__p"><?php echo wp_kses_post( akinai_cohort_t( 'k7ad4afc5' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-day__h"} -->
 <p class="ak-day__h">09:30–16:30</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ak-day sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-day sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ak-day__d"} -->
-<p class="ak-day__d">WED</p>
+<p class="ak-day__d"><?php echo wp_kses_post( akinai_cohort_t( 'ka9d1ea44' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"ak-day__t"} -->
-<h3 class="wp-block-heading ak-day__t">Margin & minimum</h3>
+<h3 class="wp-block-heading ak-day__t"><?php echo wp_kses_post( akinai_cohort_t( 'k2b251a65' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-day__p"} -->
-<p class="ak-day__p">Amara Okafor and Johan Lindqvist ask what a minimum does to your cash and your shelf, and what margin survives.</p>
+<p class="ak-day__p"><?php echo wp_kses_post( akinai_cohort_t( 'k7ddf1af8' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-day__h"} -->
 <p class="ak-day__h">09:30–16:30</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ak-day sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-day sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ak-day__d"} -->
-<p class="ak-day__d">THU</p>
+<p class="ak-day__d"><?php echo wp_kses_post( akinai_cohort_t( 'kd5c40649' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"ak-day__t"} -->
-<h3 class="wp-block-heading ak-day__t">Lead time & fit</h3>
+<h3 class="wp-block-heading ak-day__t"><?php echo wp_kses_post( akinai_cohort_t( 'k955aaadb' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-day__p"} -->
-<p class="ak-day__p">Mei Lin Ho reads the delivery window; Ines Albrecht asks whether each line fits the shop you already run.</p>
+<p class="ak-day__p"><?php echo wp_kses_post( akinai_cohort_t( 'k28f510b7' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-day__h"} -->
 <p class="ak-day__h">09:30–16:30</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ak-day sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-day sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ak-day__d"} -->
-<p class="ak-day__d">FRI</p>
+<p class="ak-day__d"><?php echo wp_kses_post( akinai_cohort_t( 'k680f07b9' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"ak-day__t"} -->
-<h3 class="wp-block-heading ak-day__t">Write the order</h3>
+<h3 class="wp-block-heading ak-day__t"><?php echo wp_kses_post( akinai_cohort_t( 'k7f711f00' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ak-day__p"} -->
-<p class="ak-day__p">A draft order read with a lead at the order desk, then the order you are ready to sign.</p>
+<p class="ak-day__p"><?php echo wp_kses_post( akinai_cohort_t( 'k55bc131e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ak-day__h"} -->
 <p class="ak-day__h">09:30–16:30</p>
 <!-- /wp:paragraph --></div>

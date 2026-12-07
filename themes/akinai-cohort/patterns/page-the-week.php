@@ -12,33 +12,33 @@
 <section class="wp-block-group alignfull ak-phead"><!-- wp:group {"className":"ak-phead__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-phead__grid"><!-- wp:group {"className":"ak-phead__text","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-phead__text"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Review Week</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k3e014371' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":1,"className":"ak-h1 ak-h1--inner"} -->
-<h1 class="wp-block-heading ak-h1 ak-h1--inner">The week</h1>
+<h1 class="wp-block-heading ak-h1 ak-h1--inner"><?php echo wp_kses_post( akinai_cohort_t( 'kd40ce7f4' ) ); ?></h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"ak-lead"} -->
-<p class="ak-lead">Review Week is five days in the Rail Room, Monday to Friday, with twelve owners and one sample rail.</p>
+<p class="ak-lead"><?php echo wp_kses_post( akinai_cohort_t( 'k81113730' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-phead__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-phead__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-phead__img"} -->
-<figure class="wp-block-image size-full ak-phead__img"><img src="<?php echo akinai_cohort_img( 'img-15-group-rail.webp' ); ?>" alt="Five shop owners around a white sample rail, mid-discussion, one pointing at a hanger."/></figure>
+<figure class="wp-block-image size-full ak-phead__img"><img src="<?php echo akinai_cohort_img( 'img-15-group-rail.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'a2290027c' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-booking","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-booking"><!-- wp:group {"className":"ak-booking__cell","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-booking__cell"><!-- wp:paragraph {"className":"ak-booking__label"} -->
-<p class="ak-booking__label">Next review week</p>
+<p class="ak-booking__label"><?php echo wp_kses_post( akinai_cohort_t( 'kb2920ee1' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-booking__value"} -->
-<p class="ak-booking__value">Week 14 · 8–12 Feb 2027</p>
+<p class="ak-booking__value"><?php echo wp_kses_post( akinai_cohort_t( 'k2030e9de' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-booking__cell","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-booking__cell"><!-- wp:paragraph {"className":"ak-booking__label"} -->
-<p class="ak-booking__label">Seats per week</p>
+<p class="ak-booking__label"><?php echo wp_kses_post( akinai_cohort_t( 'ka1f533a8' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-booking__value"} -->
 <p class="ak-booking__value">12</p>
@@ -46,7 +46,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-booking__cell","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-booking__cell"><!-- wp:paragraph {"className":"ak-booking__label"} -->
-<p class="ak-booking__label">Fee per seat</p>
+<p class="ak-booking__label"><?php echo wp_kses_post( akinai_cohort_t( 'ka94b9643' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-booking__value"} -->
 <p class="ak-booking__value">€1,450</p>
@@ -54,14 +54,14 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-booking__cell","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-booking__cell"><!-- wp:paragraph {"className":"ak-booking__label"} -->
-<p class="ak-booking__label">Where</p>
+<p class="ak-booking__label"><?php echo wp_kses_post( akinai_cohort_t( 'kb3c5b21d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-booking__value"} -->
-<p class="ak-booking__value">The Rail Room, Northbridge</p>
+<p class="ak-booking__value"><?php echo wp_kses_post( akinai_cohort_t( 'k19c81664' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-booking__cta"} -->
-<p class="ak-booking__cta"><a href="/reserve/">Reserve a seat →</a></p>
+<p class="ak-booking__cta"><a href="/reserve/"><?php echo wp_kses_post( akinai_cohort_t( 'k0b9b5ea3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
@@ -70,21 +70,21 @@
 <section class="wp-block-group alignfull ak-sec"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">A day in the week</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'kb2e0c675' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">The shape of a day</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'kdbc88d1b' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Doors open at 09:15, and the working day runs from 09:30 to 16:30.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'kf1b94ff4' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Every Review Week day follows the same clock. Doors open at 09:15. The morning read runs from 09:30 to 12:30, with that day's question on the sheet and on the rail. Lunch is 12:30 to 13:15. The afternoon rail runs from 13:15 to 16:00, when you go back to the cloth with what the morning turned up. From 16:00 to 16:30 there is a thirty-minute order desk: you write what you decided that day, and a lead is there if you want the draft read.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k35698e2f' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">The week itself is 09:30–16:30. On other weekdays the studio office is open 09:00–17:30. The room is closed on weekends and on public holidays. You do not order on the way in. You order when the questions are finished.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k45476711' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-clock","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-clock"><!-- wp:group {"className":"ak-clock__row","layout":{"type":"default"}} -->
@@ -92,7 +92,7 @@
 <p class="ak-clock__t">09:15</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-clock__w"} -->
-<p class="ak-clock__w">Doors open</p>
+<p class="ak-clock__w"><?php echo wp_kses_post( akinai_cohort_t( 'k17e8c02f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-clock__row","layout":{"type":"default"}} -->
@@ -100,7 +100,7 @@
 <p class="ak-clock__t">09:30–12:30</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-clock__w"} -->
-<p class="ak-clock__w">Morning read</p>
+<p class="ak-clock__w"><?php echo wp_kses_post( akinai_cohort_t( 'kb3ea107c' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-clock__row","layout":{"type":"default"}} -->
@@ -108,7 +108,7 @@
 <p class="ak-clock__t">12:30–13:15</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-clock__w"} -->
-<p class="ak-clock__w">Lunch</p>
+<p class="ak-clock__w"><?php echo wp_kses_post( akinai_cohort_t( 'kf1e8a2ee' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-clock__row","layout":{"type":"default"}} -->
@@ -116,7 +116,7 @@
 <p class="ak-clock__t">13:15–16:00</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-clock__w"} -->
-<p class="ak-clock__w">Afternoon on the rail</p>
+<p class="ak-clock__w"><?php echo wp_kses_post( akinai_cohort_t( 'kfe3743f2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-clock__row","layout":{"type":"default"}} -->
@@ -124,7 +124,7 @@
 <p class="ak-clock__t">16:00–16:30</p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-clock__w"} -->
-<p class="ak-clock__w">Order desk</p>
+<p class="ak-clock__w"><?php echo wp_kses_post( akinai_cohort_t( 'k18957959' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -137,285 +137,285 @@
 <div class="wp-block-group ak-ticker sp-marquee"><!-- wp:group {"className":"ak-ticker__set","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-ticker__set"><!-- wp:group {"className":"ak-card","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-card__img"} -->
-<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-05-line-shirting.webp' ); ?>" alt="Linen shirt collars on hangers beside a blank swatch card."/></figure>
+<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-05-line-shirting.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'a716520e3' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"ak-card__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card__body"><!-- wp:paragraph {"className":"ak-card__maker"} -->
-<p class="ak-card__maker">Kettle &amp; Loom</p>
+<p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'kf94893b2' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-card__line"} -->
-<p class="ak-card__line">Spring shirting</p>
+<p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'k164927e8' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-chip ak-chip--sm"} -->
-<p class="ak-chip ak-chip--sm">Clothing</p>
+<p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kefe0bd2c' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-terms","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-terms"><!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Minimum</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">12 units</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k192fdb7a' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Lead time</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">8 weeks</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'ke09676ae' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Margin at RRP</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">2.2×</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k06aafd72' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-card__link"} -->
-<p class="ak-card__link"><a href="/how-a-line-is-read/">Read this line</a></p>
+<p class="ak-card__link"><a href="/how-a-line-is-read/"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-card","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-card__img"} -->
-<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-06-line-mugs.webp' ); ?>" alt="Stacked stoneware mugs with small glaze test tiles."/></figure>
+<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-06-line-mugs.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'a581ddb87' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"ak-card__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card__body"><!-- wp:paragraph {"className":"ak-card__maker"} -->
-<p class="ak-card__maker">Ashgrove Stoneware</p>
+<p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'k43c07a15' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-card__line"} -->
-<p class="ak-card__line">Table mugs</p>
+<p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'kc0453da0' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-chip ak-chip--sm"} -->
-<p class="ak-chip ak-chip--sm">Homeware</p>
+<p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kfac5dff4' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-terms","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-terms"><!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Minimum</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">24 units</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kc244c1c4' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Lead time</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">6 weeks</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k657e0bc7' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Margin at RRP</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">2.4×</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kc2aabef2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-card__link"} -->
-<p class="ak-card__link"><a href="/how-a-line-is-read/">Read this line</a></p>
+<p class="ak-card__link"><a href="/how-a-line-is-read/"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-card","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-card__img"} -->
-<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-07-line-notebooks.webp' ); ?>" alt="Notebooks and paper samples fanned out on white."/></figure>
+<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-07-line-notebooks.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'aa786d635' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"ak-card__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card__body"><!-- wp:paragraph {"className":"ak-card__maker"} -->
-<p class="ak-card__maker">Paperhouse Mills</p>
+<p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'k80a49f6f' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-card__line"} -->
-<p class="ak-card__line">Dot-grid notebooks</p>
+<p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'kc11616b7' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-chip ak-chip--sm"} -->
-<p class="ak-chip ak-chip--sm">Stationery</p>
+<p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kd65adc11' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-terms","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-terms"><!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Minimum</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">30 units</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k5505946e' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Lead time</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">4 weeks</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k8f87e65f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Margin at RRP</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">2.5×</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k6820c42b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-card__link"} -->
-<p class="ak-card__link"><a href="/how-a-line-is-read/">Read this line</a></p>
+<p class="ak-card__link"><a href="/how-a-line-is-read/"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-card","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-card__img"} -->
-<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-08-line-soaps.webp' ); ?>" alt="Bar soaps and amber bottles on a white tray."/></figure>
+<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-08-line-soaps.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'af25d9048' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"ak-card__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card__body"><!-- wp:paragraph {"className":"ak-card__maker"} -->
-<p class="ak-card__maker">Sel &amp; Sage</p>
+<p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'kaf661b20' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-card__line"} -->
-<p class="ak-card__line">Bar soaps</p>
+<p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'k3b2e9d77' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-chip ak-chip--sm"} -->
-<p class="ak-chip ak-chip--sm">Apothecary</p>
+<p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'k03a3189b' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-terms","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-terms"><!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Minimum</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">48 units</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k4d1bc53b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Lead time</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">5 weeks</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k5c0153ee' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Margin at RRP</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">2.6×</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k02d9ed41' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-card__link"} -->
-<p class="ak-card__link"><a href="/how-a-line-is-read/">Read this line</a></p>
+<p class="ak-card__link"><a href="/how-a-line-is-read/"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-card","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-card__img"} -->
-<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-09-line-tea.webp' ); ?>" alt="Tea tins and sample pouches, one in cobalt blue."/></figure>
+<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-09-line-tea.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'a46e3649f' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"ak-card__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card__body"><!-- wp:paragraph {"className":"ak-card__maker"} -->
-<p class="ak-card__maker">Leafward</p>
+<p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'kae8963c7' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-card__line"} -->
-<p class="ak-card__line">Loose-leaf tea tins</p>
+<p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'k2c412aa9' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-chip ak-chip--sm"} -->
-<p class="ak-chip ak-chip--sm">Café retail</p>
+<p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'k76de2fa2' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-terms","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-terms"><!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Minimum</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">20 units</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k4dafec6d' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Lead time</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">3 weeks</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'ka415dae9' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Margin at RRP</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">2.3×</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kdb4e4017' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-card__link"} -->
-<p class="ak-card__link"><a href="/how-a-line-is-read/">Read this line</a></p>
+<p class="ak-card__link"><a href="/how-a-line-is-read/"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-card","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-card__img"} -->
-<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-10-line-scarves.webp' ); ?>" alt="Folded lambswool scarves with blank yarn tags."/></figure>
+<figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-10-line-scarves.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'ad3fe2e1b' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"ak-card__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-card__body"><!-- wp:paragraph {"className":"ak-card__maker"} -->
-<p class="ak-card__maker">Northknit</p>
+<p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'keab71b73' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-card__line"} -->
-<p class="ak-card__line">Lambswool scarves</p>
+<p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'ke694334c' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-chip ak-chip--sm"} -->
-<p class="ak-chip ak-chip--sm">Clothing</p>
+<p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kefe0bd2c' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ak-terms","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-terms"><!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Minimum</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">10 units</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kc3ad2a04' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Lead time</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">10 weeks</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kf0cd45ee' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-term","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-term"><!-- wp:paragraph {"className":"ak-term__l"} -->
-<p class="ak-term__l">Margin at RRP</p>
+<p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-term__v"} -->
-<p class="ak-term__v">2.1×</p>
+<p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kf7ed1cfd' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ak-card__link"} -->
-<p class="ak-card__link"><a href="/how-a-line-is-read/">Read this line</a></p>
+<p class="ak-card__link"><a href="/how-a-line-is-read/"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
 <!-- wp:html -->
-<div class="wp-block-group ak-ticker__set" aria-hidden="true"><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-05-line-shirting.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker">Kettle &amp; Loom</p><p class="ak-card__line">Spring shirting</p><p class="ak-chip ak-chip--sm">Clothing</p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l">Minimum</p><p class="ak-term__v">12 units</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Lead time</p><p class="ak-term__v">8 weeks</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Margin at RRP</p><p class="ak-term__v">2.2×</p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1">Read this line</a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-06-line-mugs.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker">Ashgrove Stoneware</p><p class="ak-card__line">Table mugs</p><p class="ak-chip ak-chip--sm">Homeware</p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l">Minimum</p><p class="ak-term__v">24 units</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Lead time</p><p class="ak-term__v">6 weeks</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Margin at RRP</p><p class="ak-term__v">2.4×</p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1">Read this line</a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-07-line-notebooks.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker">Paperhouse Mills</p><p class="ak-card__line">Dot-grid notebooks</p><p class="ak-chip ak-chip--sm">Stationery</p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l">Minimum</p><p class="ak-term__v">30 units</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Lead time</p><p class="ak-term__v">4 weeks</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Margin at RRP</p><p class="ak-term__v">2.5×</p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1">Read this line</a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-08-line-soaps.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker">Sel &amp; Sage</p><p class="ak-card__line">Bar soaps</p><p class="ak-chip ak-chip--sm">Apothecary</p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l">Minimum</p><p class="ak-term__v">48 units</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Lead time</p><p class="ak-term__v">5 weeks</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Margin at RRP</p><p class="ak-term__v">2.6×</p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1">Read this line</a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-09-line-tea.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker">Leafward</p><p class="ak-card__line">Loose-leaf tea tins</p><p class="ak-chip ak-chip--sm">Café retail</p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l">Minimum</p><p class="ak-term__v">20 units</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Lead time</p><p class="ak-term__v">3 weeks</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Margin at RRP</p><p class="ak-term__v">2.3×</p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1">Read this line</a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-10-line-scarves.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker">Northknit</p><p class="ak-card__line">Lambswool scarves</p><p class="ak-chip ak-chip--sm">Clothing</p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l">Minimum</p><p class="ak-term__v">10 units</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Lead time</p><p class="ak-term__v">10 weeks</p></div><div class="wp-block-group ak-term"><p class="ak-term__l">Margin at RRP</p><p class="ak-term__v">2.1×</p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1">Read this line</a></p></div></div></div>
+<div class="wp-block-group ak-ticker__set" aria-hidden="true"><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-05-line-shirting.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'kf94893b2' ) ); ?></p><p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'k164927e8' ) ); ?></p><p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kefe0bd2c' ) ); ?></p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k192fdb7a' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'ke09676ae' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k06aafd72' ) ); ?></p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-06-line-mugs.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'k43c07a15' ) ); ?></p><p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'kc0453da0' ) ); ?></p><p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kfac5dff4' ) ); ?></p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kc244c1c4' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k657e0bc7' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kc2aabef2' ) ); ?></p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-07-line-notebooks.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'k80a49f6f' ) ); ?></p><p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'kc11616b7' ) ); ?></p><p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kd65adc11' ) ); ?></p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k5505946e' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k8f87e65f' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k6820c42b' ) ); ?></p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-08-line-soaps.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'kaf661b20' ) ); ?></p><p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'k3b2e9d77' ) ); ?></p><p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'k03a3189b' ) ); ?></p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k4d1bc53b' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k5c0153ee' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k02d9ed41' ) ); ?></p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-09-line-tea.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'kae8963c7' ) ); ?></p><p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'k2c412aa9' ) ); ?></p><p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'k76de2fa2' ) ); ?></p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'k4dafec6d' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'ka415dae9' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kdb4e4017' ) ); ?></p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p></div></div><div class="wp-block-group ak-card"><figure class="wp-block-image size-full ak-card__img"><img src="<?php echo akinai_cohort_img( 'img-10-line-scarves.webp' ); ?>" alt=""/></figure><div class="wp-block-group ak-card__body"><p class="ak-card__maker"><?php echo wp_kses_post( akinai_cohort_t( 'keab71b73' ) ); ?></p><p class="ak-card__line"><?php echo wp_kses_post( akinai_cohort_t( 'ke694334c' ) ); ?></p><p class="ak-chip ak-chip--sm"><?php echo wp_kses_post( akinai_cohort_t( 'kefe0bd2c' ) ); ?></p><div class="wp-block-group ak-terms"><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kc3ad2a04' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kf0cd45ee' ) ); ?></p></div><div class="wp-block-group ak-term"><p class="ak-term__l"><?php echo wp_kses_post( akinai_cohort_t( 'k50bf7399' ) ); ?></p><p class="ak-term__v"><?php echo wp_kses_post( akinai_cohort_t( 'kf7ed1cfd' ) ); ?></p></div></div><p class="ak-card__link"><a href="/how-a-line-is-read/" tabindex="-1"><?php echo wp_kses_post( akinai_cohort_t( 'ke7f0c6a3' ) ); ?></a></p></div></div></div>
 <!-- /wp:html --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-lines__cap","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-lines__cap"><!-- wp:paragraph {"className":"ak-tab"} -->
-<p class="ak-tab">Lines on the rail</p>
+<p class="ak-tab"><?php echo wp_kses_post( akinai_cohort_t( 'k8458acb2' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-lines__note"} -->
-<p class="ak-lines__note">Six of the lines on the rail in Week 14. Every one is read with the same six questions.</p>
+<p class="ak-lines__note"><?php echo wp_kses_post( akinai_cohort_t( 'ka203014e' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
@@ -424,13 +424,13 @@
 <section class="wp-block-group alignfull ak-sec ak-sec--white"><!-- wp:group {"className":"ak-sec__in ak-wheelrow","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-wheelrow"><!-- wp:group {"className":"ak-wheelrow__text","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-wheelrow__text"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">The wheel by day</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k62193b9e' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">Which question belongs to which day</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'kb4df0c36' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Monday and Tuesday take one question each. Wednesday takes two, margin and minimum. Thursday takes lead time and fit with the shop.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k8ed72a77' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-wheel ak-wheel--compact","layout":{"type":"default"}} -->
@@ -441,10 +441,10 @@
 <!-- /wp:html -->
 <!-- wp:group {"className":"ak-hub","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-hub"><!-- wp:paragraph {"className":"ak-hub__t"} -->
-<p class="ak-hub__t">One line</p>
+<p class="ak-hub__t"><?php echo wp_kses_post( akinai_cohort_t( 'k2d1ebb70' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-hub__c"} -->
-<p class="ak-hub__c">six questions, one order</p>
+<p class="ak-hub__c"><?php echo wp_kses_post( akinai_cohort_t( 'ke86db6ca' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
@@ -453,7 +453,7 @@
 <span class="ak-disc"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#0D69D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M7 9h14v10a3 3 0 0 1-3 3H10a3 3 0 0 1-3-3z"/><path d="M10 9V6a4 4 0 0 1 8 0v3"/><path d="M11 14h6"/></svg></span>
 <!-- /wp:html -->
 <!-- wp:paragraph {"className":"ak-sat__label"} -->
-<p class="ak-sat__label">Cloth<br><em>Mon</em></p>
+<p class="ak-sat__label"><?php echo wp_kses_post( akinai_cohort_t( 'k6eb83882' ) ); ?><br><em><?php echo wp_kses_post( akinai_cohort_t( 'kfd29458a' ) ); ?></em></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sat ak-sat--2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -461,7 +461,7 @@
 <span class="ak-disc"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#0D69D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="9"/><path d="M14 8v12M17 11c-1-1.5-5-1.5-5 .8 0 2.700 5 1.500 5 4.200 0 2.300-4 2.300-5.500.8"/></svg></span>
 <!-- /wp:html -->
 <!-- wp:paragraph {"className":"ak-sat__label"} -->
-<p class="ak-sat__label">Cost<br><em>Tue</em></p>
+<p class="ak-sat__label"><?php echo wp_kses_post( akinai_cohort_t( 'k20b4f77b' ) ); ?><br><em><?php echo wp_kses_post( akinai_cohort_t( 'k2ddecde8' ) ); ?></em></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sat ak-sat--3 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -469,7 +469,7 @@
 <span class="ak-disc"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#0D69D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M20 6 8 22"/><circle cx="9" cy="9" r="3"/><circle cx="19" cy="19" r="3"/></svg></span>
 <!-- /wp:html -->
 <!-- wp:paragraph {"className":"ak-sat__label"} -->
-<p class="ak-sat__label">Margin<br><em>Wed</em></p>
+<p class="ak-sat__label"><?php echo wp_kses_post( akinai_cohort_t( 'k98369609' ) ); ?><br><em><?php echo wp_kses_post( akinai_cohort_t( 'k510c292b' ) ); ?></em></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sat ak-sat--4 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -477,7 +477,7 @@
 <span class="ak-disc"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#0D69D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="5" y="16" width="18" height="6" rx="1"/><rect x="7" y="10" width="14" height="6" rx="1"/><rect x="9" y="4" width="10" height="6" rx="1"/></svg></span>
 <!-- /wp:html -->
 <!-- wp:paragraph {"className":"ak-sat__label"} -->
-<p class="ak-sat__label">Minimum<br><em>Wed</em></p>
+<p class="ak-sat__label"><?php echo wp_kses_post( akinai_cohort_t( 'ka1d0ec6d' ) ); ?><br><em><?php echo wp_kses_post( akinai_cohort_t( 'k510c292b' ) ); ?></em></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sat ak-sat--5 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -485,7 +485,7 @@
 <span class="ak-disc"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#0D69D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="14" cy="14" r="9"/><path d="M14 8v6l4 3"/></svg></span>
 <!-- /wp:html -->
 <!-- wp:paragraph {"className":"ak-sat__label"} -->
-<p class="ak-sat__label">Lead time<br><em>Thu</em></p>
+<p class="ak-sat__label"><?php echo wp_kses_post( akinai_cohort_t( 'k0ac9012a' ) ); ?><br><em><?php echo wp_kses_post( akinai_cohort_t( 'ked5e8353' ) ); ?></em></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sat ak-sat--6 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
@@ -493,7 +493,7 @@
 <span class="ak-disc"><svg viewBox="0 0 28 28" width="28" height="28" fill="none" stroke="#0D69D2" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M4 11 6 5h16l2 6"/><path d="M5 11v11h18V11"/><path d="M11 22v-7h6v7"/></svg></span>
 <!-- /wp:html -->
 <!-- wp:paragraph {"className":"ak-sat__label"} -->
-<p class="ak-sat__label">Fit with shop<br><em>Thu</em></p>
+<p class="ak-sat__label"><?php echo wp_kses_post( akinai_cohort_t( 'kda6a5977' ) ); ?><br><em><?php echo wp_kses_post( akinai_cohort_t( 'ked5e8353' ) ); ?></em></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -505,18 +505,18 @@
 <section class="wp-block-group alignfull ak-sec"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Monday</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k6f8522e0' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">Cloth and make</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'kbdf34ca2' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Monday is Cloth and make, and Tomas Reyes leads it. He trained as a pattern cutter, and he is the lead who reads Cloth. You take each line in your hands: the cloth, the hand, the weight, the make, the finish and the seams. The sheet has already named the line. The rail tells you whether the cloth is what that name implied, and how you would care for it once it is in the shop.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'ka9832e56' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Among the lines on the rail for Week 14, Kettle &amp; Loom spring shirting and Northknit lambswool scarves are the clothing lines that meet this question first. You write one sentence for cloth before you leave the order desk. The other five questions wait for their own days. Nothing is ordered on Monday.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k49847826' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -526,18 +526,18 @@
 <section class="wp-block-group alignfull ak-sec ak-sec--white"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Tuesday</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k5792315f' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">Cost and price</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'kd3ff78b7' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Tuesday is Cost and price, and Priya Raman leads it. She is a former retail finance controller, and she reads Cost. You put the wholesale price beside the stated RRP and you read the margin figure the maker printed. That figure is RRP divided by wholesale. It is the sheet's own number, not a promise of what the line will do on your floor. On the Week 14 rail the sheets state 2.2× for Kettle &amp; Loom spring shirting, 2.4× for Ashgrove Stoneware table mugs, 2.5× for Paperhouse Mills dot-grid notebooks, 2.6× for Sel &amp; Sage bar soaps, 2.3× for Leafward loose-leaf tea tins, and 2.1× for Northknit lambswool scarves.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k463629b1' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">You write one sentence on cost. The arithmetic has to be readable before the line stays in the draft.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k1afc4772' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -547,18 +547,18 @@
 <section class="wp-block-group alignfull ak-sec"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Wednesday</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k796c1635' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">Margin and minimum</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'k9b36af15' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Wednesday is Margin and minimum. Amara Okafor reads Margin. She runs a homeware shop four days a week, so the question is the shop floor: what this line does beside the goods you already stock, at the margin you already live with. Johan Lindqvist reads Minimum. He is a former wholesale agent, and he reads the minimum order and the pack size as terms, not as a dare.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'kff4014cb' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">On this rail the minimums run from 10 units for Northknit lambswool scarves to 48 units for Sel &amp; Sage bar soaps, with 12, 20, 24 and 30 in between. A minimum you can receive is different from a minimum that fills the stockroom. You write a sentence for margin and a sentence for minimum.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k5efa243a' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -568,18 +568,18 @@
 <section class="wp-block-group alignfull ak-sec ak-sec--white"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Thursday</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k78ae6f0c' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">Lead time and fit</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'kd8706bc5' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Thursday is Lead time and fit. Mei Lin Ho reads Lead time. She is a former logistics planner. You set the delivery window on the sheet against the week your shop can receive, unpack, and put the goods out. The Week 14 sheets state three weeks for Leafward loose-leaf tea tins, four for Paperhouse Mills dot-grid notebooks, five for Sel &amp; Sage bar soaps, six for Ashgrove Stoneware table mugs, eight for Kettle &amp; Loom spring shirting, and ten for Northknit lambswool scarves.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k7e91f3b4' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">You write which of those windows you can stand behind. Ines Albrecht reads Fit with shop. She founded the cohort after fourteen years as a department-store buyer. The last question is whether the line belongs in the shop you already run.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k729b414d' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -589,18 +589,18 @@
 <section class="wp-block-group alignfull ak-sec"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Friday</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'kc33b138a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">Write the order</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'k7f711f00' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Friday is Write the order. There is no new question. You bring the sentences you have already written and you turn them into one order. Lunch is still 12:30 to 13:15. The order desk still runs from 16:00 to 16:30, and this is the sitting that counts: a lead reads the draft with you, and you decide what stays, what waits until next season, and what comes off.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k6849b9a5' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">You leave with a written order, a short note on each line you bought, and a shorter note on each line you left. One Order-sheet markup is included after the week: we read that draft and return notes within 48 hours. The same markup can be booked on its own for €180. The order remains yours.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k317d7791' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -608,7 +608,7 @@
 
 <!-- wp:group {"className":"ak-photoband sp-parallax","layout":{"type":"default"},"tagName":"section","align":"full"} -->
 <section class="wp-block-group alignfull ak-photoband sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-photoband__img"} -->
-<figure class="wp-block-image size-full ak-photoband__img"><img src="<?php echo akinai_cohort_img( 'img-16-order-hands.webp' ); ?>" alt="Hands writing an order on a clipboard beside cloth swatches and a cobalt pen."/></figure>
+<figure class="wp-block-image size-full ak-photoband__img"><img src="<?php echo akinai_cohort_img( 'img-16-order-hands.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'af72ebe06' ) ); ?>"/></figure>
 <!-- /wp:image --></section>
 <!-- /wp:group -->
 
@@ -616,21 +616,21 @@
 <section class="wp-block-group alignfull ak-sec"><!-- wp:group {"className":"ak-sec__in ak-split2 sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__in ak-split2 sp-reveal sp-reveal--up"><!-- wp:group {"className":"ak-sec__head","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__head"><!-- wp:paragraph {"className":"ak-label"} -->
-<p class="ak-label">Before you arrive</p>
+<p class="ak-label"><?php echo wp_kses_post( akinai_cohort_t( 'k903d3b1a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":2,"className":"ak-h2 ak-h2--block"} -->
-<h2 class="wp-block-heading ak-h2 ak-h2--block">What to bring</h2>
+<h2 class="wp-block-heading ak-h2 ak-h2--block"><?php echo wp_kses_post( akinai_cohort_t( 'k07e3e742' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"ak-sec__body","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-sec__body"><!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">Bring your PDF line sheets, last season's sell-through, and your open-to-buy figure. Send the PDF line sheets and last season's sell-through two weeks before the week begins. The printed line pack is posted to you ten days before. In the room you also have the six-question worksheet for every line. Seats are limited to twelve in the week and to two from the same shop.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'k2f478339' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ak-body"} -->
-<p class="ak-body">If a second person is coming, say so when you reserve: the second seat is €980. Lucas Moreau looks after the booking and the line pack, so the pack you receive matches the sheets you sent. The rail is for handling cloth. It is not a sales presentation, and nobody sells to you in the room.</p>
+<p class="ak-body"><?php echo wp_kses_post( akinai_cohort_t( 'kb241dad6' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"ak-inline"} -->
-<figure class="wp-block-image size-full ak-inline"><img src="<?php echo akinai_cohort_img( 'img-14-lead-cost.webp' ); ?>" alt="A lead at a white desk with a calculator and fanned swatch cards, pencil in hand."/></figure>
+<figure class="wp-block-image size-full ak-inline"><img src="<?php echo akinai_cohort_img( 'img-14-lead-cost.webp' ); ?>" alt="<?php echo esc_attr( akinai_cohort_t( 'a23fdac09' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -639,11 +639,11 @@
 <!-- wp:group {"className":"ak-band","layout":{"type":"default"},"tagName":"section","align":"full"} -->
 <section class="wp-block-group alignfull ak-band"><!-- wp:group {"className":"ak-band__in sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group ak-band__in sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"ak-band__q"} -->
-<p class="ak-band__q">Want to spend a week reading lines beside other owners?</p>
+<p class="ak-band__q"><?php echo wp_kses_post( akinai_cohort_t( 'k901eaf47' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"className":"ak-cta ak-cta--band"} -->
 <div class="wp-block-buttons ak-cta ak-cta--band"><!-- wp:button -->
-<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/reserve/">Reserve a seat</a></div>
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/reserve/"><?php echo wp_kses_post( akinai_cohort_t( 'kf3f44e65' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></section>
