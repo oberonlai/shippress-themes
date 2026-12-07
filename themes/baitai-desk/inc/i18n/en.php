@@ -1,0 +1,26 @@
+<?php
+/** en strings of the theme's patterns (semantic keys; the rest are hashes of the English text, added when the languages are built). */
+return array(
+	'contact_email' => 'Email the desk for a sample kit',
+	'date_fmt' => 'j F Y',
+	'endonym' => 'English',
+	'forms_consent' => 'I agree that Baitai Desk may reply to my request.',
+	'forms_contact_subject' => 'Sample kit request for Baitai Desk',
+	'forms_email' => 'Your email',
+	'forms_error_email' => 'Enter a valid email address.',
+	'forms_error_required' => 'This field is required.',
+	'forms_listeners' => 'Average listeners per episode',
+	'forms_mail_notice' => 'This opens your email app to send the request. You are not on the rate-card list until we reply.',
+	'forms_mail_subject' => 'Join the Rate Notes waitlist',
+	'forms_message' => 'Message',
+	'forms_name' => 'Name',
+	'forms_show' => 'Show name',
+	'forms_subscribe' => 'Send the request',
+	'forms_success' => 'Thank you. The desk replies within two working days.',
+	'forms_work_email' => 'Work email',
+	'lang_de' => 'German',
+	'lang_en' => 'English',
+	'lang_fr' => 'French',
+	'lang_ja' => 'Japanese',
+	'lang_zh-TW' => 'Chinese (TW)',
+);

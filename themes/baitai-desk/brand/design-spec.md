@@ -52,7 +52,7 @@ All templates share header S3.
 **(2) Our translation.** A podcast sponsorship desk at first light. The ad units become **sponsor slots shown as objects**: three equal columns of portrait slot cards — a film-grain still of a host desk with two microphones in warm window light (the Rakuten sunrise light becomes the morning light on the desk, centre column tallest card), a printed sponsor one-sheet on charcoal, a mid-roll script page with pencil marks. Beside the grid, the desk headline "Sell the slot. Keep the rate." (Spotify mixed 800/400). Under it a card row of shows already represented. Story: B2B shows with an audience but no rate discipline get a desk, a kit and one price per slot. Motion: the light photo moves slower than the page (sp-parallax, replacing Rakuten's slow video loop), the show card row drifts (sp-marquee), the promo strip collapses away (S3). Same image type as reference: real photography.
 
 **(3) KV checklist** (all on the first screen at 1440×900, visible):
-| # | 參考站元素 | 我們的對應 | 位置 | 動態 | 用哪張圖 |
+| # | Reference element | Our counterpart | Position | Motion | Image |
 |---|---|---|---|---|---|
 | K1 | Rakuten hot promo strip above two-tier header | vermilion strip 44 px "Rate card 2027 is open" + white pill "Request the kit" | top, full width | scrolls away, nav sticks (S3) | – |
 | K2 | Rakuten sunrise light as the story | warm window-light grain still of the host desk, light flare on mics | hero centre column, tallest card (top offset 0, runs past hero bottom) | sp-parallax --sp-par 10% | 01-hero-desk-light.webp |
@@ -146,7 +146,7 @@ Contrast: white on #E23B2F 4.2:1 → buttons use 600 weight ≥16 px (large-text
 - Pair rows stack at ≤781; 4-step row → 2×2 at ≤1024, 1 col at ≤600.
 
 ## 10. Images (12–18; STYLE string identical for all)
-STYLE: `film-grain 35mm documentary photograph, Kodak Portra 400 look, visible fine grain, slight halation on highlights, warm neutral colour, high contrast with deep charcoal shadows, natural window light, modern international office and studio settings, diverse people, candid, no text, no logos, no brand marks, no readable writing on paper`
+STYLE: `film-grain 35mm documentary photograph, 35mm portrait-film look, visible fine grain, slight halation on highlights, warm neutral colour, high contrast with deep charcoal shadows, natural window light, modern international office and studio settings, diverse people, candid, no text, no logos, no brand marks, no readable writing on paper`
 | # | File | Subject / composition | Used (page · block) | Home |
 |---|---|---|---|---|
 | 01 | 01-hero-desk-light.webp | portrait 4:5: host desk at sunrise, two broadcast mics, window light flare, laptop closed | Home hero centre card (parallax) | ✔ |
