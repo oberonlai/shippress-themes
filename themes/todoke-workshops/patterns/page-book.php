@@ -163,7 +163,7 @@
 <div class="wp-block-buttons td-bbtn"><!-- wp:button {"className":"td-pill td-pill--lg td-pill--ink"} -->
 <div class="wp-block-button td-pill td-pill--lg td-pill--ink"><a class="wp-block-button__link wp-element-button" href="mailto:cohorts@todoke-workshops.example?subject=<?php echo rawurlencode( todoke_workshops_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( todoke_workshops_t( 'forms_book_button' ) ); ?></a></div>
 <!-- /wp:button --></div>
-<!-- /wp:buttons --><?php $fallback = ob_get_clean(); echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) ); ?>
+<!-- /wp:buttons --><?php $fallback = preg_replace( "/<!--.*?-->\s*/s", "", ob_get_clean() ); echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) ); ?>
 </div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
