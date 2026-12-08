@@ -3,7 +3,7 @@ Contributors: shippress
 Requires at least: 6.4
 Tested up to: 6.8
 Requires PHP: 7.4
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -52,6 +52,9 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/council-meeting.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Changelog ==
+
+= 1.0.1 =
+* Updated theme files (style.css).
 
 = 1.0.0 =
 * First release.
