@@ -339,136 +339,137 @@ Each theme is a complete, standalone WordPress **block theme** (full-site editin
 <td align="center" valign="top" width="33%"><a href="themes/kikitori-cohort"><img src="https://shots.codotx.com/kikitori-cohort/home-desktop.webp" width="260" alt="Kikitori Cohort"></a><br><a href="themes/kikitori-cohort">Kikitori Cohort</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kimeru-academy"><img src="https://shots.codotx.com/kimeru-academy/home-desktop.webp" width="260" alt="Kimeru Academy"></a><br><a href="themes/kimeru-academy">Kimeru Academy</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kinari-soba"><img src="https://shots.codotx.com/kinari-soba/home-desktop.webp" width="260" alt="Kinari Soba"></a><br><a href="themes/kinari-soba">Kinari Soba</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kinu-kimono"><img src="https://shots.codotx.com/kinu-kimono/home-desktop.webp" width="260" alt="Kinu Kimono"></a><br><a href="themes/kinu-kimono">Kinu Kimono</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kirinuki-studio"><img src="https://shots.codotx.com/kirinuki-studio/home-desktop.webp" width="260" alt="Kirinuki Studio"></a><br><a href="themes/kirinuki-studio">Kirinuki Studio</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kirinuki-studio"><img src="https://shots.codotx.com/kirinuki-studio/home-desktop.webp" width="260" alt="Kirinuki Studio"></a><br><a href="themes/kirinuki-studio">Kirinuki Studio</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kiroku-studio"><img src="https://shots.codotx.com/kiroku-studio/home-desktop.webp" width="260" alt="Kiroku Studio"></a><br><a href="themes/kiroku-studio">Kiroku Studio</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kisha-rail"><img src="https://shots.codotx.com/kisha-rail/home-desktop.webp" width="260" alt="Kisha Rail Holidays"></a><br><a href="themes/kisha-rail">Kisha Rail Holidays</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kissaten-counter"><img src="https://shots.codotx.com/kissaten-counter/home-desktop.webp" width="260" alt="Kissaten Counter"></a><br><a href="themes/kissaten-counter">Kissaten Counter</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kissaten-counter"><img src="https://shots.codotx.com/kissaten-counter/home-desktop.webp" width="260" alt="Kissaten Counter"></a><br><a href="themes/kissaten-counter">Kissaten Counter</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kizuki-construction"><img src="https://shots.codotx.com/kizuki-construction/home-desktop.webp" width="260" alt="Kizuki Construction"></a><br><a href="themes/kizuki-construction">Kizuki Construction</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kodama-sound"><img src="https://shots.codotx.com/kodama-sound/home-desktop.webp" width="260" alt="Kodama Sound"></a><br><a href="themes/kodama-sound">Kodama Sound</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kodou-charging"><img src="https://shots.codotx.com/kodou-charging/home-desktop.webp" width="260" alt="Kodou Charging"></a><br><a href="themes/kodou-charging">Kodou Charging</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kodou-charging"><img src="https://shots.codotx.com/kodou-charging/home-desktop.webp" width="260" alt="Kodou Charging"></a><br><a href="themes/kodou-charging">Kodou Charging</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/koe-interpreters"><img src="https://shots.codotx.com/koe-interpreters/home-desktop.webp" width="260" alt="Koe Interpreters"></a><br><a href="themes/koe-interpreters">Koe Interpreters</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/koeage-academy"><img src="https://shots.codotx.com/koeage-academy/home-desktop.webp" width="260" alt="Koeage Academy"></a><br><a href="themes/koeage-academy">Koeage Academy</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kogarashi-inn"><img src="https://shots.codotx.com/kogarashi-inn/home-desktop.webp" width="260" alt="Kogarashi Inn"></a><br><a href="themes/kogarashi-inn">Kogarashi Inn</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kogarashi-inn"><img src="https://shots.codotx.com/kogarashi-inn/home-desktop.webp" width="260" alt="Kogarashi Inn"></a><br><a href="themes/kogarashi-inn">Kogarashi Inn</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kogu-hardware"><img src="https://shots.codotx.com/kogu-hardware/home-desktop.webp" width="260" alt="Kogu Hardware"></a><br><a href="themes/kogu-hardware">Kogu Hardware</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kohaku-brasserie"><img src="https://shots.codotx.com/kohaku-brasserie/home-desktop.webp" width="260" alt="Kohaku Brasserie"></a><br><a href="themes/kohaku-brasserie">Kohaku Brasserie</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/koke-garden"><img src="https://shots.codotx.com/koke-garden/home-desktop.webp" width="260" alt="Koke Garden"></a><br><a href="themes/koke-garden">Koke Garden</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/koke-garden"><img src="https://shots.codotx.com/koke-garden/home-desktop.webp" width="260" alt="Koke Garden"></a><br><a href="themes/koke-garden">Koke Garden</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kokeshi-kobo"><img src="https://shots.codotx.com/kokeshi-kobo/home-desktop.webp" width="260" alt="Kokeshi Kobo"></a><br><a href="themes/kokeshi-kobo">Kokeshi Kobo</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/koma-manga"><img src="https://shots.codotx.com/koma-manga/home-desktop.webp" width="260" alt="Koma Manga"></a><br><a href="themes/koma-manga">Koma Manga</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/komorebi-cabins"><img src="https://shots.codotx.com/komorebi-cabins/home-desktop.webp" width="260" alt="Komorebi Cabins"></a><br><a href="themes/komorebi-cabins">Komorebi Cabins</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/komorebi-cabins"><img src="https://shots.codotx.com/komorebi-cabins/home-desktop.webp" width="260" alt="Komorebi Cabins"></a><br><a href="themes/komorebi-cabins">Komorebi Cabins</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/komugi-pan"><img src="https://shots.codotx.com/komugi-pan/home-desktop.webp" width="260" alt="Komugi Pan"></a><br><a href="themes/komugi-pan">Komugi Pan</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/komugi-school"><img src="https://shots.codotx.com/komugi-school/home-desktop.webp" width="260" alt="Komugi School"></a><br><a href="themes/komugi-school">Komugi School</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/koori-coldstore"><img src="https://shots.codotx.com/koori-coldstore/home-desktop.webp" width="260" alt="Koori Cold Stores"></a><br><a href="themes/koori-coldstore">Koori Cold Stores</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/koori-coldstore"><img src="https://shots.codotx.com/koori-coldstore/home-desktop.webp" width="260" alt="Koori Cold Stores"></a><br><a href="themes/koori-coldstore">Koori Cold Stores</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kosame-hotpot"><img src="https://shots.codotx.com/kosame-hotpot/home-desktop.webp" width="260" alt="Kosame Hot Pot"></a><br><a href="themes/kosame-hotpot">Kosame Hot Pot</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kosei-architects"><img src="https://shots.codotx.com/kosei-architects/home-desktop.webp" width="260" alt="Kosei Architects"></a><br><a href="themes/kosei-architects">Kosei Architects</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/koshi-machiya"><img src="https://shots.codotx.com/koshi-machiya/home-desktop.webp" width="260" alt="Koshi Machiya"></a><br><a href="themes/koshi-machiya">Koshi Machiya</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/koshi-machiya"><img src="https://shots.codotx.com/koshi-machiya/home-desktop.webp" width="260" alt="Koshi Machiya"></a><br><a href="themes/koshi-machiya">Koshi Machiya</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kotoba-language"><img src="https://shots.codotx.com/kotoba-language/home-desktop.webp" width="260" alt="Kotoba Language"></a><br><a href="themes/kotoba-language">Kotoba Language</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kotonoha-honyaku"><img src="https://shots.codotx.com/kotonoha-honyaku/home-desktop.webp" width="260" alt="Kotonoha Honyaku"></a><br><a href="themes/kotonoha-honyaku">Kotonoha Honyaku</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kouhi-service"><img src="https://shots.codotx.com/kouhi-service/home-desktop.webp" width="260" alt="Kouhi Service"></a><br><a href="themes/kouhi-service">Kouhi Service</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kouhi-service"><img src="https://shots.codotx.com/kouhi-service/home-desktop.webp" width="260" alt="Kouhi Service"></a><br><a href="themes/kouhi-service">Kouhi Service</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kuki-climate"><img src="https://shots.codotx.com/kuki-climate/home-desktop.webp" width="260" alt="Kuki Climate"></a><br><a href="themes/kuki-climate">Kuki Climate</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kumo-eyewear"><img src="https://shots.codotx.com/kumo-eyewear/home-desktop.webp" width="260" alt="Kumo Eyewear"></a><br><a href="themes/kumo-eyewear">Kumo Eyewear</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kumoi-lodge"><img src="https://shots.codotx.com/kumoi-lodge/home-desktop.webp" width="260" alt="Kumoi Lodge"></a><br><a href="themes/kumoi-lodge">Kumoi Lodge</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kumoi-lodge"><img src="https://shots.codotx.com/kumoi-lodge/home-desktop.webp" width="260" alt="Kumoi Lodge"></a><br><a href="themes/kumoi-lodge">Kumoi Lodge</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kumori-layover"><img src="https://shots.codotx.com/kumori-layover/home-desktop.webp" width="260" alt="Kumori Layover Hotel"></a><br><a href="themes/kumori-layover">Kumori Layover Hotel</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kumotori-hut"><img src="https://shots.codotx.com/kumotori-hut/home-desktop.webp" width="260" alt="Kumotori Hut"></a><br><a href="themes/kumotori-hut">Kumotori Hut</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kura-shizuku"><img src="https://shots.codotx.com/kura-shizuku/home-desktop.webp" width="260" alt="Kura Shizuku"></a><br><a href="themes/kura-shizuku">Kura Shizuku</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kura-shizuku"><img src="https://shots.codotx.com/kura-shizuku/home-desktop.webp" width="260" alt="Kura Shizuku"></a><br><a href="themes/kura-shizuku">Kura Shizuku</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kura-wine"><img src="https://shots.codotx.com/kura-wine/home-desktop.webp" width="260" alt="Kura Wine"></a><br><a href="themes/kura-wine">Kura Wine</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kurashi-clinic"><img src="https://shots.codotx.com/kurashi-clinic/home-desktop.webp" width="260" alt="Kurashi Clinic"></a><br><a href="themes/kurashi-clinic">Kurashi Clinic</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kuren-college"><img src="https://shots.codotx.com/kuren-college/home-desktop.webp" width="260" alt="Kuren College"></a><br><a href="themes/kuren-college">Kuren College</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kuren-college"><img src="https://shots.codotx.com/kuren-college/home-desktop.webp" width="260" alt="Kuren College"></a><br><a href="themes/kuren-college">Kuren College</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kurogane-ironware"><img src="https://shots.codotx.com/kurogane-ironware/home-desktop.webp" width="260" alt="Kurogane Ironware"></a><br><a href="themes/kurogane-ironware">Kurogane Ironware</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kuruma-tabi"><img src="https://shots.codotx.com/kuruma-tabi/home-desktop.webp" width="260" alt="Kuruma Tabi"></a><br><a href="themes/kuruma-tabi">Kuruma Tabi</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/kuyuru-incense"><img src="https://shots.codotx.com/kuyuru-incense/home-desktop.webp" width="260" alt="Kuyuru Incense"></a><br><a href="themes/kuyuru-incense">Kuyuru Incense</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/kuyuru-incense"><img src="https://shots.codotx.com/kuyuru-incense/home-desktop.webp" width="260" alt="Kuyuru Incense"></a><br><a href="themes/kuyuru-incense">Kuyuru Incense</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kyugo-training"><img src="https://shots.codotx.com/kyugo-training/home-desktop.webp" width="260" alt="Kyugo Training"></a><br><a href="themes/kyugo-training">Kyugo Training</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/kyukyu-college"><img src="https://shots.codotx.com/kyukyu-college/home-desktop.webp" width="260" alt="Kyukyu College"></a><br><a href="themes/kyukyu-college">Kyukyu College</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/ma-vertical"><img src="https://shots.codotx.com/ma-vertical/home-desktop.webp" width="260" alt="Ma Vertical"></a><br><a href="themes/ma-vertical">Ma Vertical</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/ma-vertical"><img src="https://shots.codotx.com/ma-vertical/home-desktop.webp" width="260" alt="Ma Vertical"></a><br><a href="themes/ma-vertical">Ma Vertical</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mado-air"><img src="https://shots.codotx.com/mado-air/home-desktop.webp" width="260" alt="Mado Air"></a><br><a href="themes/mado-air">Mado Air</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/madoguchi-studio"><img src="https://shots.codotx.com/madoguchi-studio/home-desktop.webp" width="260" alt="Madoguchi Studio"></a><br><a href="themes/madoguchi-studio">Madoguchi Studio</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/madoka-childcare"><img src="https://shots.codotx.com/madoka-childcare/home-desktop.webp" width="260" alt="Madoka Childcare"></a><br><a href="themes/madoka-childcare">Madoka Childcare</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/madoka-childcare"><img src="https://shots.codotx.com/madoka-childcare/home-desktop.webp" width="260" alt="Madoka Childcare"></a><br><a href="themes/madoka-childcare">Madoka Childcare</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mahora-foods"><img src="https://shots.codotx.com/mahora-foods/home-desktop.webp" width="260" alt="Mahora Foods"></a><br><a href="themes/mahora-foods">Mahora Foods</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/makiba-farmstay"><img src="https://shots.codotx.com/makiba-farmstay/home-desktop.webp" width="260" alt="Makiba Farmstay"></a><br><a href="themes/makiba-farmstay">Makiba Farmstay</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/makido-shutters"><img src="https://shots.codotx.com/makido-shutters/home-desktop.webp" width="260" alt="Makido Shutters"></a><br><a href="themes/makido-shutters">Makido Shutters</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/makido-shutters"><img src="https://shots.codotx.com/makido-shutters/home-desktop.webp" width="260" alt="Makido Shutters"></a><br><a href="themes/makido-shutters">Makido Shutters</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mame-coffee"><img src="https://shots.codotx.com/mame-coffee/home-desktop.webp" width="260" alt="Mame Coffee"></a><br><a href="themes/mame-coffee">Mame Coffee</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mamori-hoken"><img src="https://shots.codotx.com/mamori-hoken/home-desktop.webp" width="260" alt="Mamori Hoken"></a><br><a href="themes/mamori-hoken">Mamori Hoken</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/manabi-juku"><img src="https://shots.codotx.com/manabi-juku/home-desktop.webp" width="260" alt="Manabi Juku"></a><br><a href="themes/manabi-juku">Manabi Juku</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/manabi-juku"><img src="https://shots.codotx.com/manabi-juku/home-desktop.webp" width="260" alt="Manabi Juku"></a><br><a href="themes/manabi-juku">Manabi Juku</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mebuki-college"><img src="https://shots.codotx.com/mebuki-college/home-desktop.webp" width="260" alt="Mebuki College"></a><br><a href="themes/mebuki-college">Mebuki College</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/megumi-pharmacy"><img src="https://shots.codotx.com/megumi-pharmacy/home-desktop.webp" width="260" alt="Megumi Pharmacy"></a><br><a href="themes/megumi-pharmacy">Megumi Pharmacy</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/meguri-waste"><img src="https://shots.codotx.com/meguri-waste/home-desktop.webp" width="260" alt="Meguri Waste"></a><br><a href="themes/meguri-waste">Meguri Waste</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/meguri-waste"><img src="https://shots.codotx.com/meguri-waste/home-desktop.webp" width="260" alt="Meguri Waste"></a><br><a href="themes/meguri-waste">Meguri Waste</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/menya-kaen"><img src="https://shots.codotx.com/menya-kaen/home-desktop.webp" width="260" alt="Menya Kaen"></a><br><a href="themes/menya-kaen">Menya Kaen</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/michi-motors"><img src="https://shots.codotx.com/michi-motors/home-desktop.webp" width="260" alt="Michi Motors"></a><br><a href="themes/michi-motors">Michi Motors</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/michikusa-lodge"><img src="https://shots.codotx.com/michikusa-lodge/home-desktop.webp" width="260" alt="Michikusa Lodge"></a><br><a href="themes/michikusa-lodge">Michikusa Lodge</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/michikusa-lodge"><img src="https://shots.codotx.com/michikusa-lodge/home-desktop.webp" width="260" alt="Michikusa Lodge"></a><br><a href="themes/michikusa-lodge">Michikusa Lodge</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/michishirube-consulting"><img src="https://shots.codotx.com/michishirube-consulting/home-desktop.webp" width="260" alt="Michishirube Consulting"></a><br><a href="themes/michishirube-consulting">Michishirube Consulting</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mikura-storage"><img src="https://shots.codotx.com/mikura-storage/home-desktop.webp" width="260" alt="Mikura Storage"></a><br><a href="themes/mikura-storage">Mikura Storage</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/mimamori-college"><img src="https://shots.codotx.com/mimamori-college/home-desktop.webp" width="260" alt="Mimamori College"></a><br><a href="themes/mimamori-college">Mimamori College</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/mimamori-college"><img src="https://shots.codotx.com/mimamori-college/home-desktop.webp" width="260" alt="Mimamori College"></a><br><a href="themes/mimamori-college">Mimamori College</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mimi-veterinary"><img src="https://shots.codotx.com/mimi-veterinary/home-desktop.webp" width="260" alt="Mimi Veterinary"></a><br><a href="themes/mimi-veterinary">Mimi Veterinary</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/minato-business-hotel"><img src="https://shots.codotx.com/minato-business-hotel/home-desktop.webp" width="260" alt="Minato Business Hotel"></a><br><a href="themes/minato-business-hotel">Minato Business Hotel</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/minori-seminars"><img src="https://shots.codotx.com/minori-seminars/home-desktop.webp" width="260" alt="Minori Seminars"></a><br><a href="themes/minori-seminars">Minori Seminars</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/minori-seminars"><img src="https://shots.codotx.com/minori-seminars/home-desktop.webp" width="260" alt="Minori Seminars"></a><br><a href="themes/minori-seminars">Minori Seminars</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/miru-academy"><img src="https://shots.codotx.com/miru-academy/home-desktop.webp" width="260" alt="Miru Academy"></a><br><a href="themes/miru-academy">Miru Academy</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mise-studio"><img src="https://shots.codotx.com/mise-studio/home-desktop.webp" width="260" alt="Mise Studio"></a><br><a href="themes/mise-studio">Mise Studio</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/misora-links"><img src="https://shots.codotx.com/misora-links/home-desktop.webp" width="260" alt="Misora Links"></a><br><a href="themes/misora-links">Misora Links</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/misora-links"><img src="https://shots.codotx.com/misora-links/home-desktop.webp" width="260" alt="Misora Links"></a><br><a href="themes/misora-links">Misora Links</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mitsuba-cargo"><img src="https://shots.codotx.com/mitsuba-cargo/home-desktop.webp" width="260" alt="Mitsuba Cargo"></a><br><a href="themes/mitsuba-cargo">Mitsuba Cargo</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mizuha-glass"><img src="https://shots.codotx.com/mizuha-glass/home-desktop.webp" width="260" alt="Mizuha Glass"></a><br><a href="themes/mizuha-glass">Mizuha Glass</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/mochi-pet-supply"><img src="https://shots.codotx.com/mochi-pet-supply/home-desktop.webp" width="260" alt="Mochi Pet Supply"></a><br><a href="themes/mochi-pet-supply">Mochi Pet Supply</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/mochi-pet-supply"><img src="https://shots.codotx.com/mochi-pet-supply/home-desktop.webp" width="260" alt="Mochi Pet Supply"></a><br><a href="themes/mochi-pet-supply">Mochi Pet Supply</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/moji-foundry"><img src="https://shots.codotx.com/moji-foundry/home-desktop.webp" width="260" alt="Moji Foundry"></a><br><a href="themes/moji-foundry">Moji Foundry</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/moku-floors"><img src="https://shots.codotx.com/moku-floors/home-desktop.webp" width="260" alt="Moku Floors"></a><br><a href="themes/moku-floors">Moku Floors</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/mori-no-kai"><img src="https://shots.codotx.com/mori-no-kai/home-desktop.webp" width="260" alt="Mori no Kai"></a><br><a href="themes/mori-no-kai">Mori no Kai</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/mori-no-kai"><img src="https://shots.codotx.com/mori-no-kai/home-desktop.webp" width="260" alt="Mori no Kai"></a><br><a href="themes/mori-no-kai">Mori no Kai</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/moyooshi-productions"><img src="https://shots.codotx.com/moyooshi-productions/home-desktop.webp" width="260" alt="Moyooshi Productions"></a><br><a href="themes/moyooshi-productions">Moyooshi Productions</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mugi-bakehouse"><img src="https://shots.codotx.com/mugi-bakehouse/home-desktop.webp" width="260" alt="Mugi Bakehouse"></a><br><a href="themes/mugi-bakehouse">Mugi Bakehouse</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/nagare-workation"><img src="https://shots.codotx.com/nagare-workation/home-desktop.webp" width="260" alt="Nagare Workation Hotel"></a><br><a href="themes/nagare-workation">Nagare Workation Hotel</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/nagare-workation"><img src="https://shots.codotx.com/nagare-workation/home-desktop.webp" width="260" alt="Nagare Workation Hotel"></a><br><a href="themes/nagare-workation">Nagare Workation Hotel</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/nagi-imaging"><img src="https://shots.codotx.com/nagi-imaging/home-desktop.webp" width="260" alt="Nagi Imaging"></a><br><a href="themes/nagi-imaging">Nagi Imaging</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/nagisa-grill"><img src="https://shots.codotx.com/nagisa-grill/home-desktop.webp" width="260" alt="Nagisa Grill"></a><br><a href="themes/nagisa-grill">Nagisa Grill</a></td>
-<td align="center" valign="top" width="33%"><a href="themes/nameshi-leather"><img src="https://shots.codotx.com/nameshi-leather/home-desktop.webp" width="260" alt="Nameshi Leather"></a><br><a href="themes/nameshi-leather">Nameshi Leather</a></td>
 </tr>
 <tr>
+<td align="center" valign="top" width="33%"><a href="themes/nameshi-leather"><img src="https://shots.codotx.com/nameshi-leather/home-desktop.webp" width="260" alt="Nameshi Leather"></a><br><a href="themes/nameshi-leather">Nameshi Leather</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/nami-staffing"><img src="https://shots.codotx.com/nami-staffing/home-desktop.webp" width="260" alt="Nami Staffing"></a><br><a href="themes/nami-staffing">Nami Staffing</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/narau-academy"><img src="https://shots.codotx.com/narau-academy/home-desktop.webp" width="260" alt="Narau Academy"></a><br><a href="themes/narau-academy">Narau Academy</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/naru-clinic"><img src="https://shots.codotx.com/naru-clinic/home-desktop.webp" width="260" alt="Naru Clinic"></a><br><a href="themes/naru-clinic">Naru Clinic</a></td>
