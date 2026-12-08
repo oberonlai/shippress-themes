@@ -43,7 +43,7 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-frame sp-reveal sp-reveal--wipe td-frame--m","layout":{"type":"default"}} -->
 <div class="wp-block-group td-frame sp-reveal sp-reveal--wipe td-frame--m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-frame__img"} -->
-<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-05-sprint.webp' ); ?>" alt="Two people pairing at one laptop with sticky notes on the table edge"/></figure>
+<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-05-sprint.webp' ); ?>" alt="Two hands pointing at a grid of blank sage sticky notes beside a component printout"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"td-cap"} -->
 <p class="td-cap">15:00 Fix-it sprint</p>
 <!-- /wp:paragraph --></div>
