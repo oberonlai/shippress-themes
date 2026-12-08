@@ -19,6 +19,7 @@ Sample content is included and imported on activation. Optional contact and news
 = Fonts =
 * Schibsted Grotesk (SIL Open Font License 1.1) - headings, figures, the wordmark.
 * Onest (SIL Open Font License 1.1) - body text, labels, buttons.
+* Noto Sans JP (SIL Open Font License 1.1) - Japanese headings, CJK subset.
 * Noto Sans TC (SIL Open Font License 1.1) - Traditional Chinese headings, CJK subset.
 The font files and their licences are in assets/fonts.
 
