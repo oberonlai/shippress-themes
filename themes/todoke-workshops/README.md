@@ -15,3 +15,23 @@ A theme for an accessibility workshop series for in-house design-system teams.
 - Fonts (bundled, OFL-1.1): Inter Tight, Hanken Grotesk, IBM Plex Mono; Noto Sans TC and JP subsets for headings. Loaded through theme.json so the editor and the front end match.
 - Scroll effects: parallax on the hero photograph and the day band, wipe on the frames, staggered rows, count-up figures. All respect prefers-reduced-motion and show final content without JavaScript.
 - Photographs are bundled sample images in `assets/images/demo`; replace them with your own.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/todoke-workshops/home-desktop.webp" width="640" alt="Todoke Workshops home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/todoke-workshops/home-mobile.webp" width="200" alt="Todoke Workshops home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/todoke-workshops/about-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/todoke-workshops/news-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/todoke-workshops/article-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/todoke-workshops/category-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/todoke-workshops/tag-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/todoke-workshops/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/todoke-workshops/contact-desktop.webp) · [mobile](https://shots.codotx.com/todoke-workshops/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/todoke-workshops/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/todoke-workshops/ja/home-desktop.webp) · [fr](https://shots.codotx.com/todoke-workshops/fr/home-desktop.webp) · [de](https://shots.codotx.com/todoke-workshops/de/home-desktop.webp)
+<!-- screenshots:end -->
