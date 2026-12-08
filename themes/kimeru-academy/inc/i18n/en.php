@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'ab_ha' => 'About',
 	'ab_hanna' => 'Hanna Sjöberg',
@@ -125,6 +125,7 @@ return array(
 	'ct_s2_p1' => 'The booking form asks for your name, work email, company and role. The roles are sales engineer, solutions consultant, pre-sales lead, account executive, or other. It asks how many people are joining: one, two to three, or four or more. It asks which cohort you prefer: 07, 08, 09, or a private cohort. It asks for a preferred syllabus call date, a message, and a consent checkbox.',
 	'ct_s2_p2' => 'A Thursday call is 17:00 to 17:30 CET. The next published one is Thu 7 Jan 2027 at 17:00 CET. Up to twenty people may join that call. It is free, and one session is sampled live. Use hello@ for an invoice that has already been issued, or for anything that is not a seat. We answer during office hours. We do not ask you to send a card number by email.',
 	'cta_book' => 'Book the syllabus call',
+	'date_fmt' => 'j F Y',
 	'day_cap' => 'Saturday after week six, in the studio',
 	'day_h' => 'Demo Day',
 	'day_p' => 'Demo Day is the last Saturday of each cohort, in our studio at Canal Row. Every participant runs their three-scene demo for a panel of real buyers — procurement leads and operations managers who have sat through hundreds of tours — and gets their questions, not ours. You leave with a recording, a written review and a scoping document you can send on Monday.',
@@ -285,6 +286,7 @@ return array(
 	'sc2_n' => 'Felix and two colleagues',
 	'sc2_p' => 'Felix and two colleagues left with one scoping template that ends every proof of value with a date.',
 	'sc2_r' => 'Payroll software team',
+	'search_results' => 'Search results for: %s',
 	'sess_1' => 'The buyer\'s job, not the feature list',
 	'sess_10' => 'The scoping document',
 	'sess_11' => 'Security reviews and the champion',
