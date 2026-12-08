@@ -13,62 +13,62 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-people__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-people__grid"><!-- wp:group {"className":"na-people__ph","layout":{"type":"default"}} -->
 <div class="wp-block-group na-people__ph"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-people__img"} -->
-<figure class="wp-block-image size-full na-people__img"><img src="<?php echo narau_academy_img( 'img-14.webp' ); ?>" alt="Seven facilitators standing by a window with papers, shown from the waist up."/></figure>
+<figure class="wp-block-image size-full na-people__img"><img src="<?php echo narau_academy_img( 'img-14.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a9049ab90' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-people__r","layout":{"type":"default"}} -->
 <div class="wp-block-group na-people__r"><!-- wp:paragraph {"className":"na-word"} -->
-<p class="na-word">Facilitators</p>
+<p class="na-word"><?php echo wp_kses_post( narau_academy_t( 'k5b2f2979' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-dotlab"} -->
-<p class="na-dotlab"><span class="na-dot"></span>The seven people who read every draft</p>
+<p class="na-dotlab"><span class="na-dot"></span><?php echo wp_kses_post( narau_academy_t( 'kcf75b4eb' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">The same seven facilitators read every draft, at Harbour Mill and online.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kec67698a' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-plist sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group na-plist sp-stagger"><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Ilse Varga</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'k12634c84' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">founder, programme lead</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'k2a5d772b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Daniel Osei</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'k89f6f970' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">lead facilitator</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'k8b2a61f9' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Mei-Ling Hartmann</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'k0fa76c4c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">critique lead</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'k8fb541bf' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Tomás Ribeiro</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'k9811ed97' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">assessment design</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'k1e1ac01b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Priya Nandakumar</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'k1d100a7c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">media &amp; accessibility</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'kaa301451' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Jonas Lindqvist</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'kbc95d396' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">cohort coordinator</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'k214bc99f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-person sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-person sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-person__n"} -->
-<p class="na-person__n">Amara Okafor</p>
+<p class="na-person__n"><?php echo wp_kses_post( narau_academy_t( 'kd0c02a62' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-person__r"} -->
-<p class="na-person__r">alumni &amp; pilots</p>
+<p class="na-person__r"><?php echo wp_kses_post( narau_academy_t( 'kf81a4f38' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:buttons {"className":"na-textlink-wrap"} -->
 <div class="wp-block-buttons na-textlink-wrap"><!-- wp:button {"className":"na-textlink"} -->
-<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/facilitators/">Meet the facilitators</a></div>
+<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/facilitators/"><?php echo wp_kses_post( narau_academy_t( 'kc6aa4b6c' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

@@ -14,18 +14,18 @@
 <div class="wp-block-group na-intro__grid"><!-- wp:group {"className":"na-intro__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-intro__l"><!-- wp:group {"className":"na-tilt sp-reveal sp-reveal--zoom","layout":{"type":"default"}} -->
 <div class="wp-block-group na-tilt sp-reveal sp-reveal--zoom"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-tilt__img"} -->
-<figure class="wp-block-image size-full na-tilt__img"><img src="<?php echo narau_academy_img( 'img-04.webp' ); ?>" alt="Laptop with a blurred e-learning slide, a printed bar chart, and coffee on a desk."/></figure>
+<figure class="wp-block-image size-full na-tilt__img"><img src="<?php echo narau_academy_img( 'img-04.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a34e79755' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"na-eyebrow na-eyebrow--dark"} -->
-<p class="na-eyebrow na-eyebrow--dark">The course map</p>
+<p class="na-eyebrow na-eyebrow--dark"><?php echo wp_kses_post( narau_academy_t( 'k65d4fbbf' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"na-h2"} -->
-<h2 class="wp-block-heading na-h2">Scattered modules, one course people finish</h2>
+<h2 class="wp-block-heading na-h2"><?php echo wp_kses_post( narau_academy_t( 'k8f1b2680' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Most corporate courses are finished by the people who built them and almost nobody else. The slides are accurate, the quiz is compliant, and the completion report still stops at module two. The brief never quite named the performance problem, or who on the job must finish. That is the course we ask a team to bring.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k5b38c4eb' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Narau Academy is a six-week certificate for the teams who make those courses. You arrive as a team of two to four with one real course from your company, and you rebuild it in the open: mapped to the work people actually do, tested with five critiques, piloted with real learners in week six. Plan on four to five hours a person each week. You leave with a pilot and a certificate.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kf9dd9efb' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">We have run cohorts since 2017 from a studio at Harbour Mill, on the third floor of 41 Canal Row in Alderport, and online on the same schedule. Twelve teams per cohort, four cohorts a year, the same seven facilitators reading every draft. The next cohort starts on 9 February 2027. Applications close on 19 January 2027.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k62fdc554' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-intro__r","layout":{"type":"default"}} -->
 <div class="wp-block-group na-intro__r"><!-- wp:group {"className":"na-map2","layout":{"type":"default"}} -->

@@ -16,11 +16,11 @@
 <!-- /wp:group --><!-- wp:group {"className":"na-in na-ph__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-ph__in"><!-- wp:group {"className":"na-ph__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-ph__t"><!-- wp:paragraph {"className":"na-eyebrow na-eyebrow--dark"} -->
-<p class="na-eyebrow na-eyebrow--dark">Modules</p>
+<p class="na-eyebrow na-eyebrow--dark"><?php echo wp_kses_post( narau_academy_t( 'kbf17ac14' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"na-h1 na-h1--inner"} -->
-<h1 class="wp-block-heading na-h1 na-h1--inner">Modules</h1>
+<h1 class="wp-block-heading na-h1 na-h1--inner"><?php echo wp_kses_post( narau_academy_t( 'kbf17ac14' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-lede"} -->
-<p class="na-lede">Six modules run across the six weeks. A team practises each one on the single course it brought from its company.</p>
+<p class="na-lede"><?php echo wp_kses_post( narau_academy_t( 'k1c3b8a61' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -29,96 +29,96 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-mods__list na-mods__list--one sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mods__list na-mods__list--one sp-stagger"><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-05.webp' ); ?>" alt="Two people writing a one-page brief at a table, close on their hands and the paper."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-05.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'aa1126363' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Module 1 · Performance brief</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'kd058a997' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Performance brief is the first module, and it is the work of week one. The team writes the performance problem in the job: what someone must do, and who must finish the course. That page is the document the course map has to follow.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'ka609b776' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">In the studio this is two people at a table with the page, marking what the course is for. The four to five hours that week go into agreeing the problem inside the team, before a new list of topics is written. Daniel Osei, lead facilitator, reads the brief with the rest of the seven.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k15a2670b' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">There is no critique on the Wednesday of week one. The brief is what week two's readers hold beside the map, and it is what week six's pilot is later set against when the team reads the data from eight real learners.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kf5900aa3' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-06.webp' ); ?>" alt="A course map of sticky notes and string across a whiteboard."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-06.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a2cf7ddc4' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Module 2 · Course mapping</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'ke60f5a1b' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Course mapping is the second module, practised in week two. The team builds a map that places tasks before topics, so the order of the course follows the order of the work. Notes on a wall are enough.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k4f648e8a' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">The point is the sequence a learner will meet, tied to the performance brief from week one. The Wednesday of week two is the first critique: twenty minutes, three readers, the map on the table. Readers ask whether the next task is visible and whether the sequence still serves the people who must finish.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kc6818add' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">The same map is what week three's practice activity is chosen from, and what week four's mid-point critique looks at as a whole. Twelve teams do this work in the same week, each on its own company course.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k06660500' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-07.webp' ); ?>" alt="A learner trying a practice task on a tablet while a facilitator watches."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-07.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'aac224585' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Module 3 · Practice design</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'k19473f2d' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Practice design is the third module, in week three. The team storyboards one practice activity. One activity is the week's deliverable: the frames of what the learner does, marked in pencil and notes, clear enough for someone else to run.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k470dbe5e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">The team chooses the task on the map that most needs practice and drafts the instructions and the materials. The Wednesday critique is the second of five, again a twenty-minute round with three readers. The storyboard may be rough.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k9c5c1cb7' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">It has to be specific enough that the build in week five can produce it in plain language, and that the pilot in week six can place it in front of eight real learners. Live sessions on Tuesday and Thursday are where the team tests whether the frames make sense aloud.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'ka6c6fa75' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-08.webp' ); ?>" alt="A feedback sheet and rubric being annotated with a pen."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-08.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'ae7b2c82d' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Module 4 · Feedback and assessment</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'k1453b26e' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Feedback and assessment is the fourth module. Tomás Ribeiro leads assessment design. The team writes the feedback a learner receives during the practice, and the check that shows whether the performance problem is being met.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'ka4da893f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">On the table is a feedback sheet and a rubric, annotated by hand, with comments a learner can use on the next try. The language stays plain, and each comment points at a task on the course map. This module feeds the mid-point critique in week four, when the whole map is read, and it feeds the build in week five.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k0c2db3d2' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">The certificate is judged in the same spirit: each week by its deliverable, and week six by the pilot with eight learners, the reading of the data, and the presentation to the cohort.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kc08109c1' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-09.webp' ); ?>" alt="A person recording a short narration at a desk microphone with headphones."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-09.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a8e9b1907' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Module 5 · Media and accessibility</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'k049874f1' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Media and accessibility is the fifth module, led by Priya Nandakumar, and it belongs to week five, Build. The team produces the pieces the course map actually asks for. That may be a short narration recorded at a desk, a printed page, or a practice a learner tries on a tablet.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k81d4866a' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">The Wednesday critique of week five reads the build for accessibility and for plain language. The team asks whether a colleague can finish the piece inside the real job, which is the standard set by the performance brief and the map. The four to five hours are shared across the two to four people on the team.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kf4383eff' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Production stays tied to the one practice activity storyboarded in week three, so the build serves that activity rather than filling a library of extra material.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k36507ce0' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-10.webp' ); ?>" alt="A small pilot group of learners at laptops in a bright room."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-10.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a61a97f81' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Module 6 · Pilot and transfer</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'kbc687771' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Pilot and transfer is the sixth module, and it is week six. Amara Okafor leads alumni and pilots. The team runs the rebuilt course with eight real learners, reads the data, and presents to the cohort.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k901220a5' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">The Wednesday of week six is the fifth critique, twenty minutes with three readers, and the pilot material is what those readers hold. The presentation sits with that critique. The eight learners come from the work the brief named in week one.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kc05e021c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">After the cohort, The Draft, the monthly letter on the first Tuesday, is how teams hear from the studio. A team that needs a later cohort to finish uses the certificate extension, at €290 excluding VAT, and joins the next opening. The next cohort opens on 9 February 2027.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k53443794' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -131,11 +131,11 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-pillrow","layout":{"type":"default"}} -->
 <div class="wp-block-group na-pillrow"><!-- wp:buttons {"className":"na-pillwrap"} -->
 <div class="wp-block-buttons na-pillwrap"><!-- wp:button {"className":"na-pill"} -->
-<div class="wp-block-button na-pill"><a class="wp-block-button__link wp-element-button" href="/reserve/">Reserve a cohort<span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
+<div class="wp-block-button na-pill"><a class="wp-block-button__link wp-element-button" href="/reserve/"><?php echo wp_kses_post( narau_academy_t( 'k8cef44ee' ) ); ?><span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --><!-- wp:buttons {"className":"na-textlink-wrap"} -->
 <div class="wp-block-buttons na-textlink-wrap"><!-- wp:button {"className":"na-textlink"} -->
-<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/certificate/">See the week-by-week sheet</a></div>
+<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/certificate/"><?php echo wp_kses_post( narau_academy_t( 'kf4431565' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

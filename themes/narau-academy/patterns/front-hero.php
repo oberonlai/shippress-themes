@@ -16,7 +16,7 @@
 <!-- /wp:group --><!-- wp:group {"className":"na-strip sp-marquee","layout":{"type":"default"}} -->
 <div class="wp-block-group na-strip sp-marquee"><!-- wp:group {"className":"na-track-wrap","layout":{"type":"default"}} -->
 <div class="wp-block-group na-track-wrap"><!-- wp:html -->
-<div class="na-track"><figure class="na-frame"><img src="<?php echo narau_academy_img( 'img-01.webp' ); ?>" alt="Printed syllabus pages in a row on a pale table, two hands moving one page."/></figure><figure class="na-frame"><img src="<?php echo narau_academy_img( 'img-02.webp' ); ?>" alt="Storyboard sheets with sketched frames, marked with pencils and sticky notes, from above."/></figure><figure class="na-frame"><img src="<?php echo narau_academy_img( 'img-03.webp' ); ?>" alt="Four people in a critique at a wall of pinned printed screens, one person pointing."/></figure></div>
+<div class="na-track"><figure class="na-frame"><img src="<?php echo narau_academy_img( 'img-01.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'ae51f4a7d' ) ); ?>"/></figure><figure class="na-frame"><img src="<?php echo narau_academy_img( 'img-02.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a953b453a' ) ); ?>"/></figure><figure class="na-frame"><img src="<?php echo narau_academy_img( 'img-03.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a500027d7' ) ); ?>"/></figure></div>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-track-wrap","layout":{"type":"default"}} -->
 <div class="wp-block-group na-track-wrap"><!-- wp:html -->
@@ -26,11 +26,11 @@
 <!-- /wp:group --><!-- wp:group {"className":"na-hero__body","layout":{"type":"default"}} -->
 <div class="wp-block-group na-hero__body"><!-- wp:group {"className":"na-panel","layout":{"type":"default"}} -->
 <div class="wp-block-group na-panel"><!-- wp:paragraph {"className":"na-eyebrow"} -->
-<p class="na-eyebrow">Narau Academy · Instructional design certificate</p>
+<p class="na-eyebrow"><?php echo wp_kses_post( narau_academy_t( 'k59f70312' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"na-h1"} -->
-<h1 class="wp-block-heading na-h1">Courses your people actually finish.</h1>
+<h1 class="wp-block-heading na-h1"><?php echo wp_kses_post( narau_academy_t( 'k146231a5' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-panel__p"} -->
-<p class="na-panel__p">A six-week certificate for corporate learning teams. Bring one real course; rebuild it in five critiques; leave with a pilot.</p>
+<p class="na-panel__p"><?php echo wp_kses_post( narau_academy_t( 'kc1057a07' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-info","layout":{"type":"default"}} -->
 <div class="wp-block-group na-info"><!-- wp:group {"className":"na-prog","layout":{"type":"default"}} -->
@@ -42,29 +42,29 @@
 <div class="wp-block-group na-cell"><!-- wp:paragraph {"className":"na-cell__n"} -->
 <p class="na-cell__n">6</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-cell__l"} -->
-<p class="na-cell__l">weeks</p>
+<p class="na-cell__l"><?php echo wp_kses_post( narau_academy_t( 'kae60f11a' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-cell","layout":{"type":"default"}} -->
 <div class="wp-block-group na-cell"><!-- wp:paragraph {"className":"na-cell__n"} -->
 <p class="na-cell__n">5</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-cell__l"} -->
-<p class="na-cell__l">critiques</p>
+<p class="na-cell__l"><?php echo wp_kses_post( narau_academy_t( 'kaf02b6a3' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-cell","layout":{"type":"default"}} -->
 <div class="wp-block-group na-cell"><!-- wp:paragraph {"className":"na-cell__n"} -->
 <p class="na-cell__n">12</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-cell__l"} -->
-<p class="na-cell__l">teams per cohort</p>
+<p class="na-cell__l"><?php echo wp_kses_post( narau_academy_t( 'k0e30f5b9' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-cell","layout":{"type":"default"}} -->
 <div class="wp-block-group na-cell"><!-- wp:paragraph {"className":"na-cell__n"} -->
-<p class="na-cell__n">9 Feb</p>
+<p class="na-cell__n"><?php echo wp_kses_post( narau_academy_t( 'k7d64c944' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-cell__l"} -->
-<p class="na-cell__l">next cohort, 2027</p>
+<p class="na-cell__l"><?php echo wp_kses_post( narau_academy_t( 'k5a685aaa' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:buttons {"className":"na-pillwrap"} -->
 <div class="wp-block-buttons na-pillwrap"><!-- wp:button {"className":"na-pill"} -->
-<div class="wp-block-button na-pill"><a class="wp-block-button__link wp-element-button" href="/reserve/">Reserve a cohort<span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
+<div class="wp-block-button na-pill"><a class="wp-block-button__link wp-element-button" href="/reserve/"><?php echo wp_kses_post( narau_academy_t( 'k8cef44ee' ) ); ?><span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

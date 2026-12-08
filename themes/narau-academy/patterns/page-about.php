@@ -16,14 +16,14 @@
 <!-- /wp:group --><!-- wp:group {"className":"na-in na-ph__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-ph__in"><!-- wp:group {"className":"na-ph__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-ph__t"><!-- wp:paragraph {"className":"na-eyebrow na-eyebrow--dark"} -->
-<p class="na-eyebrow na-eyebrow--dark">About</p>
+<p class="na-eyebrow na-eyebrow--dark"><?php echo wp_kses_post( narau_academy_t( 'k8f7f4c1c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"na-h1 na-h1--inner"} -->
-<h1 class="wp-block-heading na-h1 na-h1--inner">About</h1>
+<h1 class="wp-block-heading na-h1 na-h1--inner"><?php echo wp_kses_post( narau_academy_t( 'k8f7f4c1c' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-lede"} -->
-<p class="na-lede">Narau Academy has run a six-week instructional design certificate since 2017, from a studio at Harbour Mill and online. Teams of two to four people from one company bring one real course and leave with a pilot and a certificate.</p>
+<p class="na-lede"><?php echo wp_kses_post( narau_academy_t( 'kaa46d168' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-ph__img"} -->
-<figure class="wp-block-image size-full na-ph__img"><img src="<?php echo narau_academy_img( 'img-01.webp' ); ?>" alt="A printed syllabus spread in a row of pages across a long pale table, two hands moving one page."/></figure>
+<figure class="wp-block-image size-full na-ph__img"><img src="<?php echo narau_academy_img( 'img-01.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a7596a3db' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"na-sec na-prose","layout":{"type":"default"},"tagName":"section","align":"full"} -->
@@ -31,15 +31,15 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">A studio for courses people leave unfinished</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'kb71f57a8' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Most corporate courses are finished by the people who built them and almost nobody else. The slides are accurate, the quiz is compliant, and the completion report still stops at module two. Narau Academy is the six-week certificate for the teams who make those courses.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k4f111293' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">You arrive as a team of two to four with one real course from your company, and you rebuild it in the open: mapped to the work people actually do, tested in five critiques, and piloted with real learners in week six. We have run cohorts since 2017 from a studio at Harbour Mill and online. Twelve teams join each cohort, and we run four cohorts a year.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kf6c34aed' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">The same seven facilitators read every draft. Each person sets aside four to five hours a week. Live sessions sit on Tuesday and Thursday, from 15:00 to 17:00 CET, whether the team is in the room or online.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kb6264131' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -49,71 +49,71 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">What we believe</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'k5aa68c7d' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">We hold four working beliefs, and every week of the certificate is built on them.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kba906925' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:group {"className":"na-mods__list na-mods__list--one na-mods__list--b sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mods__list na-mods__list--one na-mods__list--b sp-stagger"><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-05.webp' ); ?>" alt="Two people writing a one-page brief at a table, close on their hands and the paper."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-05.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'aa1126363' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Brief</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k210a2592' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">A course is for the people who have to do the work</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'kdbcec5ed' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">First, a course is for the people who have to do the work, so the brief names who must finish before it names topics.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kd71ddaea' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-06.webp' ); ?>" alt="A course map of sticky notes and string across a whiteboard."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-06.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a2cf7ddc4' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Map</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k46f3ea05' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Tasks come before topics</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'kcbb930e6' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Second, the map puts tasks before topics, because the order of the job matters more than the order of the author's outline.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'kde3fb5f6' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-07.webp' ); ?>" alt="A learner trying a practice task on a tablet while a facilitator watches."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-07.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'aac224585' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Critique</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k0085a421' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">Drafts are read in the open</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'k04893c5c' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Third, drafts are read in the open: five critiques, each a twenty-minute round with three readers, are part of the weeks rather than a polish at the end.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'ke6bf0546' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-mod na-mod--lg sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod na-mod--lg sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-mod__img"} -->
-<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-08.webp' ); ?>" alt="A feedback sheet and rubric being annotated with a pen."/></figure>
+<figure class="wp-block-image size-full na-mod__img"><img src="<?php echo narau_academy_img( 'img-08.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'ae7b2c82d' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-mod__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-mod__t"><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Transfer</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k6950810f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"na-mod__h"} -->
-<h3 class="wp-block-heading na-mod__h">The pilot is part of the certificate</h3>
+<h3 class="wp-block-heading na-mod__h"><?php echo wp_kses_post( narau_academy_t( 'k47738df1' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-mod__p"} -->
-<p class="na-mod__p">Fourth, the pilot is part of the certificate. In week six the team runs the course with eight real learners, reads what the data shows, and presents.</p>
+<p class="na-mod__p"><?php echo wp_kses_post( narau_academy_t( 'k080cd02a' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"na-body na-body--after"} -->
-<p class="na-body na-body--after">A certificate follows that pilot. We keep the cohort at twelve teams so those readings stay specific to the course on the table.</p>
+<p class="na-body na-body--after"><?php echo wp_kses_post( narau_academy_t( 'k8a394335' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -125,17 +125,17 @@
 <div class="wp-block-group na-chap__t"><!-- wp:html -->
 <span class="na-no">01</span>
 <!-- /wp:html --><!-- wp:heading {"level":2,"className":"na-chap__h"} -->
-<h2 class="wp-block-heading na-chap__h">Harbour Mill</h2>
+<h2 class="wp-block-heading na-chap__h"><?php echo wp_kses_post( narau_academy_t( 'k14da6db0' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-chap__p"} -->
-<p class="na-chap__p">The studio is on the third floor of Harbour Mill, 41 Canal Row, Alderport. It is a converted mill with a reception corner, daylight, long tables, and walls where teams pin screens for critique. Online sessions follow the same clock as the room, so a team at the mill and a team joining from elsewhere share one timetable.</p>
+<p class="na-chap__p"><?php echo wp_kses_post( narau_academy_t( 'kf20f710f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:buttons {"className":"na-textlink na-textlink--light-wrap"} -->
 <div class="wp-block-buttons na-textlink na-textlink--light-wrap"><!-- wp:button {"className":"na-textlink na-textlink--light"} -->
-<div class="wp-block-button na-textlink na-textlink--light"><a class="wp-block-button__link wp-element-button" href="/contact/">Contact the studio</a></div>
+<div class="wp-block-button na-textlink na-textlink--light"><a class="wp-block-button__link wp-element-button" href="/contact/"><?php echo wp_kses_post( narau_academy_t( 'k8ffb05cd' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-chap__ph sp-reveal sp-reveal--zoom","layout":{"type":"default"}} -->
 <div class="wp-block-group na-chap__ph sp-reveal sp-reveal--zoom"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-chap__img"} -->
-<figure class="wp-block-image size-full na-chap__img"><img src="<?php echo narau_academy_img( 'img-15.webp' ); ?>" alt="The entrance and reception corner of a converted mill, with plants and daylight."/></figure>
+<figure class="wp-block-image size-full na-chap__img"><img src="<?php echo narau_academy_img( 'img-15.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'a47fa566e' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -145,13 +145,13 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">Hours and visits</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'k14335dc9' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Office hours are Monday to Thursday, 09:00 to 17:30, and Friday, 09:00 to 13:00 CET. Critique days are the Wednesdays of weeks two to six. Jonas Lindqvist coordinates the cohort so both the mill and the online room stay aligned.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kf517ee63' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Visitors come by appointment during office hours. For the studio, write to studio@narau-academy.example or call +00 20 7000 4180. For a seat in a cohort, write to cohorts@narau-academy.example.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kac505282' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

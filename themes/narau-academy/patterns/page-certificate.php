@@ -16,14 +16,14 @@
 <!-- /wp:group --><!-- wp:group {"className":"na-in na-ph__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-ph__in"><!-- wp:group {"className":"na-ph__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-ph__t"><!-- wp:paragraph {"className":"na-eyebrow na-eyebrow--dark"} -->
-<p class="na-eyebrow na-eyebrow--dark">Certificate</p>
+<p class="na-eyebrow na-eyebrow--dark"><?php echo wp_kses_post( narau_academy_t( 'keb0f48a1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"na-h1 na-h1--inner"} -->
-<h1 class="wp-block-heading na-h1 na-h1--inner">The certificate</h1>
+<h1 class="wp-block-heading na-h1 na-h1--inner"><?php echo wp_kses_post( narau_academy_t( 'k259060bb' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-lede"} -->
-<p class="na-lede">The certificate runs for six weeks. Each person spends four to five hours a week, and the team leaves with a pilot and a certificate.</p>
+<p class="na-lede"><?php echo wp_kses_post( narau_academy_t( 'keb1de2d9' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-ph__img"} -->
-<figure class="wp-block-image size-full na-ph__img"><img src="<?php echo narau_academy_img( 'img-02.webp' ); ?>" alt="Storyboard sheets with sketched frames being marked up with pencils and sticky notes."/></figure>
+<figure class="wp-block-image size-full na-ph__img"><img src="<?php echo narau_academy_img( 'img-02.webp' ); ?>" alt="<?php echo esc_attr( narau_academy_t( 'aae49c3ee' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"na-sec na-prose","layout":{"type":"default"},"tagName":"section","align":"full"} -->
@@ -31,17 +31,17 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">Hours, critiques, and the cohort</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'k453e1c58' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Each person sets aside four to five hours in every week of the six. Live sessions are on Tuesday and Thursday, 15:00 to 17:00 CET, from Harbour Mill and online on the same clock. Critique days are the Wednesdays of weeks two to six, so the certificate holds five critiques.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k08a7af48' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Week one has live sessions and the brief, and the Wednesday critiques begin in week two. Twelve teams share a cohort. A team is two, three, or four people from one company, and the team brings one course.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k06513dc8' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Four cohorts run in 2027, opening on 9 February, 20 April, 14 September, and 9 November. Applications for the February cohort close on 19 January 2027. The weekly hours cover the draft you bring to the live session, the critique when the week has one, and the revision that follows.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kcaaea62c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">The same seven facilitators read every draft.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k702dcfb4' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -50,46 +50,46 @@
 <section class="wp-block-group alignfull na-sec na-weeks na-weeks--inner"><!-- wp:group {"className":"na-sheet","layout":{"type":"default"}} -->
 <div class="wp-block-group na-sheet"><!-- wp:group {"className":"na-side","layout":{"type":"default"}} -->
 <div class="wp-block-group na-side"><!-- wp:paragraph {"className":"na-word"} -->
-<p class="na-word">Six weeks</p>
+<p class="na-word"><?php echo wp_kses_post( narau_academy_t( 'kee4af5ce' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-dotlab"} -->
-<p class="na-dotlab"><span class="na-dot"></span>The certificate, week by week</p>
+<p class="na-dotlab"><span class="na-dot"></span><?php echo wp_kses_post( narau_academy_t( 'k5e60ab47' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-side__p"} -->
-<p class="na-side__p">Live sessions Tuesday and Thursday, 15:00 to 17:00 CET. Critiques on the Wednesdays of weeks two to six.</p>
+<p class="na-side__p"><?php echo wp_kses_post( narau_academy_t( 'k954681b8' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-idx","layout":{"type":"default"}} -->
 <div class="wp-block-group na-idx"><!-- wp:paragraph {"className":"na-idx__a"} -->
-<p class="na-idx__a"><a href="#cw1">Week 1</a></p>
+<p class="na-idx__a"><a href="#cw1"><?php echo wp_kses_post( narau_academy_t( 'kd6f637a6' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
-<p class="na-idx__a"><a href="#cw2">Week 2</a></p>
+<p class="na-idx__a"><a href="#cw2"><?php echo wp_kses_post( narau_academy_t( 'k65c4ba23' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
-<p class="na-idx__a"><a href="#cw3">Week 3</a></p>
+<p class="na-idx__a"><a href="#cw3"><?php echo wp_kses_post( narau_academy_t( 'k03ad46b2' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
-<p class="na-idx__a"><a href="#cw4">Week 4</a></p>
+<p class="na-idx__a"><a href="#cw4"><?php echo wp_kses_post( narau_academy_t( 'k024f2ea1' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
-<p class="na-idx__a"><a href="#cw5">Week 5</a></p>
+<p class="na-idx__a"><a href="#cw5"><?php echo wp_kses_post( narau_academy_t( 'ka9fdae21' ) ); ?></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
-<p class="na-idx__a"><a href="#cw6">Week 6</a></p>
+<p class="na-idx__a"><a href="#cw6"><?php echo wp_kses_post( narau_academy_t( 'k1936a279' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:buttons {"className":"na-textlink-wrap"} -->
 <div class="wp-block-buttons na-textlink-wrap"><!-- wp:button {"className":"na-textlink"} -->
-<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/reserve/">Reserve a cohort</a></div>
+<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/reserve/"><?php echo wp_kses_post( narau_academy_t( 'k8cef44ee' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk-list sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk-list sp-stagger"><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"cw1"} -->
 <div id="cw1" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Week 1</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'kd6f637a6' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Brief</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k210a2592' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Name the performance problem</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k4d2f40e3' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">The deliverable is the performance problem and a clear account of who must finish. The team uses its four to five hours to put that problem on a page the later weeks can cite. There is no Wednesday critique in week one.</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'kb462ebb4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__meta","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__meta"><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">4–5 hours per person</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'ka30398e1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">Live sessions only</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'kaf920033' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:html -->
@@ -97,19 +97,19 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"cw2"} -->
 <div id="cw2" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Week 2</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'k65c4ba23' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Map</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k46f3ea05' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Draw the course map</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k34704fb3' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">The deliverable is a course map that places tasks before topics. The first critique is the Wednesday of this week: a twenty-minute round with three readers.</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'k4293889d' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__meta","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__meta"><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">4–5 hours per person</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'ka30398e1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">Critique on Wednesday</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'k8473d8cb' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:html -->
@@ -117,19 +117,19 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"cw3"} -->
 <div id="cw3" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Week 3</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'k03ad46b2' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Practice</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k8c004d7e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Storyboard one practice activity</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k20cf311d' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">The deliverable is a storyboard of one practice activity, the thing a learner does. The second critique falls on the Wednesday of week three, again twenty minutes with three readers.</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'k77ba4640' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__meta","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__meta"><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">4–5 hours per person</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'ka30398e1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">Critique on Wednesday</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'k8473d8cb' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:html -->
@@ -137,19 +137,19 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"cw4"} -->
 <div id="cw4" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Week 4</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'k024f2ea1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Critique</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k0085a421' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Bring the whole map to the critique</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k95fb6ae5' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">The deliverable is the whole map, brought to a mid-point studio critique. Readers look at the brief, the map, and the practice storyboard together. The round is still twenty minutes, with three readers, on the Wednesday.</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'k580398ac' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__meta","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__meta"><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">4–5 hours per person</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'ka30398e1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">Mid-point critique on Wednesday</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'k72a11db7' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:html -->
@@ -157,19 +157,19 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"cw5"} -->
 <div id="cw5" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Week 5</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'ka9fdae21' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Build</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'kc74c1f42' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Build for accessibility and plain language</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k1aabaa03' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">The team produces what a learner will use, with attention to accessibility and plain language. The Wednesday critique of week five reads that build.</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'k92ac8c30' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__meta","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__meta"><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">4–5 hours per person</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'ka30398e1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">Critique on Wednesday</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'k8473d8cb' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:html -->
@@ -177,19 +177,19 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"cw6"} -->
 <div id="cw6" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Week 6</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'k1936a279' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Transfer</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k6950810f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Pilot with eight real learners</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'kb3b3b2a2' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">The team pilots the course with eight real learners, reads the data from that pilot, and presents. The fifth critique sits on the Wednesday of week six. Each of these weeks still asks four to five hours from each person. The pilot uses the team's own course and eight real learners. The presentation is the close of the six weeks, and it sits in the same week as the last critique.</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'ke2fe4a1b' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__meta","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__meta"><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">4–5 hours per person</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'ka30398e1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-meta"} -->
-<p class="na-meta">Final critique and presentation</p>
+<p class="na-meta"><?php echo wp_kses_post( narau_academy_t( 'kd7b17d7f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:html -->
@@ -203,15 +203,15 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">Assessment and the certificate</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'k55e00d55' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Assessment follows the deliverable of the week. Facilitators look for a named performance problem and the people who must finish, a course map ordered by tasks, a storyboard of one practice activity, a build that attends to accessibility and plain language, and a pilot with eight real learners together with a reading of the data and a presentation. Mei-Ling Hartmann leads the critiques.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k0b9647e4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Tomás Ribeiro leads assessment design. Ilse Varga leads the programme. The same seven facilitators read the drafts of all twelve teams, so each team is held to the same week's work.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kdb54300f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">The team that completes the six weeks, including the pilot and the presentation, receives the certificate. A team that needs another cohort to finish takes the certificate extension and joins the next cohort. The extension fee is published on the fees page.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'ke694c06f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

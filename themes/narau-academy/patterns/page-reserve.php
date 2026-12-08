@@ -12,11 +12,11 @@
 <section class="wp-block-group alignfull na-phead na-ph"><!-- wp:group {"className":"na-in na-ph__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-ph__in"><!-- wp:group {"className":"na-ph__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-ph__t"><!-- wp:paragraph {"className":"na-eyebrow na-eyebrow--dark"} -->
-<p class="na-eyebrow na-eyebrow--dark">Reserve a cohort</p>
+<p class="na-eyebrow na-eyebrow--dark"><?php echo wp_kses_post( narau_academy_t( 'k8cef44ee' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"na-h1 na-h1--inner"} -->
-<h1 class="wp-block-heading na-h1 na-h1--inner">Reserve a cohort</h1>
+<h1 class="wp-block-heading na-h1 na-h1--inner"><?php echo wp_kses_post( narau_academy_t( 'k8cef44ee' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-lede"} -->
-<p class="na-lede">Reserve a place for your team in a 2027 cohort. Applications for the cohort that opens on 9 February 2027 close on 19 January 2027.</p>
+<p class="na-lede"><?php echo wp_kses_post( narau_academy_t( 'k09adec03' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
@@ -24,65 +24,65 @@
 <section class="wp-block-group alignfull na-sec na-weeks na-weeks--inner"><!-- wp:group {"className":"na-sheet na-sheet--dates","layout":{"type":"default"}} -->
 <div class="wp-block-group na-sheet na-sheet--dates"><!-- wp:group {"className":"na-side","layout":{"type":"default"}} -->
 <div class="wp-block-group na-side"><!-- wp:paragraph {"className":"na-word"} -->
-<p class="na-word">Cohorts</p>
+<p class="na-word"><?php echo wp_kses_post( narau_academy_t( 'k9c1377aa' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-dotlab"} -->
-<p class="na-dotlab"><span class="na-dot"></span>2027 openings</p>
+<p class="na-dotlab"><span class="na-dot"></span><?php echo wp_kses_post( narau_academy_t( 'kb64d4650' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-side__p"} -->
-<p class="na-side__p">Tuesday and Thursday live sessions, 15:00 to 17:00 CET. Critiques on the Wednesdays of weeks two to six.</p>
+<p class="na-side__p"><?php echo wp_kses_post( narau_academy_t( 'k55e39f2d' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk-list","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk-list"><!-- wp:group {"className":"na-wk","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Cohort 1</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'kee43954b' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Next</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'k10ac3d04' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">9 Feb 2027</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k3731158d' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Applications close on 19 January 2027</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'kac422c4f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Cohort 2</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'k272b6414' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Open</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'kc3bf447e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">20 Apr 2027</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'k50b19d97' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Twelve teams, six weeks</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'kc87ae261' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Cohort 3</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'kb442e0ce' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Open</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'kc3bf447e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">14 Sep 2027</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'kc3af2763' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Twelve teams, six weeks</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'kc87ae261' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-wk","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk"><!-- wp:paragraph {"className":"na-wk__n"} -->
-<p class="na-wk__n">Cohort 4</p>
+<p class="na-wk__n"><?php echo wp_kses_post( narau_academy_t( 'k2958a438' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
-<p class="na-chip-pill">Open</p>
+<p class="na-chip-pill"><?php echo wp_kses_post( narau_academy_t( 'kc3bf447e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">9 Nov 2027</h3>
+<h3 class="wp-block-heading na-wk__h"><?php echo wp_kses_post( narau_academy_t( 'kcf468a9f' ) ); ?></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Twelve teams, six weeks</p>
+<p class="na-wk__p"><?php echo wp_kses_post( narau_academy_t( 'kc87ae261' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -95,17 +95,17 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">The four dates</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'k435c5b58' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Four cohorts run in 2027. They open on 9 February, 20 April, 14 September, and 9 November. The next is 9 February 2027, and applications for it close on 19 January 2027.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kcdafd93b' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Each cohort lasts six weeks and takes up to twelve teams. A team is two to four people from one company, bringing one course. Live sessions are on Tuesday and Thursday, 15:00 to 17:00 CET, at Harbour Mill and online on the same schedule.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k200833ab' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Critiques fall on the Wednesdays of weeks two to six. Each person plans four to five hours a week. When you write, name the date you want.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'kbc2bdeb9' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">The form on this page offers the same four choices. The cohort desk confirms a place in writing, from cohorts@narau-academy.example. A private cohort for one company, up to sixteen people, can be requested in the same letter, at the fee published on the fees page.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k75a4ec46' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -115,17 +115,17 @@
 <div class="wp-block-group na-in"><!-- wp:group {"className":"na-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__grid"><!-- wp:group {"className":"na-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__l"><!-- wp:heading {"level":2,"className":"na-prose__h"} -->
-<h2 class="wp-block-heading na-prose__h">What to have ready</h2>
+<h2 class="wp-block-heading na-prose__h"><?php echo wp_kses_post( narau_academy_t( 'k981a0d0e' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-prose__b","layout":{"type":"default"}} -->
 <div class="wp-block-group na-prose__b"><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">Have one real course from your company ready to name, the course the team will rebuild over six weeks. Have the team ready as well: two, three, or four people, all from that company. The form asks for a name, a company, a role, and a work email.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k509d41fa' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">The roles are L&amp;D lead, instructional designer, subject-matter expert, or other. It also asks for team size, the preferred cohort, and a short account of the course you will bring. How you heard of the academy is optional.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k0b20490c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">A consent checkbox sits with the form. You do not need a finished redesign before week one. Week one is the performance brief, and the course can arrive as it is, including the version people struggle to finish.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k870f6a4c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-body"} -->
-<p class="na-body">In week six you will pilot with eight real learners. Fees, excluding VAT, are confirmed with the desk: €1,450 for an individual seat and €4,900 for a team of four.</p>
+<p class="na-body"><?php echo wp_kses_post( narau_academy_t( 'k02a45471' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -134,11 +134,11 @@
 <section class="wp-block-group alignfull na-sec na-formsec"><!-- wp:group {"className":"na-in na-in--narrow","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-in--narrow"><!-- wp:group {"className":"na-letter na-formcard","layout":{"type":"default"}} -->
 <div class="wp-block-group na-letter na-formcard"><!-- wp:paragraph {"className":"na-eyebrow na-eyebrow--dark"} -->
-<p class="na-eyebrow na-eyebrow--dark">Cohort desk</p>
+<p class="na-eyebrow na-eyebrow--dark"><?php echo wp_kses_post( narau_academy_t( 'k662de304' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"na-letter__h"} -->
-<h2 class="wp-block-heading na-letter__h">Ask for a place</h2>
+<h2 class="wp-block-heading na-letter__h"><?php echo wp_kses_post( narau_academy_t( 'k0c512e91' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-letter__p"} -->
-<p class="na-letter__p">Name, company, role, work email, team size, preferred cohort and the course you will bring. No form yet? Write to the cohort desk.</p>
+<p class="na-letter__p"><?php echo wp_kses_post( narau_academy_t( 'k60975878' ) ); ?></p>
 <!-- /wp:paragraph --><?php
 ob_start();
 ?>
@@ -160,9 +160,9 @@ echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $na_fallback
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-in na-close__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-close__in"><!-- wp:heading {"level":2,"className":"na-close__h"} -->
-<h2 class="wp-block-heading na-close__h">The cohort desk</h2>
+<h2 class="wp-block-heading na-close__h"><?php echo wp_kses_post( narau_academy_t( 'k9294b547' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-close__p"} -->
-<p class="na-close__p">The form on this page goes to the cohort desk. If it is not available in your browser, write to cohorts@narau-academy.example. Put the company, the names and roles, the team size, the preferred date among the four 2027 cohorts, and the course you will bring. The desk answers during office hours, Monday to Thursday, 09:00 to 17:30, and Friday, 09:00 to 13:00 CET. The phone is +00 20 7000 4180. A monthly open session, ninety minutes online and free, is the right hour if you want the certificate described before you reserve. Visits to the studio at Harbour Mill, third floor, 41 Canal Row, Alderport, go to studio@narau-academy.example. Reserving a seat stays with the cohort desk. The Draft, the monthly letter on the first Tuesday, uses the cohort address as well, and it is separate from a booking.</p>
+<p class="na-close__p"><?php echo wp_kses_post( narau_academy_t( 'k4ba7cf7b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

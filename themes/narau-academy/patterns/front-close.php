@@ -15,13 +15,13 @@
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-in na-close__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-in na-close__in"><!-- wp:heading {"level":2,"className":"na-close__h"} -->
-<h2 class="wp-block-heading na-close__h">Reserve a place for your team in the February cohort.</h2>
+<h2 class="wp-block-heading na-close__h"><?php echo wp_kses_post( narau_academy_t( 'ke1a8e9e9' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:buttons {"className":"na-pillwrap"} -->
 <div class="wp-block-buttons na-pillwrap"><!-- wp:button {"className":"na-pill na-pill--light"} -->
-<div class="wp-block-button na-pill na-pill--light"><a class="wp-block-button__link wp-element-button" href="/reserve/">Reserve a cohort<span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
+<div class="wp-block-button na-pill na-pill--light"><a class="wp-block-button__link wp-element-button" href="/reserve/"><?php echo wp_kses_post( narau_academy_t( 'k8cef44ee' ) ); ?><span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --><!-- wp:paragraph {"className":"na-close__p"} -->
-<p class="na-close__p">Or write to <a href="mailto:cohorts@narau-academy.example">cohorts@narau-academy.example</a>. The next cohort starts on 9 February 2027, and applications close on 19 January 2027. Cohorts in 2027 also open on 20 April, 14 September, and 9 November.</p>
+<p class="na-close__p"><?php echo wp_kses_post( narau_academy_t( 'k5d7c7395' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
