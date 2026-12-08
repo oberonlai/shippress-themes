@@ -46,7 +46,7 @@ a { text-underline-offset: .2em; }
 .ki-main > * { margin-block: 0; }
 section[id], div[id] { scroll-margin-top: 88px; }
 .ki-sr { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0, 0, 0, 0); white-space: nowrap; border: 0; }
-.wp-block-group > p, .wp-block-group > h1, .wp-block-group > h2, .wp-block-group > h3 { margin-block: 0; }
+:where(.wp-block-group) > :is(p, h1, h2, h3) { margin-block: 0; }
 
 /* ---------- containers ---------- */
 .ki-in { width: min(1140px, 100% - 48px); margin-inline: auto; }
@@ -65,7 +65,8 @@ section[id], div[id] { scroll-margin-top: 88px; }
 .ki-h2 { margin: 28px 0 0; font-size: var(--wp--preset--font-size--x-large); font-weight: 800; line-height: 1.2; letter-spacing: -.01em; color: var(--ki-heading); }
 
 /* ---------- header ---------- */
-.ki-head-part { position: sticky; top: 0; z-index: 60; background: #fff; }
+.ki-head-part { position: relative; z-index: 60; background: #fff; }
+@media (min-width: 782px) { .ki-head-part { position: sticky; top: 0; } }
 .ki-header { background: #fff; border-bottom: 1px solid rgba(0, 0, 0, .06); }
 .ki-header__in { width: min(1248px, 100% - 48px); height: 72px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
 .ki-brand { display: flex; align-items: center; gap: 10px; flex: none; }
@@ -89,7 +90,7 @@ section[id], div[id] { scroll-margin-top: 88px; }
 	.ki-nav .wp-block-navigation__responsive-container:not(.is-menu-open) { display: none; }
 	.ki-nav .wp-block-navigation__responsive-container-open { display: flex; }
 }
-@media (max-width: 599px) { .ki-header__in { height: 60px; } .ki-header__cta { display: none; } .ki-brand__t, .ki-brand__t a { font-size: 1.25rem; } }
+@media (max-width: 599px) { .ki-header__in { height: 60px; } .ki-header .ki-header__btns { display: none !important; } .ki-brand__t, .ki-brand__t a { font-size: 1.25rem; } }
 
 /* ---------- hero: inset banner, tag-box headline ---------- */
 .ki-hero { padding: 24px 0 72px; background: #fff; }
@@ -196,7 +197,7 @@ section[id], div[id] { scroll-margin-top: 88px; }
 .ki-seatline { display: flex; justify-content: space-between; gap: 12px; margin: 18px 0 8px; font-size: .875rem; }
 .ki-seatline p { margin: 0; }
 .ki-seatline__l { color: var(--ki-sundark); font-weight: 600; }
-.ki-seatline__r { color: var(--ki-meta); font-variant-numeric: tabular-nums; }
+.ki-seatline__r { color: var(--ki-meta); }
 .ki-seatbar { display: block; height: 4px; border-radius: 2px; background: var(--ki-track); overflow: clip; }
 .ki-seatbar i { display: block; width: var(--ki-fill, 50%); height: 100%; border-radius: 2px; background: var(--ki-sun); }
 .ki-price { margin: 20px 0 0; font-family: var(--ki-display); font-size: 1.25rem; font-weight: 700; line-height: 1.3; color: var(--ki-ink); }
@@ -209,10 +210,10 @@ section[id], div[id] { scroll-margin-top: 88px; }
 .ki-fees th:nth-child(1), .ki-fees td:nth-child(1) { width: 30%; }
 .ki-fees th:nth-child(2), .ki-fees td:nth-child(2) { width: 52%; }
 .ki-fees th:nth-child(3), .ki-fees td:nth-child(3) { width: 18%; text-align: right; }
-.ki-fees td { padding: 20px 24px; border: 0; border-top: 1px solid var(--ki-rule); vertical-align: baseline; }
+.ki-fees td { line-height: 1.5; padding: 20px 24px; border: 0; border-top: 1px solid var(--ki-rule); vertical-align: baseline; }
 .ki-fees tbody tr:first-child td { border-top: 0; }
 .ki-fees__k { font-family: var(--ki-display); font-size: 1.0625rem; font-weight: 600; color: var(--ki-heading); }
-.ki-fees__d { font-size: .9375rem; color: var(--ki-meta); }
+.ki-fees__d { font-size: .9375rem; line-height: 1.5; color: var(--ki-meta); }
 .ki-fees__p { text-align: right; white-space: nowrap; }
 .ki-fees__v { font-family: var(--ki-display); font-size: 1.25rem; font-weight: 700; color: var(--ki-ink); }
 .ki-fees + .ki-small { margin-top: 16px; max-width: 52em; }
@@ -233,10 +234,11 @@ section[id], div[id] { scroll-margin-top: 88px; }
 .ki-story3 { margin: 40px 0 0; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .16); font-size: .9375rem; line-height: 1.7; color: rgba(255, 255, 255, .85); }
 .ki-stories__more { margin: 28px 0 0; font-size: .9375rem; font-weight: 600; }
 .ki-stories__more a { color: var(--ki-sun); text-decoration: none; }
-.ki-stories__r { display: flex; align-items: flex-start; justify-content: center; padding: 28px 0 72px; overflow: clip; }
+.ki-stories__r { display: flex; align-items: flex-start; justify-content: center; padding: 28px 16px 72px; overflow: clip; }
 .ki-scard { flex: none; width: min(360px, 54%); padding: 12px 12px 20px; border-radius: 12px; background: #fff; color: var(--ki-body); }
 .ki-scard--a { transform: rotate(-6deg); position: relative; z-index: 1; }
-.ki-scard--b { transform: rotate(4deg); margin: 64px 0 0 -64px; }
+.ki-scard--b { position: relative; z-index: 2; transform: rotate(4deg); margin: 64px 0 0 -64px; }
+.ki-scard--a .ki-scard__b { padding-right: 72px; }
 .ki-scard__img, .ki-scard__img figure { margin: 0; }
 .ki-scard__img img { aspect-ratio: 4 / 3; border-radius: 8px; }
 .ki-scard__b { padding: 16px 8px 0; }
@@ -279,6 +281,12 @@ section[id], div[id] { scroll-margin-top: 88px; }
 .ki-form :is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .sp-newsletter-fallback) :is(input, textarea, select, button):focus-visible { outline: 2px solid var(--sp-form-focus); outline-offset: 2px; box-shadow: 0 0 0 1px var(--ki-ink); }
 .ki-form .sp-newsletter-fallback :is(p, small, .sp-newsletter-fallback__notice) { font-size: .8125rem; line-height: 1.6; color: var(--ki-meta); }
 .ki-form .ki-btn .wp-block-button__link { min-height: 48px; }
+
+@media (min-width: 600px) {
+	.ki-wait .sp-newsletter-fallback { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px 12px; align-items: end; }
+	.ki-wait .sp-newsletter-fallback label, .ki-wait .sp-newsletter-fallback p { grid-column: 1 / -1; margin: 0; }
+	.ki-wait .sp-newsletter-fallback :is(input, button) { margin: 0; }
+}
 
 /* ---------- footer ---------- */
 .ki-foot { padding: 72px 0 32px; background: var(--ki-ink); color: rgba(255, 255, 255, .8); font-size: .875rem; line-height: 1.8; }

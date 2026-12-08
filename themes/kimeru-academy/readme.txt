@@ -24,6 +24,29 @@ The font files and their licences are in assets/fonts.
 = Scroll effects =
 Small built-in reveal and parallax effects (assets/sp-scroll.css and assets/sp-scroll.js). They are off for visitors who prefer reduced motion, and the content is fully visible without JavaScript.
 
+== Images ==
+
+All photographs are generated for this theme and released under GPL v2 or later.
+
+* assets/images/img-01.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-02.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-03.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-04.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-05.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-06.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-07.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-08.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-09.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-10.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-11.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-13.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-04.webp: copy of img-04 used as a sample post image, released under GPL v2 or later.
+
+== Copyright ==
+
+Kimeru Academy theme, (C) 2026 ShipPress. Released under GPL v2 or later. Bundled fonts are under the SIL Open Font License 1.1; sp-scroll files are part of the ShipPress theme set under GPL v2 or later.
+
 == Changelog ==
 
 = 1.0.0 =
