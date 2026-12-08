@@ -13,36 +13,36 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-book__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-book__grid"><!-- wp:group {"className":"td-book__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-book__text"><!-- wp:paragraph {"className":"td-eyebrow td-eyebrow--on-dark"} -->
-<p class="td-eyebrow td-eyebrow--on-dark">Book a cohort</p>
+<p class="td-eyebrow td-eyebrow--on-dark"><?php echo wp_kses_post( todoke_workshops_t( 'k49a8c461' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--book"} -->
-<h2 class="wp-block-heading td-h2 td-h2--book">Bring your components. Leave with a report.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--book"><?php echo wp_kses_post( todoke_workshops_t( 'k56ad66eb' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-lead td-lead--book"} -->
-<p class="td-lead td-lead--book">Write to us with your team size, the components you want on the table and two possible dates. Hana Kessler replies within two working days and books a thirty-minute scoping call. Most teams sit at the table four to six weeks later; the hand-off report arrives within five working days of the cohort.</p>
+<p class="td-lead td-lead--book"><?php echo wp_kses_post( todoke_workshops_t( 'k9960799e' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-book__side","layout":{"type":"default"}} -->
 <div class="wp-block-group td-book__side"><!-- wp:group {"className":"td-bled","layout":{"type":"default"}} -->
 <div class="wp-block-group td-bled"><!-- wp:group {"className":"td-bled__row","layout":{"type":"default"}} -->
 <div class="wp-block-group td-bled__row"><!-- wp:paragraph {"className":"td-bled__lab"} -->
-<p class="td-bled__lab">Next open cohort</p>
+<p class="td-bled__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k3b0fbaf0' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-bled__val"} -->
-<p class="td-bled__val">12–13 Jan 2027</p>
+<p class="td-bled__val"><?php echo wp_kses_post( todoke_workshops_t( 'k74118365' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-bled__row","layout":{"type":"default"}} -->
 <div class="wp-block-group td-bled__row"><!-- wp:paragraph {"className":"td-bled__lab"} -->
-<p class="td-bled__lab">Two-day cohort</p>
+<p class="td-bled__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kfd8d9604' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-bled__val"} -->
-<p class="td-bled__val">€9,600 per team</p>
+<p class="td-bled__val"><?php echo wp_kses_post( todoke_workshops_t( 'kd8c152ec' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-bled__row","layout":{"type":"default"}} -->
 <div class="wp-block-group td-bled__row"><!-- wp:paragraph {"className":"td-bled__lab"} -->
-<p class="td-bled__lab">Reply</p>
+<p class="td-bled__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k25d8df6e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-bled__val"} -->
-<p class="td-bled__val">within 2 working days</p>
+<p class="td-bled__val"><?php echo wp_kses_post( todoke_workshops_t( 'k55ddd346' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:buttons {"className":"td-bbtn"} -->
 <div class="wp-block-buttons td-bbtn"><!-- wp:button {"className":"td-pill td-pill--lg"} -->
-<div class="wp-block-button td-pill td-pill--lg"><a class="wp-block-button__link wp-element-button" href="/book/">Book a cohort</a></div>
+<div class="wp-block-button td-pill td-pill--lg"><a class="wp-block-button__link wp-element-button" href="/book/"><?php echo wp_kses_post( todoke_workshops_t( 'k49a8c461' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

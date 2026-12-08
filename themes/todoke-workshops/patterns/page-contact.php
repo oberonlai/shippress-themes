@@ -11,34 +11,34 @@
 <!-- wp:group {"className":"td-head","layout":{"type":"default"},"tagName":"section","align":"full"} -->
 <section class="wp-block-group alignfull td-head"><!-- wp:group {"className":"td-head__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-head__img"} -->
-<figure class="wp-block-image size-full td-head__img"><img src="<?php echo todoke_workshops_img( 'img-16-entrance.webp' ); ?>" alt="Glass door of the building on the quay with a tram passing, and the workshop table inside"/></figure>
+<figure class="wp-block-image size-full td-head__img"><img src="<?php echo todoke_workshops_img( 'img-16-entrance.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'a06162d60' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-head__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head__text"><!-- wp:group {"className":"td-in","layout":{"type":"default"}} -->
 <div class="wp-block-group td-in"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Contact</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'kbbaff128' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-hero__head","layout":{"type":"default"}} -->
 <div class="wp-block-group td-hero__head"><!-- wp:heading {"level":1,"className":"td-h1 td-h1--inner"} -->
-<h1 class="wp-block-heading td-h1 td-h1--inner">Room 3, 22 Weaver’s Quay, Aldmere.</h1>
+<h1 class="wp-block-heading td-h1 td-h1--inner"><?php echo wp_kses_post( todoke_workshops_t( 'kb09c0800' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-lede"} -->
-<p class="td-lede">The office answers the phone and both email addresses Monday to Friday, 09:00–17:00. Cohort bookings go to the cohort desk. Everything else goes to hello.</p>
+<p class="td-lede"><?php echo wp_kses_post( todoke_workshops_t( 'k23597536' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stats td-stats--3","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stats td-stats--3"><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Office</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kdf814135' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
-<p class="td-stat__fig">Mon–Fri</p>
+<p class="td-stat__fig"><?php echo wp_kses_post( todoke_workshops_t( 'k5f25a222' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Reply</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k25d8df6e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
-<p class="td-stat__fig">2 days</p>
+<p class="td-stat__fig"><?php echo wp_kses_post( todoke_workshops_t( 'k0359f566' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Room</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kcc3abcf4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
 <p class="td-stat__fig">3</p>
 <!-- /wp:paragraph --></div>
@@ -50,32 +50,32 @@
 <section id="details" class="wp-block-group alignfull td-sec td-sec--s td-lsec td-lsec--paper"><!-- wp:group {"className":"td-in","layout":{"type":"default"}} -->
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-lhead","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lhead"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Details</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k3ec365dd' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Address and hours.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k60451040' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lgr","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lgr"><!-- wp:group {"className":"td-lrow td-lrow--2","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--2"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Address</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kdd7bf230' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Room 3, 22 Weaver’s Quay, Aldmere</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'k7aaa7d92' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Office hours</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kdfa4cc56' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Monday to Friday, 09:00–17:00</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'kb4de30eb' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r"} -->
-<p class="td-lrow__r">Closed public holidays and 24 Dec–2 Jan</p>
+<p class="td-lrow__r"><?php echo wp_kses_post( todoke_workshops_t( 'k50a56cc1' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--2","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--2"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Phone</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kbcc254b5' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
 <p class="td-lrow__t">+00 20 7946 0412</p>
@@ -83,18 +83,18 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--2","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--2"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">General</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k0db37792' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">hello@todoke-workshops.example</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'kae7d5d4e' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--2","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--2"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Cohort desk</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k662de304' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">cohorts@todoke-workshops.example</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'kf360b381' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -105,15 +105,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__grid"><!-- wp:group {"className":"td-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Where to write</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k1d87dad1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Where should I write, and when are you there?</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'ke4da755c' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-prose__r","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__r"><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Todoke Workshops is at Room 3, 22 Weaver's Quay, Aldmere. For a cohort, a date change, an invoice question or The Contrast Log, write to cohorts@todoke-workshops.example. For a general enquiry, write to hello@todoke-workshops.example. The phone is +00 20 7946 0412. Office hours for bookings, email and the phone are Monday to Friday, 09:00–17:00. The workshop room itself is open Tuesday to Friday, 08:30–17:30, and cohort sessions run 09:00–17:00.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k842c58cc' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">We are closed on public holidays and from 24 Dec to 2 Jan. A reply takes up to two working days. Hana Kessler handles the cohort desk and books the thirty-minute scoping call. The form on this page comes to the same general address as hello@.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kd5c85a2b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -123,11 +123,11 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-formsec__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-formsec__grid"><!-- wp:group {"className":"td-formsec__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-formsec__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Write</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k1129c0e4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Send a note.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'kead53965' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">The form reaches hello@todoke-workshops.example. For a cohort booking, use the Book a cohort page.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kaf690a87' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-formsec__r td-formpanel","layout":{"type":"default"}} -->
 <div class="wp-block-group td-formsec__r td-formpanel">
@@ -145,15 +145,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__grid"><!-- wp:group {"className":"td-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Directions</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k987b3c77' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">How do I arrive without a map?</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k149ec588' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-prose__r","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__r"><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">From Aldmere Central, take tram line 3 and get off at Weaver's Quay. The journey is six minutes. The entrance to 22 Weaver's Quay is a step-free glass door on the quay, and a lift reaches Room 3. On a cohort morning the room is open from 08:30, with components printed and pinned before the 09:00 table audit. If you are running late, call +00 20 7946 0412 while the office is open.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kf87adb5f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">In-house days, for offices within three hours of Aldmere, do not use this room. Travel for those days is charged at cost, and the session times match the Aldmere clock, including lunch at 12:30. The hearing loop, quiet room, captioned sessions and adjustable desks are listed on the venue page and can be requested in your note.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kf434a848' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

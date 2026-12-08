@@ -13,12 +13,12 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-head3","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head3"><!-- wp:group {"className":"td-head3__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head3__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Notes</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'kf4c6f851' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Notes from the table.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k276e07b9' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-more td-more--r"} -->
-<p class="td-more td-more--r"><a href="/journal/">All notes →</a></p>
+<p class="td-more td-more--r"><a href="/journal/"><?php echo wp_kses_post( todoke_workshops_t( 'k363636a3' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:query {"queryId":2,"query":{"perPage":3,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":false},"className":"td-nlist"} -->
 <div class="wp-block-query td-nlist"><!-- wp:post-template -->
@@ -29,9 +29,9 @@
 <!-- /wp:query --><!-- wp:group {"className":"td-letter","layout":{"type":"default"},"anchor":"letter"} -->
 <div id="letter" class="wp-block-group td-letter"><!-- wp:group {"className":"td-letter__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-letter__text"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">The Contrast Log</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k13191563' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-letter__lede"} -->
-<p class="td-letter__lede">One letter a month: one component, before and after, and the dates of the next cohorts.</p>
+<p class="td-letter__lede"><?php echo wp_kses_post( todoke_workshops_t( 'k5976e68f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-letter__form","layout":{"type":"default"}} -->
 <div class="wp-block-group td-letter__form"><?php echo shippress_form_slot( array(

@@ -11,34 +11,34 @@
 <!-- wp:group {"className":"td-head","layout":{"type":"default"},"tagName":"section","align":"full"} -->
 <section class="wp-block-group alignfull td-head"><!-- wp:group {"className":"td-head__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-head__img"} -->
-<figure class="wp-block-image size-full td-head__img"><img src="<?php echo todoke_workshops_img( 'img-08-evening.webp' ); ?>" alt="Laptop with a soft design grid, a printed release checklist and cold coffee at the end of a sprint"/></figure>
+<figure class="wp-block-image size-full td-head__img"><img src="<?php echo todoke_workshops_img( 'img-08-evening.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'a70441b42' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-head__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head__text"><!-- wp:group {"className":"td-in","layout":{"type":"default"}} -->
 <div class="wp-block-group td-in"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">The Contrast Log</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k13191563' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-hero__head","layout":{"type":"default"}} -->
 <div class="wp-block-group td-hero__head"><!-- wp:heading {"level":1,"className":"td-h1 td-h1--inner"} -->
-<h1 class="wp-block-heading td-h1 td-h1--inner">One letter a month.</h1>
+<h1 class="wp-block-heading td-h1 td-h1--inner"><?php echo wp_kses_post( todoke_workshops_t( 'k58829ee4' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-lede"} -->
-<p class="td-lede">The Contrast Log is one letter a month. Each issue takes one component, shows it before and after, and lists the dates of the next cohorts.</p>
+<p class="td-lede"><?php echo wp_kses_post( todoke_workshops_t( 'k34dfe762' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stats td-stats--3","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stats td-stats--3"><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Cadence</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kbce431d0' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
-<p class="td-stat__fig">Monthly</p>
+<p class="td-stat__fig"><?php echo wp_kses_post( todoke_workshops_t( 'k9030e39f' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Sent</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k7f8c0283' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
-<p class="td-stat__fig">1st Tue</p>
+<p class="td-stat__fig"><?php echo wp_kses_post( todoke_workshops_t( 'k751e67fc' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">At</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kdc5f499e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
 <p class="td-stat__fig">08:00</p>
 <!-- /wp:paragraph --></div>
@@ -51,15 +51,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__grid"><!-- wp:group {"className":"td-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">The letter</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k7a93eaa6' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">What arrives, and when?</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k861cd49d' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-prose__r","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__r"><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">The letter is called The Contrast Log. It is monthly, and it is sent on the first Tuesday of each month at 08:00. Each letter does three things. It takes one component from the work of the table, shows that component before the cohort changed it, and shows it after. It then lists the dates of the next cohorts. The open two-day dates are 12–13 Jan, 9–10 Feb, 16–17 Mar, 13–14 Apr, 11–12 May and 8–9 Jun 2027, and the next of those is 12–13 Jan 2027.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k74f628ea' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">The letter is how we share that calendar between bookings. It does not replace a scoping call, and it does not confirm a seat. Seats are still booked with Hana Kessler at the cohort desk, with a reply within two working days.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k626cd82a' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -69,11 +69,11 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-formsec__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-formsec__grid"><!-- wp:group {"className":"td-formsec__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-formsec__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Subscribe</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'kb2691758' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Get the next issue.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k219d5f38' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Use the form on this page. If the form cannot send, the same request goes to cohorts@todoke-workshops.example. Opening your email app and sending the request does not subscribe you yet. You are subscribed when that request is sent and accepted. The address is used to send The Contrast Log. To stop the letter, write to cohorts@todoke-workshops.example and say so. We do not ask for a team size, a token file or a payment to join the list. Those belong to a booking, which is a separate note to the same desk. The general office address, hello@todoke-workshops.example, is for other post. Office hours for a reply are Monday to Friday, 09:00–17:00.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kcb9f4759' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-formsec__r td-formpanel","layout":{"type":"default"}} -->
 <div class="wp-block-group td-formsec__r td-formpanel">

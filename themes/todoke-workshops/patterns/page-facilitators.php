@@ -11,34 +11,34 @@
 <!-- wp:group {"className":"td-head","layout":{"type":"default"},"tagName":"section","align":"full"} -->
 <section class="wp-block-group alignfull td-head"><!-- wp:group {"className":"td-head__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-head__img"} -->
-<figure class="wp-block-image size-full td-head__img"><img src="<?php echo todoke_workshops_img( 'img-12-facilitator.webp' ); ?>" alt="Facilitator in profile explaining with a grey swatch card while two listeners sit out of focus"/></figure>
+<figure class="wp-block-image size-full td-head__img"><img src="<?php echo todoke_workshops_img( 'img-12-facilitator.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'acc5abfb2' ) ); ?>"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-head__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head__text"><!-- wp:group {"className":"td-in","layout":{"type":"default"}} -->
 <div class="wp-block-group td-in"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Facilitators</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k5b2f2979' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-hero__head","layout":{"type":"default"}} -->
 <div class="wp-block-group td-hero__head"><!-- wp:heading {"level":1,"className":"td-h1 td-h1--inner"} -->
-<h1 class="wp-block-heading td-h1 td-h1--inner">Seven people who still ship components.</h1>
+<h1 class="wp-block-heading td-h1 td-h1--inner"><?php echo wp_kses_post( todoke_workshops_t( 'kc7209bb3' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-lede"} -->
-<p class="td-lede">Seven people run Todoke Workshops. Mirei Okada-Lund founded the series in 2019, and the table has since completed 312 component audits with 58 teams.</p>
+<p class="td-lede"><?php echo wp_kses_post( todoke_workshops_t( 'kef82a0b3' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stats td-stats--3","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stats td-stats--3"><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">People</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k78386ec8' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig sp-count"} -->
 <p class="td-stat__fig sp-count">7</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Since</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k38c50b73' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig"} -->
 <p class="td-stat__fig">2019</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-stat","layout":{"type":"default"}} -->
 <div class="wp-block-group td-stat"><!-- wp:paragraph {"className":"td-stat__lab"} -->
-<p class="td-stat__lab">Teams</p>
+<p class="td-stat__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k1fe1b6cf' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-stat__fig sp-count"} -->
 <p class="td-stat__fig sp-count">58</p>
 <!-- /wp:paragraph --></div>
@@ -51,15 +51,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__grid"><!-- wp:group {"className":"td-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">The people</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k47206a14' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">People who still ship components</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'kb61a1cca' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-prose__r","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__r"><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Mirei Okada-Lund started the series in 2019 after six years maintaining a design system for a public-transport app. She leads colour and contrast tokens. Every facilitator, including Mirei, still works on a component library for at least half the year. That is the current library work behind the table: this year's components, not a slide deck. The grey cards, the specimen sheets and the states under discussion come from that ongoing work.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k75a4234e' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Seven people cover the sessions, the reports and the cohort desk. A cohort seats up to twelve. The room is Room 3 at 22 Weaver's Quay, Aldmere, and cohort days run 09:00–17:00, with the room open from 08:30 so the twenty components can be printed and pinned.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kc8992758' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -68,94 +68,94 @@
 <section id="roster" class="wp-block-group alignfull td-sec td-sec--s td-lsec td-lsec--paper"><!-- wp:group {"className":"td-in","layout":{"type":"default"}} -->
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-lhead","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lhead"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Roster</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'ka908f5fe' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Who leads which session.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k1722fb52' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lgr","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lgr"><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Founder</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kad5b1a22' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Mirei Okada-Lund</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'kcced6064' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Maintains a token set for a public-transport app</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'kf03b5db1' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Colour and contrast tokens</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'kd2bef483' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Facilitator</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kc19a0289' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Tomás Varga</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'kdca1c6fe' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Tests components with NVDA and VoiceOver every week</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'k07bf48d1' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Screen-reader pass</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'k5763bc44' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Facilitator</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kc19a0289' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Ayo Bensley</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'k43845a0c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Sets type scales for a product design system</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'k6273ebb6' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Type and contrast lab</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'k0ddb6d7b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Facilitator</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kc19a0289' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Ingrid Solheim</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'k80dbbd4f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Repairs token files alongside the teams that own them</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'k0177fdd8' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Fix-it sprint and token repair</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'kbc28d1de' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Facilitator</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kc19a0289' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Samir Haddad</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'k3432c5f7' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Reviews focus order on form-heavy components</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'k00ee76a6' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Keyboard and focus</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'k52d9bced' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Facilitator</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'kc19a0289' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Rafael Duarte</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'k1bb9c630' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Writes the hand-off reports</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'kef04a7b5' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Audit methods and hand-off reports</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'kff629c0b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-lrow td-lrow--people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow td-lrow--people"><!-- wp:paragraph {"className":"td-lrow__lab"} -->
-<p class="td-lrow__lab">Cohort coordinator</p>
+<p class="td-lrow__lab"><?php echo wp_kses_post( todoke_workshops_t( 'k95a6f41a' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-lrow__main","layout":{"type":"default"}} -->
 <div class="wp-block-group td-lrow__main"><!-- wp:paragraph {"className":"td-lrow__t"} -->
-<p class="td-lrow__t">Hana Kessler</p>
+<p class="td-lrow__t"><?php echo wp_kses_post( todoke_workshops_t( 'k0a48738c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-lrow__d"} -->
-<p class="td-lrow__d">Replies to every booking within two working days</p>
+<p class="td-lrow__d"><?php echo wp_kses_post( todoke_workshops_t( 'k9e0d06ea' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-lrow__r td-lrow__r--wrap"} -->
-<p class="td-lrow__r td-lrow__r--wrap">Bookings and scoping calls</p>
+<p class="td-lrow__r td-lrow__r--wrap"><?php echo wp_kses_post( todoke_workshops_t( 'k30082ea2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -165,35 +165,35 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-head2","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head2"><!-- wp:group {"className":"td-head2__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-head2__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">At work</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k071446dd' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Working portraits, faces turned.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'ka3dfbfc4' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-strip td-strip--4 sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group td-strip td-strip--4 sp-stagger"><!-- wp:group {"className":"td-frame sp-reveal sp-reveal--wipe td-frame--s","layout":{"type":"default"}} -->
 <div class="wp-block-group td-frame sp-reveal sp-reveal--wipe td-frame--s"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-frame__img"} -->
-<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-03-reader.webp' ); ?>" alt="Participant in over-ear headphones with eyes lowered and a hand on a keyboard"/></figure>
+<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-03-reader.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'a1e5a9c32' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"td-cap"} -->
-<p class="td-cap">Screen-reader pass</p>
+<p class="td-cap"><?php echo wp_kses_post( todoke_workshops_t( 'k5763bc44' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-frame sp-reveal sp-reveal--wipe td-frame--m","layout":{"type":"default"}} -->
 <div class="wp-block-group td-frame sp-reveal sp-reveal--wipe td-frame--m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-frame__img"} -->
-<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-05-sprint.webp' ); ?>" alt="Two hands pointing at a grid of blank sage sticky notes beside a component printout"/></figure>
+<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-05-sprint.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'a45d5a106' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"td-cap"} -->
-<p class="td-cap">Fix-it sprint</p>
+<p class="td-cap"><?php echo wp_kses_post( todoke_workshops_t( 'ke9ed14cd' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-frame sp-reveal sp-reveal--wipe td-frame--m","layout":{"type":"default"}} -->
 <div class="wp-block-group td-frame sp-reveal sp-reveal--wipe td-frame--m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-frame__img"} -->
-<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-10-wall.webp' ); ?>" alt="Two people discussing a wall of pinned printouts with small grey squares, seen from behind"/></figure>
+<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-10-wall.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'a2069440f' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"td-cap"} -->
-<p class="td-cap">Wall of printouts</p>
+<p class="td-cap"><?php echo wp_kses_post( todoke_workshops_t( 'k9f994225' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-frame sp-reveal sp-reveal--wipe td-frame--s","layout":{"type":"default"}} -->
 <div class="wp-block-group td-frame sp-reveal sp-reveal--wipe td-frame--s"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-frame__img"} -->
-<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-16-entrance.webp' ); ?>" alt="Glass door of the building on the quay with a tram passing, and the workshop table inside"/></figure>
+<figure class="wp-block-image size-full td-frame__img"><img src="<?php echo todoke_workshops_img( 'img-16-entrance.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'a06162d60' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"td-cap"} -->
-<p class="td-cap">The building on the quay</p>
+<p class="td-cap"><?php echo wp_kses_post( todoke_workshops_t( 'ka50d2aa4' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -203,15 +203,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__grid"><!-- wp:group {"className":"td-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Methods</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k20c51b5f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Colour, sound, type and the sprint</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'k661bf847' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-prose__r","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__r"><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Mirei Okada-Lund is the founder and leads colour and contrast tokens, the pairings the table audit marks by hand. Tomás Varga leads the screen-reader pass at 11:00. He sits with the team while a component is listened to, and the notes cover names, order and controls the reader cannot reach. Ayo Bensley leads the type and contrast lab at 13:30, working from swatch cards, printed specimens and a loupe.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'kf578123d' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Ingrid Solheim leads the fix-it sprint at 15:00 on day one and token repair at 15:00 on day two, when the marked values are changed in the file you sent. Each of them still spends at least half the year in a component library, so the repairs they suggest are ones they would ship in current work.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k706b335d' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -221,15 +221,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-prose__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__grid"><!-- wp:group {"className":"td-prose__l","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__l"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Cohort desk</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k662de304' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Keyboard, reports and the cohort desk</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'kdb2cdc12' ) ); ?></h2>
 <!-- /wp:heading --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-prose__r","layout":{"type":"default"}} -->
 <div class="wp-block-group td-prose__r"><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Samir Haddad leads keyboard and focus, the day-two session at 09:00. The work is a full pass without the mouse, looking for focus that only appears on hover and for order that skips a control. Rafael Duarte leads audit methods and the hand-off reports. The printed report crosses the table at 16:30, and the written report follows within five working days.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k0bb41685' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Hana Kessler is the cohort coordinator. She does not lead a technical session. She replies to bookings within two working days and books the thirty-minute scoping call. The first call is free. Write to her at cohorts@todoke-workshops.example with your team size, the components and two dates. Since 2019 these seven have run the series for 58 teams.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k5dacc748' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
@@ -239,15 +239,15 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-end__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-end__grid"><!-- wp:group {"className":"td-end__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-end__text"><!-- wp:paragraph {"className":"td-eyebrow td-eyebrow--on-dark"} -->
-<p class="td-eyebrow td-eyebrow--on-dark">Book a cohort</p>
+<p class="td-eyebrow td-eyebrow--on-dark"><?php echo wp_kses_post( todoke_workshops_t( 'k49a8c461' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--end"} -->
-<h2 class="wp-block-heading td-h2 td-h2--end">Bring your components. Leave with a report.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--end"><?php echo wp_kses_post( todoke_workshops_t( 'k56ad66eb' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-lead td-lead--book"} -->
-<p class="td-lead td-lead--book">Next open cohort 12–13 Jan 2027. Hana Kessler replies within two working days.</p>
+<p class="td-lead td-lead--book"><?php echo wp_kses_post( todoke_workshops_t( 'k9a6223dc' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:buttons {"className":"td-bbtn"} -->
 <div class="wp-block-buttons td-bbtn"><!-- wp:button {"className":"td-pill td-pill--lg"} -->
-<div class="wp-block-button td-pill td-pill--lg"><a class="wp-block-button__link wp-element-button" href="/book/">Book a cohort</a></div>
+<div class="wp-block-button td-pill td-pill--lg"><a class="wp-block-button__link wp-element-button" href="/book/"><?php echo wp_kses_post( todoke_workshops_t( 'k49a8c461' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group --></div>

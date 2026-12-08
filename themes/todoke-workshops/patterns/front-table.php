@@ -13,45 +13,45 @@
 <div class="wp-block-group td-in"><!-- wp:group {"className":"td-table__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group td-table__grid"><!-- wp:group {"className":"td-table__text","layout":{"type":"default"}} -->
 <div class="wp-block-group td-table__text"><!-- wp:paragraph {"className":"td-eyebrow"} -->
-<p class="td-eyebrow">Facilitators</p>
+<p class="td-eyebrow"><?php echo wp_kses_post( todoke_workshops_t( 'k5b2f2979' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"td-h2 td-h2--md"} -->
-<h2 class="wp-block-heading td-h2 td-h2--md">Seven people who still ship components.</h2>
+<h2 class="wp-block-heading td-h2 td-h2--md"><?php echo wp_kses_post( todoke_workshops_t( 'kc7209bb3' ) ); ?></h2>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"td-body"} -->
-<p class="td-body">Mirei Okada-Lund started the series in 2019 after six years maintaining a design system for a public-transport app. Every facilitator still works on a component library for at least half the year, so the examples on the table are from this year’s work, not from a slide deck.</p>
+<p class="td-body"><?php echo wp_kses_post( todoke_workshops_t( 'k3d6569a4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"td-people","layout":{"type":"default"}} -->
 <div class="wp-block-group td-people"><!-- wp:group {"className":"td-person","layout":{"type":"default"}} -->
 <div class="wp-block-group td-person"><!-- wp:paragraph {"className":"td-person__n"} -->
-<p class="td-person__n">Mirei Okada-Lund</p>
+<p class="td-person__n"><?php echo wp_kses_post( todoke_workshops_t( 'kcced6064' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-person__f"} -->
-<p class="td-person__f">Colour and contrast tokens</p>
+<p class="td-person__f"><?php echo wp_kses_post( todoke_workshops_t( 'kd2bef483' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-person","layout":{"type":"default"}} -->
 <div class="wp-block-group td-person"><!-- wp:paragraph {"className":"td-person__n"} -->
-<p class="td-person__n">Tomás Varga</p>
+<p class="td-person__n"><?php echo wp_kses_post( todoke_workshops_t( 'kdca1c6fe' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-person__f"} -->
-<p class="td-person__f">Screen-reader pass</p>
+<p class="td-person__f"><?php echo wp_kses_post( todoke_workshops_t( 'k5763bc44' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-person","layout":{"type":"default"}} -->
 <div class="wp-block-group td-person"><!-- wp:paragraph {"className":"td-person__n"} -->
-<p class="td-person__n">Ayo Bensley</p>
+<p class="td-person__n"><?php echo wp_kses_post( todoke_workshops_t( 'k43845a0c' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-person__f"} -->
-<p class="td-person__f">Type and contrast lab</p>
+<p class="td-person__f"><?php echo wp_kses_post( todoke_workshops_t( 'k0ddb6d7b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-person","layout":{"type":"default"}} -->
 <div class="wp-block-group td-person"><!-- wp:paragraph {"className":"td-person__n"} -->
-<p class="td-person__n">Ingrid Solheim</p>
+<p class="td-person__n"><?php echo wp_kses_post( todoke_workshops_t( 'k80dbbd4f' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"td-person__f"} -->
-<p class="td-person__f">Fix-it sprint and token repair</p>
+<p class="td-person__f"><?php echo wp_kses_post( todoke_workshops_t( 'kbc28d1de' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"td-more"} -->
-<p class="td-more"><a href="/facilitators/">All seven facilitators →</a></p>
+<p class="td-more"><a href="/facilitators/"><?php echo wp_kses_post( todoke_workshops_t( 'keb974b76' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"td-table__pic","layout":{"type":"default"}} -->
 <div class="wp-block-group td-table__pic"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"td-table__img"} -->
-<figure class="wp-block-image size-full td-table__img"><img src="<?php echo todoke_workshops_img( 'img-12-facilitator.webp' ); ?>" alt="Facilitator in profile explaining with a grey swatch card while two listeners sit softly out of focus"/></figure>
+<figure class="wp-block-image size-full td-table__img"><img src="<?php echo todoke_workshops_img( 'img-12-facilitator.webp' ); ?>" alt="<?php echo esc_attr( todoke_workshops_t( 'ae75bd649' ) ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"td-cap"} -->
-<p class="td-cap">13:30 · Type and contrast lab · Cohort 41</p>
+<p class="td-cap"><?php echo wp_kses_post( todoke_workshops_t( 'kb0fd7d87' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
