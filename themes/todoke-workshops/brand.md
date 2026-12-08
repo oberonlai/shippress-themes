@@ -34,3 +34,11 @@ An accessibility workshop series for in-house design-system teams who still find
 1. Mono counter: a stats row of label-left, figure-right cells under the hero and every page head, plus a fixed HUD (hours, audits, teams) bottom-right on the home page.
 2. Slat-cut frames: photographs on the grey stage cut into 1 px slats, sizes rising to the centre frame, opened by a wipe.
 3. Row ledger over a dimmed photograph: 1 px rules, a mono label cell and 56 px row text, with the mono eyebrow and its lime square above every heading.
+
+## Inner pages
+- **Programme** (/programme/): Day one and Day two ledgers (five sessions each, with what you leave with), two slat-frame strips, what to send and bring, the 90-day follow-up.
+- **Cohorts**: three formats as a photo mosaic, the six open 2027 dates ledger, in-house cohorts.
+- **Fees**: one full-width price table (six lines, EUR, excluding VAT), what is included, payment, cancellation.
+- **Facilitators**: roster ledger of the seven people and a four-frame strip.
+- **Stories**: three unnamed teams with an outcome ledger each (components, errors found, fixed).
+- **About**, **Venue & access** (access ledger), **Book a cohort** (five-step process ledger and the contact form slot), **Contact**, **Newsletter** (The Contrast Log, standalone subscribe page), **Journal** (notes as ledger rows) and one note, "Why grey-on-grey survives design review".

@@ -53,6 +53,14 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/img-11-clinic.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-12-facilitator.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-12-facilitator.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-13-headphones.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-13-headphones.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-14-empty-room.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-14-empty-room.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-15-report.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-15-report.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-16-entrance.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-16-entrance.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 
