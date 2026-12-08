@@ -46,7 +46,7 @@
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
 <h3 class="wp-block-heading na-wk__h">Name the performance problem</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Name the performance problem and who must finish.</p>
+<p class="na-wk__p">Decide who must finish the course, and what they do differently at work.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -60,7 +60,7 @@
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
 <h3 class="wp-block-heading na-wk__h">Draw the course map</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Draw the course map and put tasks before topics.</p>
+<p class="na-wk__p">Put tasks before topics, following the work people actually do.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -74,7 +74,7 @@
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
 <h3 class="wp-block-heading na-wk__h">Storyboard one practice activity</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Storyboard one practice activity people can try.</p>
+<p class="na-wk__p">Make something a learner can try, not only read.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -86,9 +86,9 @@
 <p class="na-chip-pill">Critique</p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
-<h3 class="wp-block-heading na-wk__h">Bring the whole map to the mid-point critique</h3>
+<h3 class="wp-block-heading na-wk__h">Bring the whole map to the critique</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Bring the whole map to the mid-point studio critique.</p>
+<p class="na-wk__p">The mid-point studio reading of the map, with three readers.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -102,7 +102,7 @@
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
 <h3 class="wp-block-heading na-wk__h">Produce the course in plain language</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Produce the course in plain language, and check accessibility.</p>
+<p class="na-wk__p">Production, accessibility, and a check that people can use it.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
@@ -116,7 +116,7 @@
 <div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
 <h3 class="wp-block-heading na-wk__h">Pilot with eight real learners</h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
-<p class="na-wk__p">Pilot with eight real learners, read the data, and present.</p>
+<p class="na-wk__p">Read the data and present what transfers.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
 <svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
