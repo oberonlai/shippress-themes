@@ -46,6 +46,10 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/demo/img-11.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
 
+== Copyright ==
+
+Narau Academy, (C) 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see assets/fonts). Sample photographs were generated for this theme and are released under GPL v2 or later.
+
 == Changelog ==
 
 = 1.0.0 =
