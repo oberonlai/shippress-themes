@@ -123,5 +123,5 @@ function todoke_workshops_a( $key ) {
  * @return string
  */
 function todoke_workshops_img( $file ) {
-	return esc_url( get_theme_file_uri( 'assets/images/' . $file ) );
+	return esc_url( get_theme_file_uri( 'assets/images/demo/' . $file ) );
 }
