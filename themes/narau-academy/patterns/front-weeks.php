@@ -1,0 +1,127 @@
+<?php
+/**
+ * Title: Front: six weeks side-index sheet
+ * Slug: narau-academy/front-weeks
+ * Categories: narau-academy
+ * Inserter: no
+ * Viewport Width: 1440
+ * Description: The certificate timeline as a white rounded sheet: a sticky side index with the word Six weeks, and six ruled rows with outlined pills and round chevrons.
+ */
+?>
+<!-- wp:group {"className":"na-sec na-weeks","layout":{"type":"default"},"tagName":"section","align":"full","anchor":"weeks"} -->
+<section id="weeks" class="wp-block-group alignfull na-sec na-weeks"><!-- wp:group {"className":"na-sheet","layout":{"type":"default"}} -->
+<div class="wp-block-group na-sheet"><!-- wp:group {"className":"na-side","layout":{"type":"default"}} -->
+<div class="wp-block-group na-side"><!-- wp:paragraph {"className":"na-word"} -->
+<p class="na-word">Six weeks</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-dotlab"} -->
+<p class="na-dotlab"><span class="na-dot"></span>The certificate, week by week</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-idx","layout":{"type":"default"}} -->
+<div class="wp-block-group na-idx"><!-- wp:paragraph {"className":"na-idx__a"} -->
+<p class="na-idx__a"><a href="#wk1">Week 1</a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
+<p class="na-idx__a"><a href="#wk2">Week 2</a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
+<p class="na-idx__a"><a href="#wk3">Week 3</a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
+<p class="na-idx__a"><a href="#wk4">Week 4</a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
+<p class="na-idx__a"><a href="#wk5">Week 5</a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-idx__a"} -->
+<p class="na-idx__a"><a href="#wk6">Week 6</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:buttons {"className":"na-textlink-wrap"} -->
+<div class="wp-block-buttons na-textlink-wrap"><!-- wp:button {"className":"na-textlink"} -->
+<div class="wp-block-button na-textlink"><a class="wp-block-button__link wp-element-button" href="/certificate/">See the certificate</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group --><!-- wp:group {"className":"na-wk-list sp-stagger","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk-list sp-stagger"><!-- wp:paragraph {"className":"na-wk-intro"} -->
+<p class="na-wk-intro">Each person plans four to five hours. Critiques run on the Wednesdays of weeks two to six.</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"wk1"} -->
+<div id="wk1" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
+<p class="na-wk__n">Week 1</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
+<p class="na-chip-pill">Brief</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
+<h3 class="wp-block-heading na-wk__h">Name the performance problem</h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
+<p class="na-wk__p">Name the performance problem and who must finish.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:html -->
+<svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+<!-- /wp:html --></div>
+<!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"wk2"} -->
+<div id="wk2" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
+<p class="na-wk__n">Week 2</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
+<p class="na-chip-pill">Map</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
+<h3 class="wp-block-heading na-wk__h">Draw the course map</h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
+<p class="na-wk__p">Draw the course map and put tasks before topics.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:html -->
+<svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+<!-- /wp:html --></div>
+<!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"wk3"} -->
+<div id="wk3" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
+<p class="na-wk__n">Week 3</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
+<p class="na-chip-pill">Practice</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
+<h3 class="wp-block-heading na-wk__h">Storyboard one practice activity</h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
+<p class="na-wk__p">Storyboard one practice activity people can try.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:html -->
+<svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+<!-- /wp:html --></div>
+<!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"wk4"} -->
+<div id="wk4" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
+<p class="na-wk__n">Week 4</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
+<p class="na-chip-pill">Critique</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
+<h3 class="wp-block-heading na-wk__h">Bring the whole map to the mid-point critique</h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
+<p class="na-wk__p">Bring the whole map to the mid-point studio critique.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:html -->
+<svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+<!-- /wp:html --></div>
+<!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"wk5"} -->
+<div id="wk5" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
+<p class="na-wk__n">Week 5</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
+<p class="na-chip-pill">Build</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
+<h3 class="wp-block-heading na-wk__h">Produce the course in plain language</h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
+<p class="na-wk__p">Produce the course in plain language, and check accessibility.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:html -->
+<svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+<!-- /wp:html --></div>
+<!-- /wp:group --><!-- wp:group {"className":"na-wk sp-reveal sp-reveal--up","layout":{"type":"default"},"anchor":"wk6"} -->
+<div id="wk6" class="wp-block-group na-wk sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"na-wk__n"} -->
+<p class="na-wk__n">Week 6</p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-chip-pill"} -->
+<p class="na-chip-pill">Transfer</p>
+<!-- /wp:paragraph --><!-- wp:group {"className":"na-wk__t","layout":{"type":"default"}} -->
+<div class="wp-block-group na-wk__t"><!-- wp:heading {"level":3,"className":"na-wk__h"} -->
+<h3 class="wp-block-heading na-wk__h">Pilot with eight real learners</h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"na-wk__p"} -->
+<p class="na-wk__p">Pilot with eight real learners, read the data, and present.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:html -->
+<svg class="na-chev" width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true" focusable="false"><circle cx="11" cy="11" r="10.25" stroke="currentColor" stroke-width="1"/><path d="M7.5 11h7M11.5 7.8 14.7 11l-3.2 3.2" stroke="currentColor" stroke-width="1.5" fill="none"/></svg>
+<!-- /wp:html --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
