@@ -73,7 +73,7 @@ Screens in `brand/ref/`, measurements in `brand/reference-tokens.md`, cited as `
   - Right photo img-01 x 720→1344, y 96→616, inside `figure.sp-parallax`.
   - Corner tag on the seam (T3).
   - Booking bar y 576→688 (laps 40px).
-- Below the bar (y 720→780): hahow-style meta line centred, Onest 0.875rem #595959: "Run since 2019 · 312 sales engineers taught · Sessions Tue & Thu 17:00–18:30 CET" with 1px vertical dividers (hahow section-title divider). The H2 of H2-block peeks at y ≈860.
+- Below the bar (y 720→780): hahow-style meta line centred, Onest 0.875rem #595959: "Run since 2019 · 296 sales engineers taught · Sessions Tue & Thu 17:00–18:30 CET" with 1px vertical dividers (hahow section-title divider). The H2 of H2-block peeks at y ≈860.
 - **First-screen saturation (vivid row, cap 55 %):** sunflower panel 624 × 520 ≈ 25 % + header CTA ≈ 0.6 % + bar outline/digits/CTA ≈ 2 % + warm accents in photo ≈ 2 % → **target ≤ 32 %**, hard limit 55 %. Ink is not saturated. Verify `scripts/check-first-screen.py <shot-1440> --max 55`.
 
 **Mobile 390 × 844:** header 60 (wordmark + "Menu" button + compact CTA hidden → in menu sheet). Hero stacked in flow, **no absolute positioning, no vertical text**: banner r12 with 16px side margins → sunflower panel (padding 28px 20px; caps line; corner tag becomes a normal inline chip above H1; H1 boxes 2.75rem, box padding 4/12) → photo 4:3 below the panel inside the same banner (parallax 5 %) → booking bar **after** the banner (margin-top 16, no overlap), stacked: label/date, tiles row, seat line + bar, full-width CTA 52px. The text link "See the 12 sessions" stays.
@@ -172,7 +172,7 @@ theme.json slugs: base, ground, primary, ink, heading, body, meta, wash, chip-mi
 - **Name:** Kimeru Academy (wordmark). **Founded:** 2019 by Ines Varga. **Location:** Studio 3, 18 Canal Row, Ardley (fictional) — Demo Days and office; all 12 sessions are live online. **Audience:** sales engineers, solutions consultants and pre-sales leads at B2B software companies (1–8 years in role) and their managers. **Tone:** direct, practical, warm, a little dry; no hype, no guaranteed outcomes.
 - **Hours:** office Mon–Fri 09:00–17:30 CET; sessions Tue & Thu 17:00–18:30 CET; syllabus call every Thu 17:00–17:30 CET; Demo Day Sat 09:30–17:00.
 - **Emails:** hello@kimeru-academy.example (general), book@kimeru-academy.example (syllabus calls, forms). No phone.
-- **Format:** 6 weeks · 12 live sessions (90 min) · 1 in-person Demo Day · 14 seats per cohort · 3 tracks: Discovery (weeks 1–2), Demo (3–4), Scoping (5–6). Run since 2019; **312 sales engineers taught** (through Cohort 06 of 2026 and earlier yearly runs).
+- **Format:** 6 weeks · 12 live sessions (90 min) · 1 in-person Demo Day · 14 seats per cohort · 3 tracks: Discovery (weeks 1–2), Demo (3–4), Scoping (5–6). Run since 2019; **296 sales engineers taught** (through Cohort 06 of 2026 and earlier yearly runs).
 - **Cohorts:** Cohort 07 — Tue 12 Jan – Thu 18 Feb 2027, Demo Day Sat 20 Feb, **11 / 14 seats**. Cohort 08 — Tue 9 Mar – Thu 15 Apr 2027, Demo Day Sat 17 Apr, **6 / 14**. Cohort 09 — Tue 11 May – Thu 17 Jun 2027, Demo Day Sat 19 Jun, **2 / 14**. Next syllabus call: **Thu 7 Jan 2027, 17:00 CET** (`datetime="2027-01-07T17:00:00+01:00"`; countdown fallback 06 / 14 / 30).
 - **Fees (6 items, EUR, VAT excluded):**
   1. Open cohort seat — 12 sessions, Demo Day, written review — **€2,400**

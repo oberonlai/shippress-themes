@@ -23,7 +23,7 @@ Emails: hello@kimeru-academy.example (general, team invoices, press); book@kimer
 The daily routine of a cohort week: Tuesday 17:00 live session, Wednesday homework on your own deal, Thursday 17:00 live session, Friday written feedback from the instructor. Demo Day is the Saturday after week six, 09:30–17:00: 09:30 the room opens, 11:00 first demos, 14:00 afternoon round, 16:30 close.
 
 ## Format
-Six weeks, twelve live sessions of 90 minutes (Tue & Thu 17:00–18:30 CET), one in-person Demo Day, fourteen seats per cohort, three tracks: Discovery (weeks 1–2), Demo (weeks 3–4), Scoping (weeks 5–6). Run since 2019; 312 sales engineers taught.
+Six weeks, twelve live sessions of 90 minutes (Tue & Thu 17:00–18:30 CET), one in-person Demo Day, fourteen seats per cohort, three tracks: Discovery (weeks 1–2), Demo (weeks 3–4), Scoping (weeks 5–6). Run since 2019; 296 sales engineers taught.
 
 ### The twelve sessions
 1 The buyer's job, not the feature list · 2 Discovery calls that map a Monday morning · 3 Pain, numbers and the person who signs · 4 Writing the discovery recap · 5 The three-scene demo · 6 Cutting the tour · 7 Live data without the risk · 8 Handling "can it also…" · 9 A proof of value that ends · 10 The scoping document · 11 Security reviews and the champion · 12 Rehearsal for Demo Day.
