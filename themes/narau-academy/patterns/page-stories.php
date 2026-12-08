@@ -111,7 +111,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"na-band na-band--story sp-parallax","layout":{"type":"default"},"tagName":"section","align":"full"} -->
-<section class="wp-block-group alignfull na-band na-band--story sp-parallax" style="--sp-par:12%"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-band__img"} -->
+<section class="wp-block-group alignfull na-band na-band--story sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-band__img"} -->
 <figure class="wp-block-image size-full na-band__img"><img src="<?php echo narau_academy_img( 'img-13.webp' ); ?>" alt="A view from a mezzanine of several teams working at long tables in a bright studio."/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-band__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-band__in"><!-- wp:group {"className":"na-card","layout":{"type":"default"}} -->

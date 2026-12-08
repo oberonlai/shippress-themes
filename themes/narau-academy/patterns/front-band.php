@@ -9,7 +9,7 @@
  */
 ?>
 <!-- wp:group {"className":"na-band sp-parallax","layout":{"type":"default"},"tagName":"section","align":"full","anchor":"studio"} -->
-<section id="studio" class="wp-block-group alignfull na-band sp-parallax" style="--sp-par:12%"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-band__img"} -->
+<section id="studio" class="wp-block-group alignfull na-band sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"na-band__img"} -->
 <figure class="wp-block-image size-full na-band__img"><img src="<?php echo narau_academy_img( 'img-13.webp' ); ?>" alt="View from a mezzanine of several teams working at long tables in a bright studio."/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"na-band__in","layout":{"type":"default"}} -->
 <div class="wp-block-group na-band__in"><!-- wp:group {"className":"na-card","layout":{"type":"default"}} -->

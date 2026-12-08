@@ -50,3 +50,15 @@ Office Mon–Thu 09:00–17:30, Fri 09:00–13:00 (CET). Live sessions Tue & Thu
 
 ## Inner pages (stage 2)
 About, Certificate, Modules, Studio critiques, Fees, Facilitators, Team stories, Reserve a cohort, FAQ, Contact, Newsletter, Notes.
+
+Page by page (English copy lives in patterns/page-*.php; every figure matches "Fixed numbers" above):
+- About: constellation head with photo, four belief rows (round thumbnails), a half-flood chapter on Harbour Mill, hours and visits.
+- Certificate: constellation head, hours and cohort text, the full six-week side-index sheet, assessment criteria.
+- Modules: six large round-thumbnail rows, one per module.
+- Studio critiques: how a round runs, the Wednesday critique calendar sheet, a half-flood chapter pair (inside a cohort, outside one).
+- Fees: the six prices as a full-width ruled sheet (price right-aligned, never clipped; rows stack on phones), what is included, invoices and the refund rule.
+- Facilitators: constellation head with the group photo, seven rows with initials in round discs (no individual portraits).
+- Team stories: three round-thumbnail index rows, two long-form stories with a photo, the third under a full-width parallax band.
+- Reserve a cohort: four 2027 date rows, what to have ready, the contact form slot (mailto fallback to the cohort desk), a confirmation band over the course map.
+- FAQ: ten question rows in a side-index sheet. Contact: ruled fact rows, directions as text, the contact form slot. Newsletter: a standalone subscribe page for The Draft with the email form slot and three issue-theme rows. Privacy: three plain sections.
+- Notes is the posts page (empty content); one sample article, "Bring the course that stops at module two", plus two short notes.

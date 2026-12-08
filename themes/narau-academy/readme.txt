@@ -42,6 +42,8 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-13.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-14.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-15.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-16.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-04.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-11.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
@@ -53,4 +55,4 @@ Narau Academy, (C) 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts
 == Changelog ==
 
 = 1.0.0 =
-* Initial release (home page, English).
+* Initial release (home page, inner pages and sample article, English).
