@@ -30,17 +30,33 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 All photographs are generated for this theme and released under GPL v2 or later.
 
 * assets/images/demo/img-01-table.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-01-table.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-02-audit.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-02-audit.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-03-reader.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-03-reader.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-04-lab.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-04-lab.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-05-sprint.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-05-sprint.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-06-handoff.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-06-handoff.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-07-room.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-07-room.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-08-evening.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-08-evening.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-09-cohort.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-09-cohort.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-10-wall.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-10-wall.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-11-clinic.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-11-clinic.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/img-12-facilitator.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/img-12-facilitator.webp: photograph generated for this theme, released under GPL v2 or later.
+
+== Copyright ==
+
+Todoke Workshops, (C) 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see assets/fonts). Sample photographs were generated for this theme and are released under GPL v2 or later.
 
 == Changelog ==
 
