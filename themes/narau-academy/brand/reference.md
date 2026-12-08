@@ -23,5 +23,16 @@ Piic: ScrollTrigger scrub 1 background white -> transparent, fade-up y 40 over 1
 ## Screenshots (brand/ref)
 kyoto-first.png, scroll-kyoto-700.png (pickup cards + progress line), scroll-kyoto-1400.png (news sheet), scroll-kyoto-2800.png (About ring + constellation), scroll-kyoto-3600.png (course rows), piic-first.png, scroll-piic-1800.png, scroll-piic-2700.png, scroll-piic-3600.png.
 
-## Our adaptation (filled in by the build step)
-(empty)
+## Our adaptation (planned in design-spec.md; build must match)
+| Reference element | Narau Academy counterpart | Where |
+|---|---|---|
+| Kyoto-u tilted lab photo window + sliding pickup row | Three-photo strip (syllabus on a long table, storyboard markup, wall critique) drifting sideways (sp-marquee 80 s) | Home H1 |
+| Kyoto-u stacked indigo label strips with the name | Solid slate #4F6370 panel with a lighter #6E8290 eyebrow strip, overlapping the strip's lower left | Home H1 |
+| Kyoto-u constellation of nodes and hairlines | Course-map constellation (11 nodes, chips Brief / Practice / Critique / Transfer) as sp-parallax layer | Home H1, H2, H10; About, Certificate, Modules, Facilitators, Reserve |
+| Kyoto-u pickup row + progress line + round arrows | White r18 info bar: 6 weeks / 5 critiques / 12 teams / next cohort, progress line, slate pill | Home H1 |
+| Kyoto-u News side-index sheet | "Six weeks" certificate timeline as ruled rows with sticky week index | Home H3; Certificate, Fees, Critiques, Notes, FAQ |
+| Kyoto-u round-thumbnail course rows | Six module rows with 56 px circle photos, two columns | Home H4; Modules, Facilitators, Team stories, About |
+| Piic half-flood chapters with outlined "01" pill | Slate half panel + floating photo window, mirrored pair | Home H5; Studio critiques, About |
+| Piic jarallax photo windows | Full-width parallax band (sp-parallax 12 %) | Home H6 |
+| Kyoto-u fade-in / zoom-out | sp-reveal--up + sp-stagger rows; sp-reveal--zoom chapter photos | Home H3, H4, H5, H7, H9 |
+Colours: Kyoto-u relationships kept (pale cool ground, white sheets, one deep brand colour, tint ladder); key colour moved from indigo to slate per the plan row. No reference photo, text or logo is reused.
