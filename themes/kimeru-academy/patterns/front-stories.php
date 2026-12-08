@@ -32,7 +32,7 @@
 <figure class="wp-block-image size-large ki-scard__img"><img src="<?php echo kimeru_academy_img( 'img-11.webp' ); ?>" alt="<?php echo kimeru_academy_a( 'alt_img11' ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"ki-scard__b","layout":{"type":"default"}} -->
 <div class="wp-block-group ki-scard__b"><!-- wp:paragraph {"className":"ki-chip ki-chip--mint"} -->
-<p class="ki-chip ki-chip--mint"><?php echo esc_html( kimeru_academy_t( 'chip_discovery_s' ) ); ?></p>
+<p class="ki-chip ki-chip--mint"><?php echo esc_html( kimeru_academy_t( 'chip_demo' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ki-scard__p"} -->
 <p class="ki-scard__p"><?php echo esc_html( kimeru_academy_t( 'sc1_p' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ki-scard__n"} -->

@@ -15,7 +15,7 @@
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"fontSize":"xx-large","className":"ki-pagehead__h"} -->
 <h1 class="wp-block-heading ki-pagehead__h has-xx-large-font-size"><?php echo esc_html( kimeru_academy_t( 'tpl_news_h' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"ki-lede"} -->
-<p class="ki-lede"><?php echo esc_html( kimeru_academy_t( 'tpl_news_lede' ) ); ?></p>
+<p class="ki-lede"><?php echo esc_html( kimeru_academy_t( 'nw_lede' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"tagName":"section","align":"full","className":"ki-sec","layout":{"type":"default"}} -->
@@ -35,5 +35,26 @@
 <!-- wp:query-pagination-next /-->
 <!-- /wp:query-pagination --></div>
 <!-- /wp:query --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+<!-- wp:group {"tagName":"section","align":"full","className":"ki-sec ki-sec--ground ki-newsnote","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull ki-sec ki-sec--ground ki-newsnote"><!-- wp:group {"className":"ki-in ki-in--1140 ki-split ki-split--57 ki-pg","layout":{"type":"default"}} -->
+<div class="wp-block-group ki-in ki-in--1140 ki-split ki-split--57 ki-pg"><!-- wp:group {"className":"ki-pg__l","layout":{"type":"default"}} -->
+<div class="wp-block-group ki-pg__l"><!-- wp:heading {"level":2,"fontSize":"x-large","className":"ki-sh__h"} -->
+<h2 class="wp-block-heading ki-sh__h has-x-large-font-size"><?php echo esc_html( kimeru_academy_t( 'nw_s1_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"ki-pg__r","layout":{"type":"default"}} -->
+<div class="wp-block-group ki-pg__r"><!-- wp:paragraph {"className":"ki-p"} -->
+<p class="ki-p"><?php echo esc_html( kimeru_academy_t( 'nw_s1_p1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"ki-p"} -->
+<p class="ki-p"><?php echo esc_html( kimeru_academy_t( 'nw_s1_p2' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":2,"fontSize":"x-large","className":"ki-sh__h ki-sh__h--gap"} -->
+<h2 class="wp-block-heading ki-sh__h ki-sh__h--gap has-x-large-font-size"><?php echo esc_html( kimeru_academy_t( 'nw_s2_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"ki-p"} -->
+<p class="ki-p"><?php echo esc_html( kimeru_academy_t( 'nw_s2_p1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"ki-p"} -->
+<p class="ki-p"><?php echo esc_html( kimeru_academy_t( 'nw_s2_p2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
