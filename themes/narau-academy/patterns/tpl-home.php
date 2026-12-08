@@ -15,7 +15,7 @@
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"na-h1 na-h1--inner"} -->
 <h1 class="wp-block-heading na-h1 na-h1--inner">Notes from the studio.</h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"na-lede"} -->
-<p class="na-lede">Short records from Harbour Mill: what teams found, what they changed, and the dates of the next cohorts.</p>
+<p class="na-lede">Notes is the studio journal. Each piece is dated, filed under the part of the certificate it belongs to, and written from the same six-week practice.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"na-sec na-notes na-notes--list","layout":{"type":"default"},"tagName":"section","align":"full"} -->

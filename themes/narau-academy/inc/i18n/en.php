@@ -13,6 +13,8 @@ return array(
 	"forms_mail_subject" => 'Subscribe me to The Draft',
 	"contact_email" => 'Write to the studio',
 	"forms_contact_subject" => 'Question about Narau Academy',
+	"contact_cohort_email" => 'Write to the cohort desk',
+	"forms_cohort_subject" => 'Reserve a cohort place',
 	"forms_name" => 'Name',
 	"forms_company" => 'Company',
 	"forms_role" => 'Role',

@@ -70,7 +70,7 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"na-foot__bar","layout":{"type":"default"}} -->
 <div class="wp-block-group na-foot__bar"><!-- wp:paragraph {"className":"na-foot__legal"} -->
-<p class="na-foot__legal">© 2026 Narau Academy · Alderport</p>
+<p class="na-foot__legal">© 2026 Narau Academy · Alderport · <a href="/privacy/">Privacy</a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"na-foot__legal"} -->
 <p class="na-foot__legal">Founded 2017 · Cohorts 9 Feb, 20 Apr, 14 Sep, 9 Nov 2027</p>
 <!-- /wp:paragraph --></div>
