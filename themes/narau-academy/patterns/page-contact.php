@@ -108,7 +108,7 @@ ob_start();
 ?>
 <!-- wp:buttons {"className":"na-pillwrap"} -->
 <div class="wp-block-buttons na-pillwrap"><!-- wp:button {"className":"na-pill"} -->
-<div class="wp-block-button na-pill"><a class="wp-block-button__link wp-element-button" href="mailto:studio@narau-academy.example?subject=<?php echo rawurlencode( narau_academy_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( narau_academy_t( 'contact_email' ) ); ?><span class="na-disc" aria-hidden="true"><svg width="8" height="8" viewBox="0 0 8 8" fill="none"><path d="M1 4h6M4.5 1.2 7.3 4 4.5 6.8" stroke="currentColor" stroke-width="1.4"/></svg></span></a></div>
+<div class="wp-block-button na-pill"><a class="wp-block-button__link wp-element-button" href="mailto:studio@narau-academy.example?subject=<?php echo rawurlencode( narau_academy_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( narau_academy_t( 'contact_email' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 <?php
