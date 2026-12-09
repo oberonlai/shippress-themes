@@ -65,7 +65,8 @@ test("catches broken themes", () => {
 test("enforces the ready-to-use website rule (shared importer + demo content)", () => {
   const dir = mkdtempSync(join(tmpdir(), "theme-demo-check-"));
   try {
-    const slug = slugs[0];
+    // The navigation rewrite below needs a header.html that carries the navigation block inline (pattern-based headers do not), so pick such a theme instead of the alphabetically first one.
+    const slug = slugs.find((s) => /<!-- wp:navigation (\{.*?\}) \/-->/.test(readFileSync(join(THEMES, s, "parts/header.html"), "utf8"))) ?? slugs[0];
     const t = join(dir, slug);
     cpSync(join(THEMES, slug), t, { recursive: true });
     const read = (p) => readFileSync(join(t, p), "utf8");
