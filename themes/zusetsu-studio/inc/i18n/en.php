@@ -1,5 +1,5 @@
 <?php
-/** English strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'about_c1p' => 'Shells, plants, insects and bones wait here while a commission is in the studio. Visitors see them on Thursdays, 14:00 to 17:00, by appointment.',
 	'about_c1t' => 'Specimen drawers',
@@ -160,6 +160,7 @@ return array(
 	'ct_s0_h' => 'Address, hours and visits',
 	'ct_subject' => 'A figure brief',
 	'cta_commission' => 'Commission a figure',
+	'date_fmt' => 'j F Y',
 	'day_b1' => 'The specimens come out of the drawers and the light tables go on. The morning is for drawing, in graphite, pen and ink, watercolour or digital colour, depending on the plate.',
 	'day_b2' => 'Kwame Asante sits for the label check and reads each callout against the author\'s source.',
 	'day_b3' => 'The afternoon is for colour and for files.',
@@ -271,6 +272,7 @@ return array(
 	'journal_figures_s2_h' => 'Files at the journal\'s size',
 	'journal_figures_s3_b' => 'The licence is for one publication and its later editions, and it is included in the fee. Léa writes it into the quote before you pay the 30 percent that starts the commission. The rest of the fee is due on delivery. A later edition of the same publication does not need a second licence. A different publication is a separate question, and Léa agrees it before the figure is reused. The studio does not add a ranking, an award or an acceptance promise to the quote. The promise on the commission is this: a first pencil sketch within 5 working days of the brief. The sketch, the two label rounds and the journal-size files are what the fee buys.',
 	'journal_figures_s3_h' => 'The licence in the quote',
+	'k7624dec4' => 'studio@zusetsu.example',
 	'letter_h' => 'The plate letter',
 	'letter_p' => 'One email a month: a plate in progress and the specimen behind it. Free, and you can leave any time.',
 	'mp_c1p' => 'A 2 × 1 m gallery plate for the Linnford Museum of the Earth. Sofia Marchetti with Ilse Varga, 10 weeks.',
@@ -360,6 +362,7 @@ return array(
 	'process_s9_b' => 'A label round is one pass of corrections after Kwame has checked the wording against your source. Two rounds are included in the commission. He looks for a label that names the wrong part, a leader that stops short, or a term that does not match the paper you sent. The Halden note from Hanne Ostrowski is an example of the work, not a promise of a result: they redrew the gill arch until every label pointed at the right cell. You send corrections in writing so the round has a clear edge. A third round, or any revision after the files have been delivered, is extra revision at €65 an hour. Léa confirms the hours before they are invoiced.',
 	'process_s9_h' => 'What is a label round?',
 	'promise' => 'A first pencil sketch within 5 working days of the brief.',
+	'search_results' => 'Search results for: %s',
 	'services_h1' => 'Services',
 	'services_lede' => 'Zusetsu Studio draws four kinds of plate. Each fee is a set price in euros, and each job begins with a pencil sketch within 5 working days of the brief.',
 	'services_s0_b' => 'Journal figures are drawn for a single paper. A single-panel figure is line art, one panel, with two label rounds, at €380. A multi-panel figure covers up to four panels, in colour, at €1,150. Priya Nandakumar draws cells and microscopy in digital colour. The coral commission for the Halden Marine Lab, four panels of a reef polyp in cross-section, took 6 weeks and moved from graphite to digital colour. That span is the record of one job, not a template. Kwame Asante checks every label against the author\'s source. Final files are a journal-size TIFF, EPS or PDF, in CMYK and RGB, on the date agreed with Léa Fournier. The licence for one publication and its later editions is included.',
