@@ -44,4 +44,6 @@ A payments PM who cut a 40-page brief to 6 pages; a health-tech PM who ran her f
 A waitlist for the next lab: leave an email for Lab 08 or Lab 09. Not an enrolment; a seat is reserved separately.
 
 ## Inner pages (en)
-- About, Curriculum, Schedule, Mentors, Pricing, Booking, Stories, FAQ, Contact, Newsletter, Privacy, Terms, Thanks, News. Built in the inner-pages step; this stage ships Home plus plain About, Newsletter, Contact and News pages.
+- About (parallax studio photograph, three principles as text rows), Curriculum (three 60vh colour-field lab banners with a mini seat wall, week rows, one photograph per lab), Schedule (Labs 07-09 rows, mini seat wall each), Mentors (two portraits, role-player and team text, six-person list), Pricing (full-width fee table, price column never clipped, stacked on mobile), Booking (large seat wall plus form slot with mailto fallback), Stories (three participant stories), FAQ (twelve details rows), Contact (form slot with mailto fallback), Newsletter (waitlist form slot, honest mailto fallback), Privacy, Terms, Thanks, News (posts page).
+- Every inner page opens with the violet colour-field head and closes with the one reserve pill; one sample article (Write the brief after the interview, not from the memory of one).
+- Photographs: 15 theme images plus 3 sample-post images; no photograph repeats on one page.
