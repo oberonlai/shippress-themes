@@ -14,12 +14,15 @@
 <div class="wp-block-group sp-parallax__layer"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-still__frame kd-still__frame--1"} -->
 <figure class="wp-block-image size-full kd-still__frame kd-still__frame--1"><img src="<?php echo keisho_advisors_img( 'img-01.webp' ); ?>" alt="Older owner’s hand on an open ledger as a younger successor leans in"/></figure>
 <!-- /wp:image -->
-<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-still__frame kd-still__frame--2"} -->
+<!-- wp:group {"className":"kd-still__alt","layout":{"type":"default"}} -->
+<div class="wp-block-group kd-still__alt"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-still__frame kd-still__frame--2"} -->
 <figure class="wp-block-image size-full kd-still__frame kd-still__frame--2"><img src="<?php echo keisho_advisors_img( 'img-02.webp' ); ?>" alt=""/></figure>
 <!-- /wp:image -->
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-still__frame kd-still__frame--3"} -->
 <figure class="wp-block-image size-full kd-still__frame kd-still__frame--3"><img src="<?php echo keisho_advisors_img( 'img-03.webp' ); ?>" alt=""/></figure>
 <!-- /wp:image -->
+</div>
+<!-- /wp:group -->
 </div>
 <!-- /wp:group -->
 <!-- wp:html -->

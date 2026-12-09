@@ -54,3 +54,23 @@ function keisho_advisors_pattern_categories() {
 	);
 }
 add_action( 'init', 'keisho_advisors_pattern_categories' );
+
+/**
+ * The second and third stills of the hero cross-fade are decorative repeats of the first: hide their group from
+ * assistive technology.
+ *
+ * @param string $content Block HTML.
+ * @param array  $block   Parsed block.
+ * @return string
+ */
+function keisho_advisors_hide_alt_stills( $content, $block ) {
+	if ( ! empty( $block['attrs']['className'] ) && false !== strpos( $block['attrs']['className'], 'kd-still__alt' ) && class_exists( 'WP_HTML_Tag_Processor' ) ) {
+		$tags = new WP_HTML_Tag_Processor( $content );
+		if ( $tags->next_tag() ) {
+			$tags->set_attribute( 'aria-hidden', 'true' );
+			return $tags->get_updated_html();
+		}
+	}
+	return $content;
+}
+add_filter( 'render_block', 'keisho_advisors_hide_alt_stills', 10, 2 );
