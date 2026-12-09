@@ -60,11 +60,7 @@
 <p class="zs-body"><?php echo esc_html( zusetsu_studio_t( 'ct_card_p' ) ); ?></p>
 <!-- /wp:paragraph --><?php
 ob_start(); ?>
-<!-- wp:buttons {"className":"zs-btns"} -->
-<div class="wp-block-buttons zs-btns"><!-- wp:button {"className":"zs-btn zs-btn--cobalt zs-btn--arrow"} -->
-<div class="wp-block-button zs-btn zs-btn--cobalt zs-btn--arrow"><a class="wp-block-button__link wp-element-button" href="mailto:studio@zusetsu.example?subject=<?php echo rawurlencode( zusetsu_studio_t( 'ct_subject' ) ); ?>"><?php echo esc_html( zusetsu_studio_t( 'contact_email' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
+<div class="wp-block-buttons zs-btns"><div class="wp-block-button zs-btn zs-btn--cobalt zs-btn--arrow"><a class="wp-block-button__link wp-element-button" href="mailto:studio@zusetsu.example?subject=<?php echo rawurlencode( zusetsu_studio_t( 'ct_subject' ) ); ?>"><?php echo esc_html( zusetsu_studio_t( 'contact_email' ) ); ?></a></div></div>
 <?php
 $fallback = ob_get_clean();
 echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) );
