@@ -13,16 +13,16 @@
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split"><!-- wp:group {"className":"kd-split__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__l"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">Five milestones, thirty months</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'k60bf36be' ) ); ?></h2>
 <!-- /wp:heading -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-split__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__r"><!-- wp:paragraph {"className":"kd-lede"} -->
-<p class="kd-lede">Each milestone is agreed on its own. You can stop when the papers you needed are written.</p>
+<p class="kd-lede"><?php echo wp_kses_post( keisho_advisors_t( 'k1c54f984' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-bodyline"} -->
-<p class="kd-bodyline">The programme runs from the first briefing to a handover day at month 30.</p>
+<p class="kd-bodyline"><?php echo wp_kses_post( keisho_advisors_t( 'k30f7e064' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -32,91 +32,91 @@
 <div class="wp-block-group kd-strip"><!-- wp:group {"className":"kd-strip__cells sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-strip__cells sp-stagger"><!-- wp:group {"className":"kd-cell sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-cell sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"kd-cell__label"} -->
-<p class="kd-cell__label">Month</p>
+<p class="kd-cell__label"><?php echo wp_kses_post( keisho_advisors_t( 'k7cbb885a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__n sp-count"} -->
 <p class="kd-cell__n sp-count">0</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-cell__t"} -->
-<h3 class="wp-block-heading kd-cell__t">Briefing and family map</h3>
+<h3 class="wp-block-heading kd-cell__t"><?php echo wp_kses_post( keisho_advisors_t( 'k89f8b924' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-cell__b"} -->
-<p class="kd-cell__b">Ninety minutes with both generations, then interviews with up to 8 family members over 4 weeks.</p>
+<p class="kd-cell__b"><?php echo wp_kses_post( keisho_advisors_t( 'k5c3087ec' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__keep"} -->
-<p class="kd-cell__keep">Leaves behind: the one-page handover map and a family map</p>
+<p class="kd-cell__keep"><?php echo wp_kses_post( keisho_advisors_t( 'k3ecb7e21' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-cell sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-cell sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"kd-cell__label"} -->
-<p class="kd-cell__label">Month</p>
+<p class="kd-cell__label"><?php echo wp_kses_post( keisho_advisors_t( 'k7cbb885a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__n sp-count"} -->
 <p class="kd-cell__n sp-count">3</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-cell__t"} -->
-<h3 class="wp-block-heading kd-cell__t">Ownership charter</h3>
+<h3 class="wp-block-heading kd-cell__t"><?php echo wp_kses_post( keisho_advisors_t( 'k0badc114' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-cell__b"} -->
-<p class="kd-cell__b">A written charter of who owns what, from when, with voting rules and a family council formed.</p>
+<p class="kd-cell__b"><?php echo wp_kses_post( keisho_advisors_t( 'k5dea1193' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__keep"} -->
-<p class="kd-cell__keep">Leaves behind: the charter and the council</p>
+<p class="kd-cell__keep"><?php echo wp_kses_post( keisho_advisors_t( 'k00c837af' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-cell sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-cell sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"kd-cell__label"} -->
-<p class="kd-cell__label">Month</p>
+<p class="kd-cell__label"><?php echo wp_kses_post( keisho_advisors_t( 'k7cbb885a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__n sp-count"} -->
 <p class="kd-cell__n sp-count">9</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-cell__t"} -->
-<h3 class="wp-block-heading kd-cell__t">The handover ledger</h3>
+<h3 class="wp-block-heading kd-cell__t"><?php echo wp_kses_post( keisho_advisors_t( 'kd8357bbf' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-cell__b"} -->
-<p class="kd-cell__b">Customers, suppliers, banks, people and habits are recorded in 24 sessions.</p>
+<p class="kd-cell__b"><?php echo wp_kses_post( keisho_advisors_t( 'kbd190337' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__keep"} -->
-<p class="kd-cell__keep">Leaves behind: the written ledger</p>
+<p class="kd-cell__keep"><?php echo wp_kses_post( keisho_advisors_t( 'kd7e75561' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-cell sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-cell sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"kd-cell__label"} -->
-<p class="kd-cell__label">Month</p>
+<p class="kd-cell__label"><?php echo wp_kses_post( keisho_advisors_t( 'k7cbb885a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__n sp-count"} -->
 <p class="kd-cell__n sp-count">18</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-cell__t"} -->
-<h3 class="wp-block-heading kd-cell__t">The shared chair year</h3>
+<h3 class="wp-block-heading kd-cell__t"><?php echo wp_kses_post( keisho_advisors_t( 'kea6968b7' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-cell__b"} -->
-<p class="kd-cell__b">The successor runs the company and the old owner chairs, with one adviser day a month.</p>
+<p class="kd-cell__b"><?php echo wp_kses_post( keisho_advisors_t( 'k437150ed' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__keep"} -->
-<p class="kd-cell__keep">Leaves behind: a year of the successor in the chair</p>
+<p class="kd-cell__keep"><?php echo wp_kses_post( keisho_advisors_t( 'k2dab4649' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-cell sp-reveal sp-reveal--up kd-cell--hand","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-cell sp-reveal sp-reveal--up kd-cell--hand"><!-- wp:paragraph {"className":"kd-cell__label"} -->
-<p class="kd-cell__label">Month</p>
+<p class="kd-cell__label"><?php echo wp_kses_post( keisho_advisors_t( 'k7cbb885a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__n sp-count"} -->
 <p class="kd-cell__n sp-count">30</p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-cell__t"} -->
-<h3 class="wp-block-heading kd-cell__t">Handover day and review</h3>
+<h3 class="wp-block-heading kd-cell__t"><?php echo wp_kses_post( keisho_advisors_t( 'k86a8fd5a' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-cell__b"} -->
-<p class="kd-cell__b">A day with staff, and a 12-month review already booked.</p>
+<p class="kd-cell__b"><?php echo wp_kses_post( keisho_advisors_t( 'kbd4b4c06' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-cell__keep"} -->
-<p class="kd-cell__keep">Leaves behind: the handover day and the review date</p>
+<p class="kd-cell__keep"><?php echo wp_kses_post( keisho_advisors_t( 'k2989c907' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -125,7 +125,7 @@
 </div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"kd-more kd-more--r"} -->
-<p class="kd-more kd-more--r"><a href="/approach/">The full programme</a></p>
+<p class="kd-more kd-more--r"><a href="/approach/"><?php echo wp_kses_post( keisho_advisors_t( 'kcb7f8275' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

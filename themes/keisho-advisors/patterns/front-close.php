@@ -13,20 +13,20 @@
 <div class="wp-block-group kd-in kd-close__in"><!-- wp:group {"className":"kd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split"><!-- wp:group {"className":"kd-split__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__l"><!-- wp:heading {"level":2,"className":"kd-close__h"} -->
-<h2 class="wp-block-heading kd-close__h">Request a briefing</h2>
+<h2 class="wp-block-heading kd-close__h"><?php echo wp_kses_post( keisho_advisors_t( 'k3192f23f' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-close__s"} -->
-<p class="kd-close__s">Ninety minutes, both generations, your table.</p>
+<p class="kd-close__s"><?php echo wp_kses_post( keisho_advisors_t( 'kcb9842f8' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-split__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__r"><!-- wp:paragraph {"className":"kd-close__lines"} -->
-<p class="kd-close__lines">Briefings on Tuesday, Wednesday and Thursday.<br>At your premises within 300 km of Westerholm, or online.<br>We reply within 3 working days.</p>
+<p class="kd-close__lines"><?php echo wp_kses_post( keisho_advisors_t( 'kf9181e00' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:buttons {"className":"kd-btns"} -->
 <div class="wp-block-buttons kd-btns"><!-- wp:button {"className":"kd-btn kd-btn--white kd-btn--arrow"} -->
-<div class="wp-block-button kd-btn kd-btn--white kd-btn--arrow"><a class="wp-block-button__link wp-element-button" href="/briefing/">Request a briefing</a></div>
+<div class="wp-block-button kd-btn kd-btn--white kd-btn--arrow"><a class="wp-block-button__link wp-element-button" href="/briefing/"><?php echo wp_kses_post( keisho_advisors_t( 'k3192f23f' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 </div>

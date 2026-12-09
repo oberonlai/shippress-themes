@@ -11,20 +11,20 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"kd-ph","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull kd-ph"><!-- wp:group {"className":"kd-in kd-ph__in","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-in kd-ph__in"><!-- wp:paragraph {"className":"kd-crumb"} -->
-<p class="kd-crumb"><a href="/">Home</a> › Briefing</p>
+<p class="kd-crumb"><a href="/"><?php echo wp_kses_post( keisho_advisors_t( 'k8cf04a97' ) ); ?></a> <?php echo wp_kses_post( keisho_advisors_t( 'ke28f9484' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":1,"className":"kd-h1 kd-h1--inner"} -->
-<h1 class="wp-block-heading kd-h1 kd-h1--inner">Request a briefing</h1>
+<h1 class="wp-block-heading kd-h1 kd-h1--inner"><?php echo wp_kses_post( keisho_advisors_t( 'k3192f23f' ) ); ?></h1>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-sub"} -->
-<p class="kd-sub">It is ninety minutes at your table, with both generations, at no fee, and it is the first step in every engagement.</p>
+<p class="kd-sub"><?php echo wp_kses_post( keisho_advisors_t( 'kb34909f3' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-still kd-still--letterbox sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-still kd-still--letterbox sp-parallax"><!-- wp:group {"className":"sp-parallax__layer","layout":{"type":"default"}} -->
 <div class="wp-block-group sp-parallax__layer"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-still__frame kd-still__frame--1"} -->
-<figure class="wp-block-image size-full kd-still__frame kd-still__frame--1"><img src="<?php echo keisho_advisors_img( 'img-02.webp' ); ?>" alt="The successor signing a document across a long archive table while the owner watches with folded hands"/></figure>
+<figure class="wp-block-image size-full kd-still__frame kd-still__frame--1"><img src="<?php echo keisho_advisors_img( 'img-02.webp' ); ?>" alt="<?php echo esc_attr( keisho_advisors_t( 'ad2fada7e' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
@@ -40,14 +40,14 @@
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-bgrid","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-bgrid"><!-- wp:group {"className":"kd-b__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-b__l"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">What happens in 90 minutes</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'k4f8fd7da' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"kd-b__text","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-b__text"><!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">Every engagement starts the same way. We sit for ninety minutes with both generations, at your premises or online. We listen more than we talk. You tell us who holds the handover today, what is already written, and what still lives in one person’s head. Within ten days you both receive a one-page handover map: what has to move, in what order, and what can wait.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'kdbb2fc83' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">There is no fee and no obligation to continue. If you do continue, the next writing is the family map, from interviews with up to eight family members over four weeks, at €9,800. The briefing itself is only the ninety minutes and the map. Mei Lin Hartmann coordinates the desk that sends the map and the reply.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'k069d482d' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -55,7 +55,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-b__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-b__r"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-b__img"} -->
-<figure class="wp-block-image size-full kd-b__img"><img src="<?php echo keisho_advisors_img( 'img-14.webp' ); ?>" alt="The street entrance of a brick office building at early evening with a lit doorway"/></figure>
+<figure class="wp-block-image size-full kd-b__img"><img src="<?php echo keisho_advisors_img( 'img-14.webp' ); ?>" alt="<?php echo esc_attr( keisho_advisors_t( 'a653eafca' ) ); ?>"/></figure>
 <!-- /wp:image -->
 </div>
 <!-- /wp:group -->
@@ -70,16 +70,16 @@
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split"><!-- wp:group {"className":"kd-split__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__l"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">Who should attend, and what to bring</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'k7eab44d0' ) ); ?></h2>
 <!-- /wp:heading -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-split__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__r"><!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">The owner and the successor should attend. One more family member may join if you want them there. Bring an organisation chart, and bring a list of the ten people the owner calls most. The chart shows the roles. The list shows where the unwritten company actually sits: customers, suppliers, the bank, the people who are telephoned before a decision. You do not need a full data room.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'kfee4c287' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">The later ledger, if you commission it, is where Ingrid Solberg records customers, suppliers, banks, people and habits across 24 sessions. The briefing only needs enough to draw the one-page map. If the successor is a son, a daughter, a niece, a cousin, or a non-family manager, they are the right second person in the room.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'k86867eed' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -94,16 +94,16 @@
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split"><!-- wp:group {"className":"kd-split__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__l"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">Days, distance and the reply</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'k3455d409' ) ); ?></h2>
 <!-- /wp:heading -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-split__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__r"><!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">Briefings are held on Tuesday, Wednesday and Thursday. The office is open Monday to Friday, 08:30 to 17:30 CET, and briefing requests are read from 08:30. We reply within three working days. The meeting is at your premises if you are within 300 kilometres of Westerholm, or online. Travel beyond 300 kilometres is charged at cost. The office, if you are writing about anything else, is 4 Archive Lane, Westerholm, six minutes on foot from Westerholm Central station, on +00 40 5550 2186 and hello@keisho-advisors.example.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'k61f36834' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">The briefing itself is requested here. Preferred format is at your premises or online. Preferred weekdays are Tuesday, Wednesday and Thursday. Both generations receive the map within ten days of the meeting.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'k52627ee2' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -118,16 +118,16 @@
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split"><!-- wp:group {"className":"kd-split__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__l"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">How to request a briefing</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'ke0d771ea' ) ); ?></h2>
 <!-- /wp:heading -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-split__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__r"><!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">Use the form on this page. It asks for your name, company, and role: owner, successor, other family member, or manager. It asks for email, an optional phone number, company size under 20, 20 to 100, 100 to 300, or over 300, and the generation step: first to second, second to third, third to fourth, or other. It asks who holds the handover today, whether you prefer the premises or online, which of Tuesday, Wednesday and Thursday suits you, and a short message.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'k4e602252' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-prose"} -->
-<p class="kd-prose">A consent box links to the privacy page. If the form is unavailable, email the briefing desk at briefings@keisho-advisors.example. You are not booked until we reply. We reply within three working days. There is no fee for the ninety minutes.</p>
+<p class="kd-prose"><?php echo wp_kses_post( keisho_advisors_t( 'k13b23912' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

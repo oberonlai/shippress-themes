@@ -13,27 +13,27 @@
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-split","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split"><!-- wp:group {"className":"kd-split__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__l"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">Fees, stage by stage</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'kc67bd1e5' ) ); ?></h2>
 <!-- /wp:heading -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-split__r","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-split__r"><!-- wp:paragraph {"className":"kd-lede"} -->
-<p class="kd-lede">Each stage is priced and agreed on its own. You can stop after any milestone.</p>
+<p class="kd-lede"><?php echo wp_kses_post( keisho_advisors_t( 'k5400d339' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 </div>
 <!-- /wp:group -->
 <!-- wp:table {"className":"kd-fees"} -->
-<figure class="wp-block-table kd-fees"><table><thead><tr><th>Stage</th><th>What it covers</th><th>When</th><th>Price</th></tr></thead><tbody><tr><td>Briefing</td><td>90 minutes at your table, both generations, and a one-page handover map</td><td>First step</td><td>No fee</td></tr><tr><td>Family map</td><td>Interviews with up to 8 family members, and a written map</td><td>4 weeks</td><td>€9,800</td></tr><tr><td>Ownership charter</td><td>The charter, voting rules and family council set-up</td><td>Months 1–3</td><td>€18,500</td></tr><tr><td>Handover ledger</td><td>24 recorded sessions and the written ledger</td><td>Months 3–9</td><td>€22,000</td></tr><tr><td>Shared chair year</td><td>One adviser day a month</td><td>Months 9–18</td><td>€2,600 / month</td></tr><tr><td>Handover day and 12-month review</td><td>The day with staff, and a review a year later</td><td>Month 30, plus 12 months</td><td>€7,400</td></tr></tbody></table></figure>
+<figure class="wp-block-table kd-fees"><table><thead><tr><th><?php echo wp_kses_post( keisho_advisors_t( 'k64c6da24' ) ); ?></th><th><?php echo wp_kses_post( keisho_advisors_t( 'keb37b12b' ) ); ?></th><th><?php echo wp_kses_post( keisho_advisors_t( 'k4e97aeea' ) ); ?></th><th><?php echo wp_kses_post( keisho_advisors_t( 'k3601146c' ) ); ?></th></tr></thead><tbody><tr><td><?php echo wp_kses_post( keisho_advisors_t( 'k47b8a9b0' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k3588a7c9' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k3073d2c6' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k87ab78d8' ) ); ?></td></tr><tr><td><?php echo wp_kses_post( keisho_advisors_t( 'k56a8d5da' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'ke88f66b2' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k8f87e65f' ) ); ?></td><td>€9,800</td></tr><tr><td><?php echo wp_kses_post( keisho_advisors_t( 'k0badc114' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k64133faf' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k089f64f7' ) ); ?></td><td>€18,500</td></tr><tr><td><?php echo wp_kses_post( keisho_advisors_t( 'k63571a7f' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k66312e37' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k7cd8e5a3' ) ); ?></td><td>€22,000</td></tr><tr><td><?php echo wp_kses_post( keisho_advisors_t( 'k198e6f67' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'kd5150431' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k7d6a3e64' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k753313f5' ) ); ?></td></tr><tr><td><?php echo wp_kses_post( keisho_advisors_t( 'kdc8ab7d4' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'kb8694c01' ) ); ?></td><td><?php echo wp_kses_post( keisho_advisors_t( 'k3ce3b497' ) ); ?></td><td>€7,400</td></tr></tbody></table></figure>
 <!-- /wp:table -->
 <!-- wp:group {"className":"kd-feefoot","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-feefoot"><!-- wp:paragraph {"className":"kd-total"} -->
-<p class="kd-total">Typical full programme over 30 months: €81,100 excl. VAT</p>
+<p class="kd-total"><?php echo wp_kses_post( keisho_advisors_t( 'k2b3da0d3' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-more kd-more--r"} -->
-<p class="kd-more kd-more--r"><a href="/fees/">All fees</a></p>
+<p class="kd-more kd-more--r"><a href="/fees/"><?php echo wp_kses_post( keisho_advisors_t( 'k625ded45' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->

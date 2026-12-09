@@ -15,16 +15,16 @@
 <!-- /wp:html -->
 <!-- wp:group {"className":"kd-dock__txt","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-dock__txt"><!-- wp:paragraph {"className":"kd-dock__t"} -->
-<p class="kd-dock__t">Request a briefing</p>
+<p class="kd-dock__t"><?php echo wp_kses_post( keisho_advisors_t( 'k3192f23f' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-dock__s"} -->
-<p class="kd-dock__s">90 minutes at your table · no fee · reply within 3 working days</p>
+<p class="kd-dock__s"><?php echo wp_kses_post( keisho_advisors_t( 'k773458b6' ) ); ?></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:buttons {"className":"kd-btns"} -->
 <div class="wp-block-buttons kd-btns"><!-- wp:button {"className":"kd-btn kd-btn--arrow"} -->
-<div class="wp-block-button kd-btn kd-btn--arrow"><a class="wp-block-button__link wp-element-button" href="/briefing/">Request a briefing</a></div>
+<div class="wp-block-button kd-btn kd-btn--arrow"><a class="wp-block-button__link wp-element-button" href="/briefing/"><?php echo wp_kses_post( keisho_advisors_t( 'k3192f23f' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
 </div>

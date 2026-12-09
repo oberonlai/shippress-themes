@@ -12,30 +12,30 @@
 <section id="cases" class="wp-block-group alignfull kd-sec kd-casesec"><!-- wp:group {"className":"kd-in","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-in"><!-- wp:group {"className":"kd-headrow","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-headrow"><!-- wp:heading {"level":2,"className":"kd-h2"} -->
-<h2 class="wp-block-heading kd-h2">Three handovers, told by the families</h2>
+<h2 class="wp-block-heading kd-h2"><?php echo wp_kses_post( keisho_advisors_t( 'kc9d249a4' ) ); ?></h2>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-more kd-more--r"} -->
-<p class="kd-more kd-more--r"><a href="/cases/">All cases</a></p>
+<p class="kd-more kd-more--r"><a href="/cases/"><?php echo wp_kses_post( keisho_advisors_t( 'kf49b99c9' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-cases sp-stagger","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-cases sp-stagger"><!-- wp:group {"className":"kd-case sp-reveal sp-reveal--up kd-case--big","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-case sp-reveal sp-reveal--up kd-case--big"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-case__img"} -->
-<figure class="wp-block-image size-full kd-case__img"><img src="<?php echo keisho_advisors_img( 'img-08.webp' ); ?>" alt="Father and daughter at a joinery workbench with planed timber"/></figure>
+<figure class="wp-block-image size-full kd-case__img"><img src="<?php echo keisho_advisors_img( 'img-08.webp' ); ?>" alt="<?php echo esc_attr( keisho_advisors_t( 'a19875111' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"kd-case__body","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-case__body"><!-- wp:paragraph {"className":"kd-chip"} -->
-<p class="kd-chip">2nd → 3rd generation · 28 months</p>
+<p class="kd-chip"><?php echo wp_kses_post( keisho_advisors_t( 'k3f833943' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-case__t"} -->
-<h3 class="wp-block-heading kd-case__t">Brandvold Joinery</h3>
+<h3 class="wp-block-heading kd-case__t"><?php echo wp_kses_post( keisho_advisors_t( 'k0d25b209' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-case__b"} -->
-<p class="kd-case__b">A furniture joinery of 46 people, father to daughter, led by Amara Okafor. What lived in one head was the timber suppliers’ handshake terms: who would still cut for the firm, on what understanding, and which call had to come from the old owner. The ledger held those terms in writing.</p>
+<p class="kd-case__b"><?php echo wp_kses_post( keisho_advisors_t( 'k19fa2311' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-more"} -->
-<p class="kd-more"><a href="/cases/">Read more</a></p>
+<p class="kd-more"><a href="/cases/"><?php echo wp_kses_post( keisho_advisors_t( 'k43340e6c' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -43,20 +43,20 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-case sp-reveal sp-reveal--up kd-case--small","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-case sp-reveal sp-reveal--up kd-case--small"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-case__img"} -->
-<figure class="wp-block-image size-full kd-case__img"><img src="<?php echo keisho_advisors_img( 'img-09.webp' ); ?>" alt="Two cousins beside a large printing press, one checking a sheet"/></figure>
+<figure class="wp-block-image size-full kd-case__img"><img src="<?php echo keisho_advisors_img( 'img-09.webp' ); ?>" alt="<?php echo esc_attr( keisho_advisors_t( 'ad7256945' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"kd-case__body","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-case__body"><!-- wp:paragraph {"className":"kd-chip"} -->
-<p class="kd-chip">3rd → 4th generation · 34 months</p>
+<p class="kd-chip"><?php echo wp_kses_post( keisho_advisors_t( 'kf9f9029a' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-case__t"} -->
-<h3 class="wp-block-heading kd-case__t">Casa Terrens</h3>
+<h3 class="wp-block-heading kd-case__t"><?php echo wp_kses_post( keisho_advisors_t( 'k3707f561' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-case__b"} -->
-<p class="kd-case__b">A printing works of 120 people, led by Helena Varga. Two cousins share the company and one chairs. One milestone was repeated at the family’s request, which is why the programme ran past thirty months.</p>
+<p class="kd-case__b"><?php echo wp_kses_post( keisho_advisors_t( 'k884aaef7' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-more"} -->
-<p class="kd-more"><a href="/cases/">Read more</a></p>
+<p class="kd-more"><a href="/cases/"><?php echo wp_kses_post( keisho_advisors_t( 'k43340e6c' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
@@ -64,20 +64,20 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"kd-case sp-reveal sp-reveal--up kd-case--small","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-case sp-reveal sp-reveal--up kd-case--small"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-case__img"} -->
-<figure class="wp-block-image size-full kd-case__img"><img src="<?php echo keisho_advisors_img( 'img-10.webp' ); ?>" alt="Founder and a younger manager walking a warehouse aisle of boxes"/></figure>
+<figure class="wp-block-image size-full kd-case__img"><img src="<?php echo keisho_advisors_img( 'img-10.webp' ); ?>" alt="<?php echo esc_attr( keisho_advisors_t( 'a97564efd' ) ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:group {"className":"kd-case__body","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-case__body"><!-- wp:paragraph {"className":"kd-chip"} -->
-<p class="kd-chip">1st → 2nd generation · 24 months</p>
+<p class="kd-chip"><?php echo wp_kses_post( keisho_advisors_t( 'k849b1943' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:heading {"level":3,"className":"kd-case__t"} -->
-<h3 class="wp-block-heading kd-case__t">Aaltonen &amp; Co.</h3>
+<h3 class="wp-block-heading kd-case__t"><?php echo wp_kses_post( keisho_advisors_t( 'ke074950e' ) ); ?></h3>
 <!-- /wp:heading -->
 <!-- wp:paragraph {"className":"kd-case__b"} -->
-<p class="kd-case__b">A hardware wholesale of 63 people, led by Tomas Reinholt. A non-family managing director took the running of the firm, with the founder’s son on the board.</p>
+<p class="kd-case__b"><?php echo wp_kses_post( keisho_advisors_t( 'kfad08cca' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"kd-more"} -->
-<p class="kd-more"><a href="/cases/">Read more</a></p>
+<p class="kd-more"><a href="/cases/"><?php echo wp_kses_post( keisho_advisors_t( 'k43340e6c' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 </div>
 <!-- /wp:group -->
