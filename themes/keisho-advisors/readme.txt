@@ -22,6 +22,7 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 * Red Hat Display (OFL 1.1): headings, the firm name, numerals, variable, Latin subset.
 * Red Hat Text (OFL 1.1): body text, labels, navigation and buttons, variable, Latin subset.
 * Noto Sans TC (OFL 1.1): headings on Traditional Chinese pages, weight 400, subset of the zh-TW sample text (assets/fonts/OFL-NotoSansTC.txt).
+* Noto Sans JP (OFL 1.1): headings on Japanese pages, weight 400, subset of the ja sample text (assets/fonts/OFL-NotoSansJP.txt).
 
 == Images ==
 
