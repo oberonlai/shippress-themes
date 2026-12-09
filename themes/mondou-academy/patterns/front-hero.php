@@ -11,7 +11,7 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"mo-hero","anchor":"top","layout":{"type":"default"}} -->
 <section id="top" class="wp-block-group alignfull mo-hero"><!-- wp:group {"className":"mo-hero__photo sp-parallax","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-hero__photo sp-parallax"><!-- wp:image {"sizeSlug":"full","linkDestination":"none"} -->
-<figure class="wp-block-image size-full"><img src="<?php echo mondou_academy_img( 'img-01.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img01' ); ?>" width="1800" height="771" loading="eager" fetchpriority="high"/></figure>
+<figure class="wp-block-image size-full"><img src="<?php echo mondou_academy_img( 'img-01.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img01' ); ?>" width="1568" height="672" loading="eager" fetchpriority="high"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-hero__panel","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-hero__panel"><!-- wp:group {"className":"mo-in mo-hero__grid","layout":{"type":"default"}} -->

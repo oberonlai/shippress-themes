@@ -38,3 +38,15 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/img-10.webp: Portrait of a man in his thirties facing the camera. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-11.webp: A role-player listening with chin resting on one hand. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-12.webp: Empty practice room after a session with chairs pushed back. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/p1.webp: A product manager leaning in to ask while a stakeholder sits back to camera. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/p2.webp: Hands rewriting a printed brief with a red pen on the table. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/p3.webp: A role-player listening with chin resting on one hand. Photograph generated for this theme, released under GPL v2 or later.
+
+== Copyright ==
+
+Mondou Academy, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see the Fonts section and assets/fonts). Photographs are generated for this theme.
+
+== Changelog ==
+
+= 1.0.0 =
+* First release.
