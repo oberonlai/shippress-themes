@@ -21,8 +21,8 @@
 <!-- /wp:group --><!-- wp:group {"tagName":"section","align":"full","className":"mo-sec mo-sec--ink2","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull mo-sec mo-sec--ink2"><!-- wp:group {"className":"mo-in mo-mpage","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in mo-mpage"><!-- wp:group {"className":"mo-portrait sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-portrait sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-portrait__img"} -->
-<figure class="wp-block-image size-full mo-portrait__img"><img src="<?php echo mondou_academy_img( 'img-09.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img09' ); ?>" width="1100" height="1467" loading="lazy"/></figure>
+<div class="wp-block-group mo-portrait sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-portrait__img","width":1100,"height":1467} -->
+<figure class="wp-block-image size-full mo-portrait__img"><img src="<?php echo mondou_academy_img( 'img-09.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img09' ); ?>" width="1100" height="1467"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"mo-portrait__n"} -->
 <p class="mo-portrait__n"><?php echo esc_html( mondou_academy_t( 'men_k1_n' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"mo-cap mo-portrait__r"} -->
@@ -31,8 +31,8 @@
 <p class="mo-portrait__b"><?php echo esc_html( mondou_academy_t( 'p_mentors_1_b' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-portrait sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-portrait sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-portrait__img"} -->
-<figure class="wp-block-image size-full mo-portrait__img"><img src="<?php echo mondou_academy_img( 'img-10.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img10' ); ?>" width="1100" height="1467" loading="lazy"/></figure>
+<div class="wp-block-group mo-portrait sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-portrait__img","width":1100,"height":1467} -->
+<figure class="wp-block-image size-full mo-portrait__img"><img src="<?php echo mondou_academy_img( 'img-10.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img10' ); ?>" width="1100" height="1467"/></figure>
 <!-- /wp:image --><!-- wp:paragraph {"className":"mo-portrait__n"} -->
 <p class="mo-portrait__n"><?php echo esc_html( mondou_academy_t( 'men_k2_n' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"mo-cap mo-portrait__r"} -->

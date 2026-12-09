@@ -40,8 +40,8 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
-<!-- /wp:group --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-wide mo-wide--167"} -->
-<figure class="wp-block-image size-full mo-wide mo-wide--167"><img src="<?php echo mondou_academy_img( 'img-02.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img02' ); ?>" width="1600" height="700" loading="lazy"/></figure>
+<!-- /wp:group --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-wide mo-wide--167","width":1600,"height":700} -->
+<figure class="wp-block-image size-full mo-wide mo-wide--167"><img src="<?php echo mondou_academy_img( 'img-02.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img02' ); ?>" width="1600" height="700"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

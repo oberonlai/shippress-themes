@@ -22,8 +22,8 @@
 <!-- /wp:group --><!-- wp:group {"className":"mo-close__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-close__stage"><!-- wp:paragraph {"className":"mo-word"} -->
 <p class="mo-word"><?php echo esc_html( mondou_academy_t( 'close_word' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-close__img"} -->
-<figure class="wp-block-image size-full mo-close__img"><img src="<?php echo mondou_academy_img( 'img-12.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img12' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<!-- /wp:paragraph --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-close__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-close__img"><img src="<?php echo mondou_academy_img( 'img-12.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img12' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

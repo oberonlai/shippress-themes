@@ -17,8 +17,8 @@
 <p class="mo-seats__count"><?php echo esc_html( mondou_academy_t( 'seats_count' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <ul class="mo-legend"><li><span class="mo-key mo-key--t" aria-hidden="true"></span><?php echo esc_html( mondou_academy_t( 'seats_lg_t' ) ); ?></li><li><span class="mo-key mo-key--o" aria-hidden="true"></span><?php echo esc_html( mondou_academy_t( 'seats_lg_o' ) ); ?></li><li><span class="mo-key mo-key--y" aria-hidden="true"></span><?php echo esc_html( mondou_academy_t( 'seats_lg_y' ) ); ?></li></ul>
-<!-- /wp:html --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-seats__img"} -->
-<figure class="wp-block-image size-full mo-seats__img"><img src="<?php echo mondou_academy_img( 'img-03.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img03' ); ?>" width="1152" height="864" loading="lazy"/></figure>
+<!-- /wp:html --><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-seats__img","width":1152,"height":864} -->
+<figure class="wp-block-image size-full mo-seats__img"><img src="<?php echo mondou_academy_img( 'img-03.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img03' ); ?>" width="1152" height="864"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-seats__r","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-seats__r"><!-- wp:heading {"fontSize":"x-large","className":"mo-h2 mo-h2--white sp-reveal sp-reveal--up"} -->

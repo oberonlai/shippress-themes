@@ -21,8 +21,8 @@
 <!-- /wp:group --><!-- wp:group {"tagName":"section","align":"full","className":"mo-sec mo-sec--light mo-sec--tight","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull mo-sec mo-sec--light mo-sec--tight"><!-- wp:group {"className":"mo-in","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in"><!-- wp:group {"className":"mo-strip","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-strip"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-strip__img"} -->
-<figure class="wp-block-image size-full mo-strip__img"><img src="<?php echo mondou_academy_img( 'img-14.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img14' ); ?>" width="1800" height="771" loading="lazy"/></figure>
+<div class="wp-block-group mo-strip"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-strip__img","width":1800,"height":771} -->
+<figure class="wp-block-image size-full mo-strip__img"><img src="<?php echo mondou_academy_img( 'img-14.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img14' ); ?>" width="1800" height="771"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-prows","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-prows"><!-- wp:group {"className":"mo-prow","layout":{"type":"default"}} -->
@@ -52,8 +52,8 @@
 <section class="wp-block-group alignfull mo-sec mo-sec--light mo-sec--tight"><!-- wp:group {"className":"mo-in","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in"><!-- wp:group {"className":"mo-labrows","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-labrows"><!-- wp:group {"className":"mo-labrows__l","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-labrows__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img"} -->
-<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-04.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img04' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<div class="wp-block-group mo-labrows__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-04.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img04' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-labrows__r","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-labrows__r"><!-- wp:group {"className":"mo-wrows","layout":{"type":"default"}} -->
@@ -96,8 +96,8 @@
 <section class="wp-block-group alignfull mo-sec mo-sec--light mo-sec--tight"><!-- wp:group {"className":"mo-in","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in"><!-- wp:group {"className":"mo-labrows","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-labrows"><!-- wp:group {"className":"mo-labrows__l","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-labrows__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img"} -->
-<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-05.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img05' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<div class="wp-block-group mo-labrows__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-05.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img05' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-labrows__r","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-labrows__r"><!-- wp:group {"className":"mo-wrows","layout":{"type":"default"}} -->
@@ -140,8 +140,8 @@
 <section class="wp-block-group alignfull mo-sec mo-sec--light mo-sec--tight"><!-- wp:group {"className":"mo-in","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in"><!-- wp:group {"className":"mo-labrows","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-labrows"><!-- wp:group {"className":"mo-labrows__l","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-labrows__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img"} -->
-<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-06.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img06' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<div class="wp-block-group mo-labrows__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-06.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img06' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-labrows__r","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-labrows__r"><!-- wp:group {"className":"mo-wrows","layout":{"type":"default"}} -->

@@ -11,8 +11,8 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"mo-sec mo-sec--light","anchor":"outcomes","layout":{"type":"default"}} -->
 <section id="outcomes" class="wp-block-group alignfull mo-sec mo-sec--light"><!-- wp:group {"className":"mo-in mo-out","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in mo-out"><!-- wp:group {"className":"mo-out__l","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-out__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img"} -->
-<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-08.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img08' ); ?>" width="1152" height="1440" loading="lazy"/></figure>
+<div class="wp-block-group mo-out__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-out__img","width":1152,"height":1440} -->
+<figure class="wp-block-image size-full mo-out__img"><img src="<?php echo mondou_academy_img( 'img-08.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img08' ); ?>" width="1152" height="1440"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-out__r","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-out__r"><!-- wp:heading {"level":2,"fontSize":"x-large","className":"mo-h2 sp-reveal sp-reveal--up"} -->

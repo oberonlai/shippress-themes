@@ -22,8 +22,8 @@
 <section class="wp-block-group alignfull mo-sec mo-sec--light"><!-- wp:group {"className":"mo-in","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in"><!-- wp:group {"className":"mo-story","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-story"><!-- wp:group {"className":"mo-story__m","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-story__m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-story__img"} -->
-<figure class="wp-block-image size-full mo-story__img"><img src="<?php echo mondou_academy_img( 'img-15.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img15' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<div class="wp-block-group mo-story__m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-story__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-story__img"><img src="<?php echo mondou_academy_img( 'img-15.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img15' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-story__t","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-story__t"><!-- wp:paragraph {"className":"mo-cap mo-story__n"} -->
@@ -36,8 +36,8 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-story mo-story--flip","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-story mo-story--flip"><!-- wp:group {"className":"mo-story__m","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-story__m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-story__img"} -->
-<figure class="wp-block-image size-full mo-story__img"><img src="<?php echo mondou_academy_img( 'img-11.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img11' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<div class="wp-block-group mo-story__m"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-story__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-story__img"><img src="<?php echo mondou_academy_img( 'img-11.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img11' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-story__t","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-story__t"><!-- wp:paragraph {"className":"mo-cap mo-story__n"} -->

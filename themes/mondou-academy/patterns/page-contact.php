@@ -40,8 +40,8 @@ echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $mo_fallback
 ?></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-contact__r","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-contact__r"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-faq__img"} -->
-<figure class="wp-block-image size-full mo-faq__img"><img src="<?php echo mondou_academy_img( 'img-12.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img12' ); ?>" width="1200" height="1500" loading="lazy"/></figure>
+<div class="wp-block-group mo-contact__r"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-faq__img","width":1200,"height":1500} -->
+<figure class="wp-block-image size-full mo-faq__img"><img src="<?php echo mondou_academy_img( 'img-12.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img12' ); ?>" width="1200" height="1500"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-prows","layout":{"type":"default"}} -->

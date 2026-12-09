@@ -11,8 +11,8 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"mo-sec mo-sec--light mo-sec--faq","anchor":"faq","layout":{"type":"default"}} -->
 <section id="faq" class="wp-block-group alignfull mo-sec mo-sec--light mo-sec--faq"><!-- wp:group {"className":"mo-in mo-faq","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-in mo-faq"><!-- wp:group {"className":"mo-faq__l","layout":{"type":"default"}} -->
-<div class="wp-block-group mo-faq__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-faq__img"} -->
-<figure class="wp-block-image size-full mo-faq__img"><img src="<?php echo mondou_academy_img( 'img-11.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img11' ); ?>" width="1000" height="1000" loading="lazy"/></figure>
+<div class="wp-block-group mo-faq__l"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"mo-faq__img","width":1000,"height":1000} -->
+<figure class="wp-block-image size-full mo-faq__img"><img src="<?php echo mondou_academy_img( 'img-11.webp' ); ?>" alt="<?php echo mondou_academy_a( 'alt_img11' ); ?>" width="1000" height="1000"/></figure>
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-faq__r","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-faq__r"><!-- wp:heading {"level":2,"fontSize":"x-large","className":"mo-h2 sp-reveal sp-reveal--up"} -->
