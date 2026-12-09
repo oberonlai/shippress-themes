@@ -16,4 +16,10 @@ First screen: a close photo of a hand pulling a charged battery from a wall of g
 Tokens in reference-tokens.md; screens in ref/.
 | Reference element | Our version |
 |---|---|
-|  |  |
+| Hero film still, hand at glowing slot wall | Full-bleed low-key practice-interview photo (img-01), violet lamp, sp-parallax 8% |
+| Giant white "Swap&Go" 144px/500 | "Mondou Academy" 7rem/500 white on a solid violet panel below the photo |
+| Notice strip + blue pill | Booking bar (next lab, seats left, format) + "RESERVE A SEAT ›" pill |
+| Network slot wall | 6x4 seat wall on ink (taken violet, open outline, your seat cyan) |
+| Full-viewport gradient banners, word behind product | Three 100vh violet/indigo lab banners, oversized word behind a 4:5 photo |
+| Caps chevron links + single pill | Caps "›" links in #28C3FF/violet, one repeated reserve pill |
+| Ink #121215 / white / one saturated field | Same ink and white; violet #6D28D9 replaces red/green fields |
