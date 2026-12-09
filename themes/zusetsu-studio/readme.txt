@@ -35,12 +35,12 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/h4.webp: Microscope, a slide on a light box, and a pencil cell sketch. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/h5.webp: Leaf skeleton on a light table under tracing paper, fine-liner in progress. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/q1.webp: Woman in her fifties seated at a desk with printed proofs, looking aside. Photograph generated for this theme, released under GPL v2 or later.
-* assets/images/t1.webp: Author and illustrator review a four-panel coral drawing, fragment in a dish. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/t1.webp: A four-panel coral drawing on a monitor, a coral fragment in a dish. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/t2.webp: Ink and watercolour hand-bone plates in a row beside a skeleton hand. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/t3.webp: Two people lift a large ammonite plate onto a gallery wall, fossil on a plinth. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/w1.webp: Finished coral polyp panels pinned on a cork wall, a hand pinning one. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/w2.webp: Hand-bone plates spread on a light table with a ruler and a loupe. Photograph generated for this theme, released under GPL v2 or later.
-* assets/images/w3.webp: Ammonite fossil beside its printed gallery proof, with colour swatches nearby. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/w3.webp: Ammonite fossil on a plinth beside two pencil drawings and colour swatches. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/w4.webp: Watercolour moth plates beside pinned moths arranged in a specimen box. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/i1.webp: Ilse measures a shell with brass dividers, a plate in progress beside her. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/p1.webp: Light table with layered fern tracings, pencils, and half-open specimen drawers. Photograph generated for this theme, released under GPL v2 or later.
