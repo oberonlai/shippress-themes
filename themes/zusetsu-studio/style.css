@@ -86,7 +86,7 @@ a { text-underline-offset: .2em; }
 .zs-nav .wp-block-navigation__responsive-container-open { width: 46px; height: 46px; justify-content: center; align-items: center; background: var(--zs-ink); color: #fff; border-radius: 4px; }
 @media (max-width: 1023px) {
 	.zs-header__in { height: 64px; grid-template-columns: 1fr auto; }
-	.zs-header__cta { display: none; }
+	.zs-header .zs-header__cta { display: none; }
 	.zs-nav { justify-self: end; }
 	.zs-nav .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) { display: none; }
 	.zs-nav .wp-block-navigation__responsive-container-open:not(.always-shown) { display: flex; }
@@ -101,20 +101,20 @@ a { text-underline-offset: .2em; }
 .zs-cell > img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .zs-cell--big { grid-row: 1 / 3; --sp-par: 6%; }
 .zs-cell__layer { position: absolute; inset: 0; }
-.zs-cell__layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transition: opacity .4s ease-out; }
-.zs-cell__layer img.is-on { opacity: 1; }
+.zs-cell__layer img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.zs-cell__layer img.zs-slide--b { opacity: 0; transition: opacity .4s ease-out; }
+.zs-cell__layer img.zs-slide--b.is-on { opacity: 1; }
 .zs-tag { position: absolute; left: 12px; bottom: 12px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; max-width: calc(100% - 24px); padding: 6px 8px; border-radius: 2px; background: rgba(255, 255, 255, .92); font: 600 .75rem/1.3 var(--zs-body); color: var(--zs-ink); }
 .zs-tag i { flex: none; width: 8px; height: 8px; background: var(--zs-signal); }
-.zs-cell--big .zs-tag.zs-slide { opacity: 0; transition: opacity .4s ease-out; }
-.zs-cell--big .zs-tag.zs-slide.is-on { opacity: 1; }
+.zs-cell--big .zs-tag { min-width: 236px; background: #fff; }
+.zs-cell--big .zs-tag.zs-slide--b { opacity: 0; transition: opacity .4s ease-out; }
+.zs-cell--big .zs-tag.zs-slide--b.is-on { opacity: 1; }
 .zs-arrows { position: absolute; z-index: 3; right: 16px; bottom: 16px; display: flex; flex-direction: column; gap: 8px; }
 .zs-arrows--stage { top: 32px; bottom: auto; right: 32px; flex-direction: row; }
 html:not(.zs-js) .zs-arrows { display: none; }
 @media (prefers-reduced-motion: no-preference) {
-	.zs-cell--big:not(.is-manual) .zs-slide { animation: zs-fade-a 16.4s ease-in-out infinite both; }
-	.zs-cell--big:not(.is-manual) .zs-cell__layer img:nth-of-type(2), .zs-cell--big:not(.is-manual) span.zs-slide:nth-of-type(2) { animation-name: zs-fade-b; }
+	.zs-cell--big:not(.is-manual) .zs-slide--b { animation: zs-fade-b 16.4s ease-in-out infinite both; }
 }
-@keyframes zs-fade-a { 0%, 42.7% { opacity: 1; } 50%, 92.7% { opacity: 0; } 100% { opacity: 1; } }
 @keyframes zs-fade-b { 0%, 42.7% { opacity: 0; } 50%, 92.7% { opacity: 1; } 100% { opacity: 0; } }
 html.sp-no-motion .zs-cell--big .zs-slide { animation: none !important; }
 .zs-hero__body { display: grid; grid-template-columns: minmax(0, 1fr) 520px; column-gap: 48px; align-items: start; padding-top: 24px; }
@@ -246,6 +246,9 @@ html.zs-js .zs-panel.is-on { animation: zs-in .4s ease-out; }
 .zs-sec--letter { padding-top: 0; }
 .zs-letter { display: grid; grid-template-columns: 1fr 1fr; column-gap: 48px; align-items: center; padding: 48px; border-radius: 4px; background: var(--zs-pale); }
 .zs-letter .zs-h3 { margin: 0 0 8px; }
+.zs-letter .sp-newsletter-fallback { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: end; }
+.zs-letter .sp-newsletter-fallback :is(label, p) { grid-column: 1 / -1; margin: 0; }
+.zs-letter .sp-newsletter-fallback p { margin-top: 8px; font-size: .9375rem; line-height: 1.5; color: var(--zs-muted); }
 
 /* ---- commission */
 .zs-sec--com { background: var(--zs-cobalt); color: #fff; }
@@ -352,6 +355,7 @@ html.zs-js .zs-panel.is-on { animation: zs-in .4s ease-out; }
 	.zs-fees td.zs-fees__p { width: auto; padding: 8px 0 0; text-align: right; }
 	.zs-roster { columns: 1; }
 	.zs-letter { padding: 28px 20px; }
+	.zs-letter .sp-newsletter-fallback { grid-template-columns: 1fr; }
 	.zs-prose { grid-template-columns: 1fr; row-gap: 6px; }
 	.zs-foot { padding: 64px 0 32px; }
 	.zs-foot__grid { grid-template-columns: 1fr; }
