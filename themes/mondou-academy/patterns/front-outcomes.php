@@ -81,7 +81,11 @@
 <p class="mo-caps mo-orow__a"><a href="#seats"><?php echo esc_html( mondou_academy_t( 'out_r5_a' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
-<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:buttons {"className":"mo-btns mo-out__cta"} -->
+<div class="wp-block-buttons mo-btns mo-out__cta"><!-- wp:button {"className":"mo-pill"} -->
+<div class="wp-block-button mo-pill"><a class="wp-block-button__link wp-element-button" href="#reserve"><?php echo esc_html( mondou_academy_t( 'cta_reserve' ) ); ?></a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

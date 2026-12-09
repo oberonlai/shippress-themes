@@ -83,8 +83,11 @@ a { text-underline-offset: .2em; }
 .mo-header__in { width: var(--mo-w); margin: 0 auto; height: 60px; display: flex; align-items: center; gap: 32px; }
 .mo-brand, .mo-brand a { margin: 0; font: 600 1.25rem/1 var(--mo-display); letter-spacing: -.01em; color: #fff; text-decoration: none; }
 .mo-nav { margin-left: auto; }
-.mo-nav .wp-block-navigation-item__content { font: 500 .875rem/1 var(--mo-body); letter-spacing: .04em; text-transform: uppercase; color: #fff; text-decoration: none; transition: color .3s var(--mo-ease); }
-.mo-nav .wp-block-navigation-item__content:hover { color: var(--mo-cyan); }
+.mo-nav .wp-block-navigation__container { gap: 32px; }
+.mo-nav .wp-block-navigation-item__content, .mo-nav a { font: 500 .875rem/1 var(--mo-body); letter-spacing: .04em; text-transform: uppercase; color: #fff; text-decoration: none; transition: color .3s var(--mo-ease); }
+.mo-header .mo-nav { color: #fff; }
+.mo-header .mo-nav .wp-block-navigation-item__content { color: #fff; }
+.mo-header .mo-nav .wp-block-navigation-item__content:hover { color: var(--mo-cyan); }
 .mo-nav .wp-block-navigation__responsive-container-open, .mo-nav .wp-block-navigation__responsive-container-close { color: #fff; }
 .mo-nav .wp-block-navigation__responsive-container.is-menu-open { background: var(--mo-ink); color: #fff; }
 .mo-header__cta { flex: none; }
@@ -94,13 +97,17 @@ a { text-underline-offset: .2em; }
 .mo-hero__photo { height: clamp(300px, calc((100svh - 60px) * .58), 560px); --sp-par: 8%; background: var(--mo-ink); }
 .mo-hero__photo figure { margin: 0; height: 100%; }
 .mo-hero__photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; border-radius: 0; }
-.mo-hero__panel { background: var(--mo-violet); color: #fff; padding: 36px 0 0; }
-.mo-hero__grid { display: grid; grid-template-columns: 7fr 5fr; column-gap: 56px; align-items: end; }
+.mo-hero__panel { background: var(--mo-violet); color: #fff; padding: 28px 0 0; }
+.mo-hero__grid { display: grid; grid-template-columns: 6fr 6fr; column-gap: 56px; align-items: start; }
+.mo-hero__l { display: contents; }
+.mo-hero__l .mo-h1 { grid-column: 1 / -1; }
+.mo-hero__l .mo-strap, .mo-hero__l .mo-caps { grid-column: 1; }
+.mo-hero__r { grid-column: 2; grid-row: 2 / span 2; margin-top: 10px; }
 .mo-h1 { margin: 0; color: #fff; font-weight: 500; line-height: 1; letter-spacing: -.01em; }
-.mo-strap { margin: 14px 0 10px; font: 500 1.5rem/1.3 var(--mo-display); color: #fff; }
+.mo-strap { margin: 12px 0 10px; font: 500 1.5rem/1.3 var(--mo-display); color: #fff; }
 .mo-hero__l .mo-caps { margin: 0; }
 .mo-hero__p { margin: 0; font-size: 1.125rem; line-height: 1.6; color: rgba(255, 255, 255, .88); }
-.mo-bar { display: flex; align-items: center; gap: 48px; margin-top: 28px; padding: 20px 0; border-top: 1px solid rgba(255, 255, 255, .28); }
+.mo-bar { display: flex; align-items: center; gap: 48px; margin-top: 20px; padding: 20px 0; border-top: 1px solid rgba(255, 255, 255, .28); }
 .mo-bar__cell { flex: none; }
 .mo-bar .mo-cap { margin-bottom: 4px; }
 .mo-val { margin: 0; font: 600 1rem/1.3 var(--mo-body); color: #fff; }
@@ -229,7 +236,8 @@ a { text-underline-offset: .2em; }
 
 /* close */
 .mo-close { display: flex; flex-direction: column; align-items: center; min-height: 80vh; padding: 96px 24px 0; overflow: clip; text-align: center; color: #fff; background: linear-gradient(135deg, #6D28D9 0%, #3B1D8F 100%); }
-.mo-close__stack { position: relative; z-index: 2; max-width: 720px; }
+.mo-close__stack { position: relative; z-index: 2; max-width: 1000px; }
+.mo-close__p { max-width: 720px; margin-left: auto; margin-right: auto; }
 .mo-close__h { margin: 0 0 20px; color: #fff; font-weight: 600; line-height: 1.05; }
 .mo-close__p { margin: 0 0 28px; font-size: 1.25rem; line-height: 1.5; color: rgba(255, 255, 255, .9); }
 .mo-close .mo-btns { justify-content: center; }
@@ -286,6 +294,7 @@ a { text-underline-offset: .2em; }
 	.mo-hero__photo { height: 46svh; min-height: 280px; --sp-par: 6%; }
 	.mo-hero__panel { padding-top: 28px; }
 	.mo-hero__grid { grid-template-columns: minmax(0, 1fr); row-gap: 20px; }
+	.mo-hero__r { grid-column: 1; grid-row: auto; }
 	.mo-strap { font-size: 1.25rem; }
 	.mo-bar { display: grid; grid-template-columns: 1fr 1fr; gap: 16px 24px; margin-top: 24px; }
 	.mo-bar__btn { grid-column: 1 / -1; margin-left: 0; }
@@ -318,3 +327,4 @@ a { text-underline-offset: .2em; }
 	.mo-foot__grid { grid-template-columns: minmax(0, 1fr); gap: 32px; }
 	.mo-foot__base { flex-direction: column; gap: 8px; }
 }
+.mo-out__cta { margin-top: 36px; }
