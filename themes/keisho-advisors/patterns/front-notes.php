@@ -13,8 +13,8 @@
 <div class="wp-block-group kd-in"><!-- wp:heading {"level":2,"className":"kd-h2 kd-h2--c"} -->
 <h2 class="wp-block-heading kd-h2 kd-h2--c">Notes</h2>
 <!-- /wp:heading -->
-<!-- wp:heading {"level":3,"className":"kd-h3"} -->
-<h3 class="wp-block-heading kd-h3">Featured</h3>
+<!-- wp:heading {"level":3,"className":"kd-h3 kd-h3--eyebrow"} -->
+<h3 class="wp-block-heading kd-h3 kd-h3--eyebrow">Featured</h3>
 <!-- /wp:heading -->
 <!-- wp:group {"className":"kd-feat sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group kd-feat sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kd-feat__img"} -->
