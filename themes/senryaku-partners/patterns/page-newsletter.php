@@ -13,7 +13,7 @@
 <!-- wp:group {"className":"sk-ih__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group sk-ih__stage">
 <!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"sk-ih__photo"} -->
-<figure class="wp-block-image size-full sk-ih__photo"><img src="<?php echo senryaku_partners_img( 'img-16.webp' ); ?>" alt="<?php echo senryaku_partners_a( 'alt_img16' ); ?>"/></figure>
+<figure class="wp-block-image size-full sk-ih__photo"><img src="<?php echo senryaku_partners_img( 'img-06.webp' ); ?>" alt="<?php echo senryaku_partners_a( 'alt_img06' ); ?>"/></figure>
 <!-- /wp:image -->
 <!-- wp:html -->
 <div class="sk-ih__field" aria-hidden="true"></div>

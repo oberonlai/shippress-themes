@@ -8,10 +8,13 @@
  * Description: Category, tag and date archives: seam head and the card list.
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"sk-ih sk-ih--nophoto","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull sk-ih sk-ih--nophoto">
+<!-- wp:group {"tagName":"section","align":"full","className":"sk-ih","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sk-ih">
 <!-- wp:group {"className":"sk-ih__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group sk-ih__stage">
+<!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"sk-ih__photo"} -->
+<figure class="wp-block-image size-full sk-ih__photo"><img src="<?php echo senryaku_partners_img( 'img-01.webp' ); ?>" alt="<?php echo senryaku_partners_a( 'alt_img01' ); ?>"/></figure>
+<!-- /wp:image -->
 <!-- wp:html -->
 <div class="sk-ih__field" aria-hidden="true"></div>
 <!-- /wp:html -->
