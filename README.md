@@ -461,6 +461,7 @@ Each theme is a complete, standalone WordPress **block theme** (full-site editin
 <tr>
 <td align="center" valign="top" width="33%"><a href="themes/moji-foundry"><img src="https://shots.codotx.com/moji-foundry/home-desktop.webp" width="260" alt="Moji Foundry"></a><br><a href="themes/moji-foundry">Moji Foundry</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/moku-floors"><img src="https://shots.codotx.com/moku-floors/home-desktop.webp" width="260" alt="Moku Floors"></a><br><a href="themes/moku-floors">Moku Floors</a></td>
+<td align="center" valign="top" width="33%"><a href="themes/mondou-academy"><img src="https://shots.codotx.com/mondou-academy/home-desktop.webp" width="260" alt="Mondou Academy"></a><br><a href="themes/mondou-academy">Mondou Academy</a></td>
 <td align="center" valign="top" width="33%"><a href="themes/mori-no-kai"><img src="https://shots.codotx.com/mori-no-kai/home-desktop.webp" width="260" alt="Mori no Kai"></a><br><a href="themes/mori-no-kai">Mori no Kai</a></td>
 </tr>
 <tr>
