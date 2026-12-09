@@ -449,3 +449,26 @@ body.admin-bar .kd-related { top: calc(var(--kd-head-h) + 32px); }
 	.kd-card__mono span { font-size: 2.25rem; }
 	.kd-in > .kd-case__img img { aspect-ratio: 16 / 9; }
 }
+
+/* CJK and hyphenation (sample content in zh-TW, ja, fr, de) */
+:root:lang(zh) {
+	--wp--preset--font-family--display: "Red Hat Display", "Noto Sans TC", "Noto Sans CJK TC", "PingFang TC", "Microsoft JhengHei", sans-serif;
+	--wp--preset--font-family--body: "Red Hat Text", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+}
+:root:lang(ja) {
+	--wp--preset--font-family--display: "Red Hat Display", "Noto Sans JP", "Noto Sans CJK JP", "Hiragino Sans", "Yu Gothic", Meiryo, sans-serif;
+	--wp--preset--font-family--body: "Red Hat Text", "Hiragino Sans", "Yu Gothic", Meiryo, system-ui, sans-serif;
+}
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; line-break: strict; letter-spacing: 0; }
+:is(:lang(zh), :lang(ja)) :is(.kd-lede, .kd-bodyline, .kd-prose, .kd-sub, .kd-meta, .kd-cell__b, .kd-card__b, .kd-case__b, .kd-rec__b, .kd-row__v, .kd-fees td) { line-height: 1.85; }
+:is(:lang(zh), :lang(ja)) .kd-h1 { font-size: clamp(2.25rem, 3.75vw, 3.375rem); line-height: 1.3; letter-spacing: 0; }
+:is(:lang(zh), :lang(ja)) .kd-h1--inner { font-size: clamp(1.75rem, 3vw, 2.625rem); line-height: 1.35; }
+:is(:lang(zh), :lang(ja)) .kd-h2 { font-size: 1.875rem; line-height: 1.45; letter-spacing: 0; }
+:is(:lang(zh), :lang(ja)) .kd-h3 { font-size: 1.5rem; line-height: 1.45; }
+:is(:lang(zh), :lang(ja)) .kd-close__h { font-size: 2.25rem; line-height: 1.4; }
+:is(:lang(zh), :lang(ja)) .kd-statement { font-size: 1.25rem; line-height: 1.6; }
+:is(:lang(zh), :lang(ja)) .kd-dock__t { font-size: 1.375rem; line-height: 1.5; }
+:is(:lang(zh), :lang(ja)) :is(.kd-eyebrow, .kd-cell__label, .kd-logos__label, .kd-fees th, .kd-foot__h) { letter-spacing: .04em; }
+:is(:lang(zh), :lang(ja)) :is(em, i, cite) { font-style: normal; }
+:lang(ja) :is(.kd-h1, .kd-h2, .kd-h3, .kd-close__h) { word-break: auto-phrase; }
+:is(:lang(fr), :lang(de)) body, :is(:lang(fr), :lang(de)) :is(.kd-h2, .kd-h3, .kd-lede, .kd-prose, .kd-cell__b, .kd-card__b, .kd-case__b) { hyphens: auto; }
