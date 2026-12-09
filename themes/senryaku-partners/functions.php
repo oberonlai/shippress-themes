@@ -54,3 +54,22 @@ function senryaku_partners_pattern_categories() {
 	);
 }
 add_action( 'init', 'senryaku_partners_pattern_categories' );
+
+/**
+ * The second, white copy of a page title in the seam head is decoration: hide it from assistive technology.
+ *
+ * @param string $content Block HTML.
+ * @param array  $block   Parsed block.
+ * @return string
+ */
+function senryaku_partners_hide_title_copy( $content, $block ) {
+	if ( ! empty( $block['attrs']['className'] ) && false !== strpos( $block['attrs']['className'], 'sk-ih__dup' ) && class_exists( 'WP_HTML_Tag_Processor' ) ) {
+		$tags = new WP_HTML_Tag_Processor( $content );
+		if ( $tags->next_tag() ) {
+			$tags->set_attribute( 'aria-hidden', 'true' );
+			return $tags->get_updated_html();
+		}
+	}
+	return $content;
+}
+add_filter( 'render_block', 'senryaku_partners_hide_title_copy', 10, 2 );

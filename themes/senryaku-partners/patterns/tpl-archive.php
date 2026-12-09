@@ -5,15 +5,29 @@
  * Categories: senryaku-partners
  * Inserter: no
  * Viewport Width: 1440
- * Description: Category, tag and date archives: archive title and the card list.
+ * Description: Category, tag and date archives: seam head and the card list.
  */
 ?>
-<!-- wp:group {"tagName":"section","align":"full","className":"sk-ihead","layout":{"type":"default"}} -->
-<section class="wp-block-group alignfull sk-ihead"><!-- wp:group {"className":"sk-in","layout":{"type":"default"}} -->
-<div class="wp-block-group sk-in"><!-- wp:heading {"level":1,"fontSize":"xx-large","className":"sk-h1"} -->
-<h1 class="wp-block-heading sk-h1 has-xx-large-font-size"><?php echo esc_html( wp_strip_all_tags( get_the_archive_title() ) ); ?></h1>
-<!-- /wp:heading --></div>
-<!-- /wp:group --></section>
+<!-- wp:group {"tagName":"section","align":"full","className":"sk-ih sk-ih--nophoto","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sk-ih sk-ih--nophoto">
+<!-- wp:group {"className":"sk-ih__stage","layout":{"type":"default"}} -->
+<div class="wp-block-group sk-ih__stage">
+<!-- wp:html -->
+<div class="sk-ih__field" aria-hidden="true"></div>
+<!-- /wp:html -->
+<!-- wp:group {"className":"sk-ih__ink","layout":{"type":"default"}} -->
+<div class="wp-block-group sk-ih__ink">
+<!-- wp:query-title {"type":"archive","level":1,"className":"sk-h1"} /-->
+</div>
+<!-- /wp:group -->
+<!-- wp:group {"className":"sk-ih__light sk-ih__dup","layout":{"type":"default"}} -->
+<div class="wp-block-group sk-ih__light sk-ih__dup">
+<!-- wp:query-title {"type":"archive","level":0,"className":"sk-h1 sk-ih__dup"} /-->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
 <!-- /wp:group -->
 <!-- wp:group {"tagName":"section","align":"full","className":"sk-sec sk-listing","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull sk-sec sk-listing"><!-- wp:group {"className":"sk-in","layout":{"type":"default"}} -->
@@ -37,4 +51,27 @@
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query --></div>
 <!-- /wp:group --></section>
+<!-- /wp:group -->
+<!-- wp:group {"tagName":"section","align":"full","className":"sk-sec sk-iclose","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sk-sec sk-iclose">
+<!-- wp:group {"className":"sk-in","layout":{"type":"default"}} -->
+<div class="wp-block-group sk-in">
+<!-- wp:group {"className":"sk-qbar","layout":{"type":"default"}} -->
+<div class="wp-block-group sk-qbar">
+<!-- wp:html -->
+<svg class="sk-qbar__g" width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true" focusable="false"><rect x="1" y="1" width="18" height="18"/><path d="M13 1 7 19"/></svg>
+<!-- /wp:html -->
+<!-- wp:paragraph {"className":"sk-qbar__t"} -->
+<p class="sk-qbar__t"><?php echo esc_html( senryaku_partners_t( 'close_bar' ) ); ?></p>
+<!-- /wp:paragraph -->
+<!-- wp:buttons {"className":"sk-qbar__btn"} -->
+<div class="wp-block-buttons sk-qbar__btn"><!-- wp:button {"className":"sk-btn-bar"} -->
+<div class="wp-block-button sk-btn-bar"><a class="wp-block-button__link wp-element-button" href="/book/"><?php echo esc_html( senryaku_partners_t( 'cta_book' ) ); ?> →</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+</div>
+<!-- /wp:group -->
+</div>
+<!-- /wp:group -->
+</section>
 <!-- /wp:group -->
