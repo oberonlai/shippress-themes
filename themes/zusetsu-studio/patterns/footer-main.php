@@ -30,7 +30,7 @@
 <div class="wp-block-group zs-foot__col"><!-- wp:paragraph {"className":"zs-foot__h"} -->
 <p class="zs-foot__h"><?php echo esc_html( zusetsu_studio_t( 'foot_studio_h' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"zs-foot__links"} -->
-<p class="zs-foot__links"><a href="/about/"><?php echo esc_html( zusetsu_studio_t( 'nav_studio' ) ); ?></a><br><a href="/notes/"><?php echo esc_html( zusetsu_studio_t( 'nav_notes' ) ); ?></a><br><a href="/newsletter/"><?php echo esc_html( zusetsu_studio_t( 'nav_newsletter' ) ); ?></a><br><a href="/contact/"><?php echo esc_html( zusetsu_studio_t( 'nav_contact' ) ); ?></a></p>
+<p class="zs-foot__links"><a href="/about/"><?php echo esc_html( zusetsu_studio_t( 'nav_studio' ) ); ?></a><br><a href="/team/"><?php echo esc_html( zusetsu_studio_t( 'nav_team' ) ); ?></a><br><a href="/notes/"><?php echo esc_html( zusetsu_studio_t( 'nav_notes' ) ); ?></a><br><a href="/newsletter/"><?php echo esc_html( zusetsu_studio_t( 'nav_newsletter' ) ); ?></a><br><a href="/faq/"><?php echo esc_html( zusetsu_studio_t( 'nav_faq' ) ); ?></a><br><a href="/contact/"><?php echo esc_html( zusetsu_studio_t( 'nav_contact' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"zs-foot__in zs-foot__base","layout":{"type":"default"}} -->

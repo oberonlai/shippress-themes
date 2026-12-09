@@ -30,7 +30,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"zs-body"} -->
 <p class="zs-body"><?php echo esc_html( zusetsu_studio_t( 'svc_p1' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"zs-svc__go"} -->
-<p class="zs-svc__go"><a href="/cases/"><?php echo esc_html( zusetsu_studio_t( 'svc_go1' ) ); ?> →</a></p>
+<p class="zs-svc__go"><a href="/journal-figures/"><?php echo esc_html( zusetsu_studio_t( 'svc_go1' ) ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"zs-svc sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group zs-svc sp-reveal sp-reveal--up"><!-- wp:html -->
@@ -40,7 +40,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"zs-body"} -->
 <p class="zs-body"><?php echo esc_html( zusetsu_studio_t( 'svc_p2' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"zs-svc__go"} -->
-<p class="zs-svc__go"><a href="/cases/"><?php echo esc_html( zusetsu_studio_t( 'svc_go2' ) ); ?> →</a></p>
+<p class="zs-svc__go"><a href="/textbook-plates/"><?php echo esc_html( zusetsu_studio_t( 'svc_go2' ) ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"zs-svc sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group zs-svc sp-reveal sp-reveal--up"><!-- wp:html -->
@@ -50,7 +50,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"zs-body"} -->
 <p class="zs-body"><?php echo esc_html( zusetsu_studio_t( 'svc_p3' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"zs-svc__go"} -->
-<p class="zs-svc__go"><a href="/services/"><?php echo esc_html( zusetsu_studio_t( 'svc_go3' ) ); ?> →</a></p>
+<p class="zs-svc__go"><a href="/museum-plates/"><?php echo esc_html( zusetsu_studio_t( 'svc_go3' ) ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"zs-svc sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group zs-svc sp-reveal sp-reveal--up"><!-- wp:html -->
@@ -60,7 +60,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"zs-body"} -->
 <p class="zs-body"><?php echo esc_html( zusetsu_studio_t( 'svc_p4' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"zs-svc__go"} -->
-<p class="zs-svc__go"><a href="/services/"><?php echo esc_html( zusetsu_studio_t( 'svc_go4' ) ); ?> →</a></p>
+<p class="zs-svc__go"><a href="/museum-plates/"><?php echo esc_html( zusetsu_studio_t( 'svc_go4' ) ); ?> →</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>
