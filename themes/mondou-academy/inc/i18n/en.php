@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'about_band_l' => 'Rotterdam · since 2021',
 	'about_band_t' => 'Wilhelminakade 41. A warehouse studio, used in the evening, with the lights still on when the debrief spills into the corridor.',
@@ -66,6 +66,7 @@ return array(
 	'date_3_d' => 'Starts 11 May 2027',
 	'date_3_l' => 'Lab 09',
 	'date_3_s' => 'Early seat until 11 April',
+	'date_fmt' => 'j F Y',
 	'dates_h' => 'Next labs',
 	'faq_1_a' => 'Bring the interview you are about to run, or a scenario the cohort briefs together. The laptop stays closed during the conversation. The question card is paper.',
 	'faq_1_q' => 'Do I need to bring a live product?',
@@ -352,6 +353,7 @@ return array(
 	'sched_l' => 'Lab',
 	'sched_seats' => 'Seats',
 	'sched_start' => 'Starts',
+	'search_results' => 'Search results for: %s',
 	'seats_aria' => 'A wall of 24 seats: 13 taken, 10 open and one marked as yours.',
 	'seats_count' => '11 of 24 seats left for Lab 07',
 	'seats_h' => '24 seats. One room. Every voice rehearsed.',
