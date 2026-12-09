@@ -105,7 +105,7 @@ Home photo positions: img-01..img-12 = 12 (≥8). Narrative ≥3 paragraphs, ≥
 |---|---|---|---|
 | ink | #121215 | 35% | ref footer #121215 (token a) |
 | ink-2 | #20202C | 5% | ref coverage band #20202C |
-| violet (brand, panel, fields) | #6D28D9 | 25% | row hex; replaces Gogoro saturated field (red/green) — reason: row palette 紫電 |
+| violet (brand, panel, fields) | #6D28D9 | 25% | row hex; replaces Gogoro saturated field (red/green) — reason: row palette "electric violet" |
 | indigo (gradient end) | #3B1D8F | 4% | darker partner, like Gogoro #C23030 end |
 | cyan (links on dark, your-seat) | #28C3FF | 3% | ref link cyan #28C3FF (exact) |
 | lilac (labels on violet) | #C4B5FD | 3% | tint of violet |
