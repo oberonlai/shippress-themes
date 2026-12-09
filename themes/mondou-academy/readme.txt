@@ -21,6 +21,8 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 * Schibsted Grotesk (OFL 1.1): headings and the wordmark, variable, Latin subset.
 * Onest (OFL 1.1): body text, labels, navigation and buttons, variable, Latin subset.
+* Noto Sans TC (OFL 1.1): Traditional Chinese heading fallback, Bold, subset to the characters used.
+* Noto Sans JP (OFL 1.1): Japanese heading fallback, Bold, subset to the characters used.
 
 == Images ==
 
