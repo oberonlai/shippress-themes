@@ -54,4 +54,4 @@ No revenue, conversion or growth figures anywhere.
 "The Seam", monthly, first Tuesday at 08:00; waitlist subscribers hear about new sprint dates 7 days before they are published.
 
 ## Inner pages (en)
-About, Sprint, Cases, Fees, Book, Contact, Waitlist (newsletter), Updates (posts list), Thanks, Privacy, Terms and one launch-note post. Stage 1 ships the home page and short working versions of these pages; stage 2 builds them out.
+About, Sprint (five day-tickets in full), Cases (three notes with header stubs), Fees (price table, coupon stub), Book (six booking stubs, form), Contact, Waitlist (newsletter), Updates (posts list), Thanks (confirmation ticket), Privacy, Terms and one launch-note post. Every inner page opens with the seam head; About, Sprint, Cases, Fees, Updates, Privacy and Terms end with the query-bar call to action. About carries a parallax photo band.
