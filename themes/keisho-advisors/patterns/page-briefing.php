@@ -136,7 +136,7 @@
 <!-- wp:group {"className":"kd-formwrap","anchor":"briefing-form","layout":{"type":"default"}} -->
 <div id="briefing-form" class="wp-block-group kd-formwrap"><?php ob_start(); ?>
 <!-- wp:buttons {"className":"kd-btns"} -->
-<div class="wp-block-buttons kd-btns"><!-- wp:button {"className":"kd-btn kd-btn--arrow"} -->
+<div class="wp-block-buttons kd-btns"><!-- wp:button {"className":"kd-btn kd-btn\u002d\u002darrow"} -->
 <div class="wp-block-button kd-btn kd-btn--arrow"><a class="wp-block-button__link wp-element-button" href="mailto:briefings@keisho-advisors.example?subject=<?php echo rawurlencode( keisho_advisors_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( keisho_advisors_t( 'forms_briefing_email' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->
