@@ -42,6 +42,10 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-13.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-14.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-07.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-11.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-12.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/img-13.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 
