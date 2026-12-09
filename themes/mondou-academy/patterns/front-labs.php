@@ -18,7 +18,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"mo-bstrap"} -->
 <p class="mo-bstrap"><?php echo esc_html( mondou_academy_t( 'lab1_p' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"mo-caps mo-caps--cyan"} -->
-<p class="mo-caps mo-caps--cyan"><a href="/about/"><?php echo esc_html( mondou_academy_t( 'lab_link' ) ); ?></a></p>
+<p class="mo-caps mo-caps--cyan"><a href="/curriculum/"><?php echo esc_html( mondou_academy_t( 'lab_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-banner__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-banner__stage"><!-- wp:paragraph {"className":"mo-word"} -->
@@ -36,7 +36,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"mo-bstrap"} -->
 <p class="mo-bstrap"><?php echo esc_html( mondou_academy_t( 'lab2_p' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"mo-caps mo-caps--cyan"} -->
-<p class="mo-caps mo-caps--cyan"><a href="/about/"><?php echo esc_html( mondou_academy_t( 'lab_link' ) ); ?></a></p>
+<p class="mo-caps mo-caps--cyan"><a href="/curriculum/"><?php echo esc_html( mondou_academy_t( 'lab_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-banner__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-banner__stage"><!-- wp:paragraph {"className":"mo-word"} -->
@@ -54,7 +54,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"mo-bstrap"} -->
 <p class="mo-bstrap"><?php echo esc_html( mondou_academy_t( 'lab3_p' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"mo-caps mo-caps--cyan"} -->
-<p class="mo-caps mo-caps--cyan"><a href="/about/"><?php echo esc_html( mondou_academy_t( 'lab_link' ) ); ?></a></p>
+<p class="mo-caps mo-caps--cyan"><a href="/curriculum/"><?php echo esc_html( mondou_academy_t( 'lab_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mo-banner__stage","layout":{"type":"default"}} -->
 <div class="wp-block-group mo-banner__stage"><!-- wp:paragraph {"className":"mo-word"} -->
