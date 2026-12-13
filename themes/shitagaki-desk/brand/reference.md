@@ -1,19 +1,18 @@
-# Reference — Shitagaki Desk (draft, adopted-in-product column filled at stage 2)
+# Reference — Shitagaki Desk (draft; adoption column filled at stage 2)
 
-Reference: https://kicets.com/ (small design office; quiet white page, fixed documentary photograph, hairline link rows)
-Secondary: https://patmos.studio/ja/ (serif caption row, tiny framed photograph on white)
+Reference: https://www.libretto-works.com/ (quiet small studio: white ground, Cinzel/Mincho serif, stepped display caps, hairline vertical-label openers, staggered work tiles, one deep band, outline pill CTA)
+Secondary: https://words-inc.co.jp/ (an editor placed beside the client: hairline-ruled problem → answer rows, dark chapter cards with circle arrow, STEP tabs). Its line illustrations are NOT adopted.
 Imagery: photo (documentary).
 
-| Reference element | Where | Our adoption (filled in stage 2) |
+| Reference element | Where | Our adoption |
 |---|---|---|
-| Fixed documentary photo that stays while content passes | cover / right pane | |
-| Letters of the name rising from below, 60ms stagger | cover wordmark | |
-| Hairline link rows: label — rule — label [→] | left column | |
-| Caption + meta + "Case Study — [→]" under each card | centre column | |
-| "Taking work now" notice card | between cards | |
-| Columns slide away to reveal the photo + wordmark ("peek") | page end | |
-| Live clock in header | header | |
-| Serif small caption row (patmos) | hero info | |
+| Stepped serif display caps, hairline under last line | hero | name "Shitagaki / Desk" stepped below the strip |
+| Vertical rotated label + top hairline section opener | every section | same, labels set in markup |
+| Staggered work tiles of different sizes, caption + chips | works | marked-up draft tiles |
+| Outline pill + bracket-arc button | CTA | the one CTA, repeated |
+| One deep ink band with ruled service rows and circle-arrow links | services | review rows on ink band |
+| Full-bleed photo band with parallax | between sections | pinned jury-table photo |
+| Problem → answer ruled rows (words-inc) | intro | "what the jury read / what we change" rows |
 
-Palette (reference → ours): white ground / ink #111315 / grey #868A8E / hairline #E8EAEC  →  ground #FFFFFF + band #F4F5F6 / ink #24282E / grey #6B7078 / hairline #E1E3E6 / one red-pencil accent #B5392E (marks only).
-Screens: brand/ref/kicets-first.png, scroll-kicets-w6/w14/w100/w200.png, kicets-mobile-w60.png, patmos-first.png.
+Palette: white / ink #1A1A1A / deep #121119 / hairline → ours: white #FFFFFF, mist #F4F5F6, ink #24282E, deep #1B1F25, grey #6B7078, hairline #E1E3E6, one red-pencil accent #B5392E (marks only).
+Screens: brand/ref/libretto-first-0.png, scroll-libretto-*.png, scroll-words-before/after.png, words-first-0.png.

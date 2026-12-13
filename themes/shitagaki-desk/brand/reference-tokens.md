@@ -1,51 +1,44 @@
-# Reference tokens — kicets.com (measured with getComputedStyle, 1440x900, 2026-12-13)
+# Reference tokens — libretto-works.com (measured, 1440x900, 2026-12-13)
 
-Only values and descriptions. No assets, copy or logos are reused.
+Only values and descriptions; no assets, copy or logos reused.
 
 ## (a) Colour
 | Role | Hex | Area |
 |---|---|---|
-| Ground (columns, body) | #FFFFFF | ~62% of first scrolled state |
-| Ink (text, header button, rules) | #111315 | ~3% |
-| Grey (secondary text, meta) | #868A8E | ~2% |
-| Hairline | #E8EAEC (1px) | <1% |
-| Photograph (fixed right pane, full-bleed on cover) | sky blue / pine green / dusty ground | cover 100%, later ~32% |
-| Mascot / cards accent (lime green, illustration) | saturated | ~6% — NOT adopted |
-First-screen saturated share: cover is a documentary photo with a pale blue sky (<15% saturated).
+| Ground | #FFFFFF | ~70% |
+| Ink text | #1A1A1A | ~5% |
+| Deep band (services) | #121119 | ~18% of page, one full-width band |
+| Hairline | rgba(26,26,26,.2–.4) 1px (white .4 on dark) | <1% |
+| Photograph colour (green plants, grey concrete, blue sky) | muted natural | rest |
+First-screen saturation: white ground + one muted green/grey portrait photo, <6%.
 
 ## (b) Type
-- Latin: "PP Mori" (grotesque) 11–18px, weight 350–400, tracking 0.04em; CJK: Noto Sans JP Variable 350–500.
-- Greeting 24px/36px, 500, +0.04em; sub lead 16px/24px grey; body 12px/20.4px grey, +0.04em.
-- Link row label 12px (Latin) + 11px (CJK) + 1px rule + bracketed arrow `[→]`.
-- Card title 18px/27px 400; meta 11px/16.5px grey.
-- Giant wordmark (SVG paths) ≈ 30% of viewport width at bottom-left of the cover.
-- No uppercase, no italics.
+- Display Latin: Cinzel (serif caps), ~64px, line-height ~70px, three lines stepped to the right (each line indented ~120px more), hairline 1px under the last line.
+- Section titles (JP): Shippori Mincho 20px/32px, 400; project names Cinzel 18px/28.8px, 400.
+- Body: Hiragino Kaku Gothic 14px/28px, weight 300, tracking 0.06em, colour #1A1A1A.
+- Micro labels Cinzel 10px, tracking 0.084em, uppercase; vertical rotated labels (JP + Latin) beside section openers.
+- Huge outline marquee line in Cinzel caps (~64px) between hero and works.
 
 ## (c) Spacing
-- Left column 398px wide, padding 120px top / 40px sides, 1px right border #E8EAEC.
-- Centre column 647px, cards 567px wide with 40px side padding, 60–80px between cards.
-- Right fixed photo pane 467px (≈32%), full height.
-- Header 72px high, sits over the photo pane.
+- Left rail menu (6 small rows, 11px) at x=21; right column photo flush near viewport edge; section padding ~120–160px; container ~1100px with text column starting at x≈880 (offset to the right).
+- Works: two staggered columns (x 42 / 762), tiles of different sizes, 80px vertical gaps.
 
-## (d) Corners, borders, shadow
-- Radius 0 on cards and photos; 4px on the header Menu button and the language segment. Border: only 1px hairlines. No shadows.
+## (d) Corners, borders
+- Radius 0 on photos; fully round pills (radius 9999px) with 1px border (white .4 on dark / ink on light), 152x40, 12px caps text tracking .07em.
+- Tag chips: Cinzel 10px, 1px hairline outline, no radius.
+- Circle-arrow links: 28px outline circle with a small chevron beside an underlined label.
+- No shadows.
 
 ## (e) Imagery — IMAGERY: photo
-- Cover photo 16:9 (1920x1080) low-key documentary daylight still of a neighbourhood pocket park, shot slightly dim; fixed behind everything; it narrows into a right pane (467px x full height, crop to portrait) when columns slide in.
-- Work cards: 567x~567 (≈1:1) screen/plate image on a grid-paper ground, no radius, small 4-dot pager chip bottom-right (black 4px radius).
-- Mascot illustration (not adopted).
+- Hero portrait photo 1:1.5 (~217x368 at 720 → ≈ 430x736 at 1440), motion-blurred person in a studio with plants, placed right, overlapping the headline's third line.
+- Work thumbnails: browser-screen mockups 16:9 to 4:3, various sizes, radius 0, staggered, cropped/overlapped by small secondary photos.
+- Full-bleed photo band (studio interior, daylight) between sections, parallax.
 
 ## (f) Decoration
-- Hairline row: label — 1px rule (stretches) — second label — `[→]` mark; 12px height rows, 32px pitch.
-- Dot pager chip: black, radius 4, 4 dots 6px.
-- Header: Tokyo clock (live HH:MM:SS) + JA/EN segment + black Menu button, white text on the photo.
-- "Scroll to Content [↓]" cue at bottom right of the cover.
+- Top hairline (≈160px) + vertical rotated label (Latin small caps + JP vertical heading) at the left of each section opener.
+- Small bracket-arc outline button `( label → )` centred below sections.
+- Number tags `(01)` `(02)`, dot-on-hairline markers on step columns, circle ring placeholder.
+- Header: outline pill CONTACT + "MENU ●".
 
 ## (g) Motion
-- Intro: wordmark glyph paths rise from translateY(118%) → -9% → 2.5% → 0, 1000ms, stagger 60ms, easing cubic-bezier(.2,.7,.3,1) / (.4,0,.4,1); photo curtain clip-path edge rises 1150ms cubic-bezier(.45,.06,.2,1) with a spring bend; header and cue fade up 8px, 600ms, cubic-bezier(.16,1,.3,1), delay 1150/1300ms.
-- First wheel/touch: the cover photo shrinks to the right pane while white columns slide in from the left (JS-driven, rAF, spring easing `--spring`, linear() overshoot); end of page: columns slide away to reveal the photo with wordmark and footer links ("peek").
-- Hover: scale .5s var(--spring); chip pop .5s.
-- Tokens: --out cubic-bezier(.16,1,.3,1); --ease cubic-bezier(.7,0,.2,1).
-
-## Secondary (patmos.studio/ja) tone only
-Pure white page, one tiny portrait photo centred, 14px old-style serif captions (left caption / centred parenthetical / right toggle), percent counter "( 79% )". Use: serif caption row typography and the framed small-photo restraint.
+- jQuery on scroll (no GSAP): elements with images fade/translateY(60px)→0 when scrolled past (imgPos - vh + vh/8); `.parallax-img` children move top at −0.08 / −0.15 × scroll offset, `.parallax01/02` at 0.10 / 0.08; anchor scroll easeInOutCubic; button text slide animation .5s ease; hover transitions .2–.3s.
