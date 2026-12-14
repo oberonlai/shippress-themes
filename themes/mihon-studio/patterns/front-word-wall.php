@@ -11,32 +11,32 @@
 <!-- wp:group {"tagName":"section","align":"full","className":"mh-sec mh-sec--wall","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull mh-sec mh-sec--wall"><!-- wp:group {"className":"mh-wallsec","layout":{"type":"default"}} -->
 <div class="wp-block-group mh-wallsec"><!-- wp:group {"className":"mh-wallgrid sp-stagger","layout":{"type":"default"}} -->
-<div class="wp-block-group mh-wallgrid sp-stagger"><!-- wp:paragraph {"className":"mh-w mh-w--1 mh-w--xl"} -->
-<p class="mh-w mh-w--1 mh-w--xl"><?php echo esc_html( mihon_studio_t( 'w_last' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--2 mh-w--xl mh-chip-m"} -->
-<p class="mh-w mh-w--2 mh-w--xl mh-chip-m"><?php echo esc_html( mihon_studio_t( 'w_slides' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--3 mh-w--lg mh-chip-m mh-chip-v"} -->
-<p class="mh-w mh-w--3 mh-w--lg mh-chip-m mh-chip-v"><?php echo esc_html( mihon_studio_t( 'w_rewrite' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--4 mh-w--xl mh-chip-w"} -->
-<p class="mh-w mh-w--4 mh-w--xl mh-chip-w"><?php echo esc_html( mihon_studio_t( 'w_41' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--5 mh-w--sm"} -->
-<p class="mh-w mh-w--5 mh-w--sm"><?php echo mihon_studio_lines( 'w_for' ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--6 mh-w--lg"} -->
-<p class="mh-w mh-w--6 mh-w--lg"><?php echo esc_html( mihon_studio_t( 'w_tam' ) ); ?></p>
+<div class="wp-block-group mh-wallgrid sp-stagger"><!-- wp:paragraph {"className":"mh-w mh-w--1 mh-w--xl sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--1 mh-w--xl sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_last' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--2 mh-w--xl mh-chip-m sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--2 mh-w--xl mh-chip-m sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_slides' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--3 mh-w--lg mh-chip-m mh-chip-v sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--3 mh-w--lg mh-chip-m mh-chip-v sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_rewrite' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--4 mh-w--xl mh-chip-w sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--4 mh-w--xl mh-chip-w sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_41' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--5 mh-w--sm sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--5 mh-w--sm sp-reveal sp-reveal--up"><?php echo mihon_studio_lines( 'w_for' ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--6 mh-w--lg sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--6 mh-w--lg sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_tam' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:html -->
 <figure class="mh-w mh-w--7 mh-w--photo"><img src="<?php echo mihon_studio_img( 'img-12.webp' ); ?>" alt="<?php echo mihon_studio_a( 'alt_img12' ); ?>" width="1200" height="1200" loading="lazy"/></figure>
-<!-- /wp:html --><!-- wp:paragraph {"className":"mh-w mh-w--8 mh-w--lg"} -->
-<p class="mh-w mh-w--8 mh-w--lg"><?php echo esc_html( mihon_studio_t( 'w_colours' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--9 mh-w--md"} -->
-<p class="mh-w mh-w--9 mh-w--md"><?php echo esc_html( mihon_studio_t( 'w_appendix' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--10 mh-w--md mh-chip-m"} -->
-<p class="mh-w mh-w--10 mh-w--md mh-chip-m"><?php echo esc_html( mihon_studio_t( 'w_nobody' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--11 mh-w--sm"} -->
-<p class="mh-w mh-w--11 mh-w--sm"><?php echo mihon_studio_lines( 'w_demo' ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--12 mh-w--max mh-chip-w"} -->
-<p class="mh-w mh-w--12 mh-w--max mh-chip-w"><?php echo esc_html( mihon_studio_t( 'w_slide9' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--13 mh-w--md mh-chip-m mh-chip-v"} -->
-<p class="mh-w mh-w--13 mh-w--md mh-chip-m mh-chip-v"><?php echo esc_html( mihon_studio_t( 'w_again' ) ); ?></p>
+<!-- /wp:html --><!-- wp:paragraph {"className":"mh-w mh-w--8 mh-w--lg sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--8 mh-w--lg sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_colours' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--9 mh-w--md sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--9 mh-w--md sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_appendix' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--10 mh-w--md mh-chip-m sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--10 mh-w--md mh-chip-m sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_nobody' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--11 mh-w--sm sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--11 mh-w--sm sp-reveal sp-reveal--up"><?php echo mihon_studio_lines( 'w_demo' ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--12 mh-w--max mh-chip-w sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--12 mh-w--max mh-chip-w sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_slide9' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mh-w mh-w--13 mh-w--md mh-chip-m mh-chip-v sp-reveal sp-reveal--up"} -->
+<p class="mh-w mh-w--13 mh-w--md mh-chip-m mh-chip-v sp-reveal sp-reveal--up"><?php echo esc_html( mihon_studio_t( 'w_again' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"mh-in","layout":{"type":"default"}} -->
