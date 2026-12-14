@@ -118,11 +118,7 @@
 <p class="mh-prose"><?php echo esc_html( mihon_studio_t( 'in_contact_2_2' ) ); ?></p>
 <!-- /wp:paragraph --><?php
 ob_start(); ?>
-<!-- wp:buttons {"className":"mh-btns"} -->
-<div class="wp-block-buttons mh-btns"><!-- wp:button {"className":"mh-btn mh-btn--pill mh-mail"} -->
-<div class="wp-block-button mh-btn mh-btn--pill mh-mail"><a class="wp-block-button__link wp-element-button" href="mailto:studio@mihon-studio.example?subject=<?php echo rawurlencode( mihon_studio_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( mihon_studio_t( 'contact_email' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
+<div class="wp-block-buttons mh-btns"><div class="wp-block-button mh-btn mh-btn--pill mh-mail"><a class="wp-block-button__link wp-element-button" href="mailto:studio@mihon-studio.example?subject=<?php echo rawurlencode( mihon_studio_t( 'forms_contact_subject' ) ); ?>"><?php echo esc_html( mihon_studio_t( 'contact_email' ) ); ?></a></div></div>
 <?php
 $fallback = ob_get_clean();
 echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) );

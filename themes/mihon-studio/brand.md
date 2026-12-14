@@ -58,3 +58,6 @@ Home, Work, Services, Method, Fees, Studio, People, Commission (the single way i
 
 ## Forms
 Contact and Commission pages use the optional form slot (Contact Form 7 or WPForms, else a mailto button); the newsletter slot works without a plugin (email field, submit, and a notice that it opens the email app). Suggested form fields for site owners: name, company, email, phone (optional), round (Seed extension / Series A / Series B), date of first partner meeting, link to the current deck, preferred audit slot, message.
+
+## Inner pages (en)
+Work (four long reads with result chips and a ledger of eight earlier rounds), Services (six services with fixed prices and a deliverables wall), Method (four steps with photos, rehearsal rules, what to send), Fees (price table, payment 50/50, exclusions, how a quote is fixed), Studio (sample-sheet story, a day on Linden Quay, the Why decks fail wall), People (ledger of seven), Commission (one way in, booking form slot with mailto fallback), Contact (address, hours, form slot with mailto fallback), Newsletter (The Redline, newsletter slot, privacy), Journal (posts list) and one article, "Why slide 9 is always the problem" (Storyline; tags market-slide, rehearsal).
