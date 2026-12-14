@@ -63,7 +63,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .kk-sec--pale { background: var(--kk-ground); }
 .kk-sec--white, .kk-sec--chap { background: #fff; }
 .kk-sec--list { background: var(--kk-ground); padding-block: 64px 96px; }
-.kk-main p { margin-block: 0 1em; }
+.kk-main p:not([class]) { margin-block: 0 1em; }
 .kk-h1, .kk-h2, .kk-h3, .kk-name { font-family: var(--kk-display); font-weight: 500; color: var(--kk-navy); font-variation-settings: "opsz" 96, "SOFT" 0, "WONK" 0; letter-spacing: -.01em; }
 .kk-h1 { font-size: clamp(2.5rem, 4.5vw, 3.5rem); line-height: 1.05; margin: 0; }
 .kk-h2 { font-size: clamp(2rem, 3.4vw, 2.75rem); line-height: 1.15; margin: 0 0 .6em; }
@@ -71,7 +71,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .kk-h2--l { margin-bottom: 1.2em; }
 .kk-h3 { font-size: 1.75rem; line-height: 1.25; margin: 0 0 .5em; font-variation-settings: "opsz" 24, "SOFT" 0, "WONK" 0; }
 :is(:lang(zh), :lang(ja)) :is(.kk-h2, .kk-h3, .kk-name) { letter-spacing: .04em; }
-.kk-lead { font-size: 1.0625rem; line-height: 1.6; }
+.kk-lead { margin: 0 0 1em; font-size: 1.0625rem; line-height: 1.6; }
 .kk-sechead { margin-bottom: 48px; max-width: 46rem; }
 
 /* ---------- header ---------- */
@@ -99,6 +99,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 	.kk-nav .wp-block-navigation__responsive-container-content { display: block; padding: 0; overflow: visible; width: 100%; }
 	.kk-nav .wp-block-navigation__container { display: flex; flex-direction: row; align-items: center; gap: 28px; width: 100%; }
 	.kk-nav .wp-block-navigation__container > li:nth-child(4) { margin-left: auto; }
+	.kk-nav { margin-right: 28px; }
 }
 @media (max-width: 1099px) {
 	.kk-header__in { padding-left: 20px; height: 64px; }
@@ -115,7 +116,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 }
 
 /* ---------- hero: diagonal split, seal on the seam, role-gate cards ---------- */
-.kk-hero { background: #fff; padding: 0; overflow: visible; }
+.kk-hero { background: #fff; padding: 0 0 40px; overflow: visible; }
 .kk-stage { position: relative; }
 .kk-stage .kk-panes { position: relative; height: 300px; }
 .kk-stage .kk-pane { position: absolute; inset: 0; }
@@ -174,14 +175,15 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 	.kk-ident { position: absolute; inset: 0; display: block; padding: 0; pointer-events: none; }
 	.kk-ident a { pointer-events: auto; }
 	.kk-seal { position: absolute; width: var(--seal); height: var(--seal); left: 57.3%; margin-left: calc(var(--seal) / -2); top: calc(134px - var(--seal) / 2); }
-	.kk-tab--hero { position: absolute; top: 192px; left: calc(51.6% - 36px - var(--aw) - 20px); margin: 0; }
+	.kk-tab--hero { position: absolute; top: 182px; left: calc(51.6% - 36px - var(--aw) - 20px); margin: 0; }
 	.kk-name { position: static; }
 	.kk-split-a, .kk-split-b { position: absolute; background: #fff; box-sizing: border-box; }
-	.kk-split-a { top: 214px; width: var(--aw); left: calc(51.6% - 36px - var(--aw)); padding: 20px 32px 24px; text-align: right; }
-	.kk-split-b { top: 296px; margin: 0; width: var(--bw); left: calc(50.4% + 28px); padding: 20px 32px 6px; }
-	.kk-promise { position: absolute; top: calc(322px + var(--name)); width: var(--bw); left: calc(50.4% + 28px); margin: 0; padding: 0 32px 16px; background: #fff; box-sizing: border-box; }
+	.kk-split-a { top: 204px; width: var(--aw); left: calc(51.6% - 36px - var(--aw)); padding: 20px 32px 24px; text-align: right; }
+	.kk-split-b { top: 280px; margin: 0; width: var(--bw); left: calc(50.4% + 28px); padding: 20px 32px 6px; }
+	.kk-promise { position: absolute; top: calc(306px + var(--name)); width: var(--bw); left: calc(50.4% + 28px); margin: 0; padding: 0 32px 16px; background: #fff; box-sizing: border-box; }
 	.kk-promise p { margin-bottom: 4px; }
 	.kk-gate { margin-top: -64px; }
+	.kk-hero { padding-bottom: 24px; }
 	.kk-gate ul { grid-template-columns: repeat(5, 1fr); }
 }
 
@@ -259,11 +261,11 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .kk-city { padding-inline: 28px; font: 500 2rem/1 var(--kk-display); color: var(--kk-navy); font-variation-settings: "opsz" 48, "SOFT" 0, "WONK" 0; }
 .kk-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--kk-grid); flex: none; }
 html.sp-no-motion .kk-marq { height: auto; padding-block: 20px; }
-html.sp-no-motion .kk-marq__run { flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 12px; }
+html.sp-no-motion .kk-marq__run { flex: 0 0 100%; flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 12px; }
 html.sp-no-motion .kk-marq__run[aria-hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) {
 	.kk-marq { height: auto; padding-block: 20px; }
-	.kk-marq__run { flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 12px; animation: none !important; }
+	.kk-marq__run { flex: 0 0 100%; flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 12px; animation: none !important; }
 	.kk-marq__run[aria-hidden] { display: none; }
 }
 .kk-chap { padding-top: clamp(56px, 7vw, 96px); }
@@ -311,17 +313,17 @@ html.sp-no-motion .kk-marq__run[aria-hidden] { display: none; }
 /* apply band */
 .kk-apply-wrap { padding: 0; }
 .wp-block-cover.kk-apply { min-height: 64vh; padding: 80px 0; align-items: center; justify-content: flex-start; }
-.kk-apply .wp-block-cover__inner-container { position: static; width: 100%; max-width: 1200px; margin-inline: auto; padding-inline: 20px; box-sizing: border-box; }
+.wp-block-cover.kk-apply > .wp-block-cover__inner-container { position: static; width: 100%; max-width: 1200px; margin-left: max(0px, calc((100% - 1200px) / 2)); margin-right: auto; padding-inline: 20px; box-sizing: border-box; }
 .kk-apply .kk-sheet--apply { max-width: 520px; box-shadow: none; }
 .kk-apply .kk-sheet--apply p { margin-bottom: 1em; }
-.kk-steps { font: 600 .9375rem/1.5 var(--kk-body); color: var(--kk-navy); letter-spacing: .04em; }
+.kk-steps { margin: 0 0 1em; font: 600 .9375rem/1.5 var(--kk-body); color: var(--kk-navy); letter-spacing: .04em; }
 .kk-btns { margin: 8px 0 0; }
 .kk-btn .wp-block-button__link { display: inline-flex; align-items: center; border-radius: 0; background: var(--kk-navy); color: #fff; padding: 0 28px; height: 48px; font: 600 .9375rem/1 var(--kk-body); text-decoration: none; transition: background-color var(--kk-slow); }
 .kk-btn--apply .wp-block-button__link { background: var(--kk-coral); height: 56px; padding: 0 36px; font-size: 1.1875rem; }
 .kk-btn--apply .wp-block-button__link:hover { background: var(--kk-coral-deep); }
 .kk-ring { display: none; }
 @media (min-width: 782px) {
-	.kk-apply .wp-block-cover__inner-container { padding-inline: 40px; }
+	.wp-block-cover.kk-apply > .wp-block-cover__inner-container { padding-inline: 40px; }
 	.kk-apply .kk-sheet--apply { margin-top: 22px; }
 	.kk-ring { display: block; position: absolute; right: -260px; top: 50%; margin-top: -260px; width: 520px; height: 520px; fill: none; stroke: #fff; stroke-width: 1; opacity: .75; pointer-events: none; }
 	.wp-block-cover.kk-apply { min-height: 70vh; }
