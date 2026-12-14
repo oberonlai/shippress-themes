@@ -45,6 +45,13 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/demo/hero-whiteboard.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/path-course.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/apply-hall.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/about-archive.webp: A bright office shelf of pale grey binders and boxed archives. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/gate-newcomer.webp: A newcomer is welcomed with a handshake at a meeting-room door. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/chapters-wall.webp: A pale world map on an office wall with small blank paper flags. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/events-congress.webp: A registration table with blank lanyards and badges in rows. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/dues-desk.webp: Blank membership cards, an envelope and a pen on a pale desk. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/apply-letter.webp: A person writes a letter by hand at a bright desk. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/events-congress.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 
