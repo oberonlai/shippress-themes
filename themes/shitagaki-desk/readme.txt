@@ -27,6 +27,13 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 Shitagaki Desk, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see the Fonts section and assets/fonts). Photographs are generated for this theme and share its license:
 
+* assets/images/about-window.webp: generated for this theme, GPL v2 or later.
+* assets/images/contact-stair.webp: generated for this theme, GPL v2 or later.
+* assets/images/fees-pencils.webp: generated for this theme, GPL v2 or later.
+* assets/images/interview-room.webp: generated for this theme, GPL v2 or later.
+* assets/images/news-notebook.webp: generated for this theme, GPL v2 or later.
+* assets/images/newsletter-mail.webp: generated for this theme, GPL v2 or later.
+* assets/images/process-envelope.webp: generated for this theme, GPL v2 or later.
 * assets/images/case-housing.webp: generated for this theme, GPL v2 or later.
 * assets/images/case-museum.webp: generated for this theme, GPL v2 or later.
 * assets/images/case-school.webp: generated for this theme, GPL v2 or later.

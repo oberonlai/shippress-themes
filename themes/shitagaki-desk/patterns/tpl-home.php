@@ -34,4 +34,26 @@
 <!-- /wp:query-no-results --></div>
 <!-- /wp:query --></div>
 <!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"tagName":"section","align":"full","className":"sd-sec sd-about","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sd-sec sd-about"><!-- wp:group {"className":"sd-in","layout":{"type":"default"}} -->
+<div class="wp-block-group sd-in"><!-- wp:group {"className":"sd-open sd-open--off","layout":{"type":"default"}} -->
+<div class="wp-block-group sd-open sd-open--off"><!-- wp:group {"className":"sd-open__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sd-open__l"><!-- wp:paragraph {"className":"sd-label"} -->
+<p class="sd-label"><?php echo esc_html( shitagaki_desk_t( 'lab_jr' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"sd-vt"} -->
+<h2 class="wp-block-heading sd-vt"><?php echo esc_html( shitagaki_desk_t( 'jr_ttl' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sd-open__r","layout":{"type":"default"}} -->
+<div class="wp-block-group sd-open__r"><!-- wp:heading {"level":3,"className":"sd-h3"} -->
+<h3 class="wp-block-heading sd-h3"><?php echo esc_html( shitagaki_desk_t( 'jr_s1_h' ) ); ?></h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"sd-body"} -->
+<p class="sd-body"><?php echo esc_html( shitagaki_desk_t( 'jr_s1_p' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:heading {"level":3,"className":"sd-h3"} -->
+<h3 class="wp-block-heading sd-h3"><?php echo esc_html( shitagaki_desk_t( 'jr_s2_h' ) ); ?></h3>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"sd-body"} -->
+<p class="sd-body"><?php echo esc_html( shitagaki_desk_t( 'jr_s2_p' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->

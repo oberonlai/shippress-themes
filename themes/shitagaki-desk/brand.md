@@ -37,3 +37,6 @@ Early access to review windows: one email a month when a window opens. A note, n
 
 ## Inner pages (en)
 About, Journal (four posts), Newsletter, Contact in stage 1; Reviews, Process, Fees, Marked drafts, Privacy, Terms and Thanks in the inner-pages step.
+
+## Inner pages
+About (the writer, how she reads, daily routine), Reviews (six rows on the deep band), A review week (four days plus file handling), Fees and terms (ledger, payment, cancellations, languages), Marked drafts (three case stories, no outcome claims), Journal (four notes, one full article), Contact (form slot with mailto fallback), Early access (standalone waitlist), Privacy, Terms and Thanks. All prices and dates match the home page: EUR 380 / 950 / 2,400 / 290 / 720 / 3,200 per year, excluding VAT; next window 11-15 January 2027, 3 of 5 places open.

@@ -42,7 +42,9 @@
 ) ); ?></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sd-foot__legal","layout":{"type":"default"}} -->
-<div class="wp-block-group sd-foot__legal"><!-- wp:paragraph {"className":"sd-foot__fine"} -->
+<div class="wp-block-group sd-foot__legal"><!-- wp:paragraph {"className":"sd-foot__links"} -->
+<p class="sd-foot__links"><a href="/reviews/"><?php echo esc_html( shitagaki_desk_t( 'fl_reviews' ) ); ?></a> · <a href="/process/"><?php echo esc_html( shitagaki_desk_t( 'fl_process' ) ); ?></a> · <a href="/fees/"><?php echo esc_html( shitagaki_desk_t( 'fl_fees' ) ); ?></a> · <a href="/drafts/"><?php echo esc_html( shitagaki_desk_t( 'fl_drafts' ) ); ?></a> · <a href="/journal/"><?php echo esc_html( shitagaki_desk_t( 'fl_journal' ) ); ?></a> · <a href="/newsletter/"><?php echo esc_html( shitagaki_desk_t( 'fl_news' ) ); ?></a> · <a href="/privacy/"><?php echo esc_html( shitagaki_desk_t( 'fl_privacy' ) ); ?></a> · <a href="/terms/"><?php echo esc_html( shitagaki_desk_t( 'fl_terms' ) ); ?></a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sd-foot__fine"} -->
 <p class="sd-foot__fine"><?php echo esc_html( shitagaki_desk_t( 'foot_legal' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
