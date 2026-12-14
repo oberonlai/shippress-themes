@@ -23,6 +23,25 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 * Nunito Sans (OFL 1.1): body text, labels and buttons.
 * Noto Serif TC and Noto Serif JP (OFL 1.1): Traditional Chinese and Japanese headings.
 
+== Copyright ==
+
+Shitagaki Desk, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see the Fonts section and assets/fonts). Photographs are generated for this theme and share its license:
+
+* assets/images/case-housing.webp: generated for this theme, GPL v2 or later.
+* assets/images/case-museum.webp: generated for this theme, GPL v2 or later.
+* assets/images/case-school.webp: generated for this theme, GPL v2 or later.
+* assets/images/demo/fees-pencils.jpg: generated for this theme, GPL v2 or later.
+* assets/images/demo/interview-room.jpg: generated for this theme, GPL v2 or later.
+* assets/images/demo/news-notebook.jpg: generated for this theme, GPL v2 or later.
+* assets/images/demo/strip-tracing.jpg: generated for this theme, GPL v2 or later.
+* assets/images/desk-writer.webp: generated for this theme, GPL v2 or later.
+* assets/images/jury-table.webp: generated for this theme, GPL v2 or later.
+* assets/images/review-tray.webp: generated for this theme, GPL v2 or later.
+* assets/images/strip-model.webp: generated for this theme, GPL v2 or later.
+* assets/images/strip-pinup.webp: generated for this theme, GPL v2 or later.
+* assets/images/strip-redline.webp: generated for this theme, GPL v2 or later.
+* assets/images/strip-tracing.webp: generated for this theme, GPL v2 or later.
+
 == Changelog ==
 
 = 1.0.0 =
