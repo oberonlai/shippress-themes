@@ -27,7 +27,7 @@ Tags: block-patterns, full-site-editing, editor-style, custom-colors, wide-block
 	--sd-display: var(--wp--preset--font-family--display);
 	--sd-body: var(--wp--preset--font-family--body);
 	--sd-w: min(1200px, calc(100% - 80px));
-	--sd-sec: clamp(96px, 11vw, 160px);
+	--sd-sec: clamp(72px, 9vw, 128px);
 	--sd-ease: cubic-bezier(.23, 1, .32, 1);
 	--sd-strip-h: clamp(220px, 40vh, 380px);
 	--sp-form-accent: var(--wp--preset--color--ink);
@@ -157,10 +157,10 @@ html.sp-no-motion .sd-name__l1, html.sp-no-motion .sd-name__l2 { animation: none
 /* ---- marked drafts: staggered tiles */
 .sd-tiles { display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); column-gap: 80px; row-gap: 80px; align-items: start; }
 .sd-tile { margin: 0; }
-.sd-tile--l { grid-column: 1; grid-row: 1; }
-.sd-tile--m { grid-column: 2; grid-row: 1; margin-top: 120px; }
-.sd-tile--s { grid-column: 1; grid-row: 2; margin-left: -40px; }
-.sd-tiles__note { grid-column: 2; grid-row: 2; align-self: end; }
+.sd-tile--l { grid-column: 1; grid-row: 2; }
+.sd-tile--m { grid-column: 2; grid-row: 2; margin-top: 120px; }
+.sd-tile--s { grid-column: 1; grid-row: 3; margin-left: -40px; }
+.sd-tiles__note { grid-column: 1 / -1; grid-row: 1; max-width: 520px; margin-bottom: -32px; }
 .sd-tile__ph { margin: 0 0 20px; }
 .sd-tile__ph img { display: block; width: 100%; object-fit: cover; border-radius: 0; }
 .sd-tile--l .sd-tile__ph img { aspect-ratio: 16 / 10; }
@@ -300,11 +300,11 @@ html.sp-no-motion .sd-name__l1, html.sp-no-motion .sd-name__l2 { animation: none
 	.sd-name { font-size: 2.75rem; }
 	.sd-name__l2 { margin-left: 48px; }
 	.sd-bar { flex-direction: column; }
-	.sd-bar__cells { flex-wrap: wrap; }
-	.sd-bar__c { flex: 1 1 50%; min-width: 0; padding: 12px 12px 12px 0; border-left: 0; border-bottom: 1px solid var(--sd-hair); }
-	.sd-bar__c:nth-child(2) { padding-left: 16px; border-left: 1px solid var(--sd-hair); }
-	.sd-bar__c:nth-child(3) { flex-basis: 100%; border-bottom: 0; }
-	.sd-bar__cta { border-left: 0; border-top: 1px solid var(--sd-hair); padding: 8px 0; min-height: 44px; }
+	.sd-bar__cells { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+	.sd-bar__c, .sd-bar__c:first-child { min-width: 0; padding: 12px 12px 12px 0; border: 0; border-bottom: 1px solid var(--sd-hair); }
+	.sd-bar__c:first-child { grid-column: 1 / -1; }
+	.sd-bar__c:nth-child(n+2) { border-bottom: 0; }
+	.sd-bar__cta { grid-column: 1 / -1; border-left: 0; border-top: 1px solid var(--sd-hair); padding: 8px 0; min-height: 44px; }
 	.sd-letter { grid-template-columns: minmax(0, 1fr); }
 	.sd-portrait { margin-top: 24px; max-width: 280px; }
 	.sd-row { grid-template-columns: minmax(0, 1fr); row-gap: 16px; padding: 28px 0; }
@@ -312,6 +312,7 @@ html.sp-no-motion .sd-name__l1, html.sp-no-motion .sd-name__l2 { animation: none
 	.sd-circle { grid-column: 1; }
 	.sd-tiles { grid-template-columns: minmax(0, 1fr); row-gap: 48px; }
 	.sd-tile--l, .sd-tile--m, .sd-tile--s, .sd-tiles__note { grid-column: 1; grid-row: auto; margin: 0; }
+	.sd-tiles__note { order: -1; margin-bottom: -16px; }
 	.sd-steps { grid-template-columns: minmax(0, 1fr); row-gap: 32px; }
 	.sd-ledger thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 	.sd-ledger, .sd-ledger tbody { display: block; }
