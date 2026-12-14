@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'about_lead' => 'Hanne Ostrow founded Shitagaki Desk in Rotterdam in 2016 to read competition and bid drafts the way a jury reads them. The desk is one writer, with a second reader and two language editors.',
 	'about_n1' => 'THE',
@@ -56,6 +56,7 @@ return array(
 	'ct_ttl' => 'Contact and visit',
 	'cta_pill' => 'Send a draft',
 	'cta_review' => 'Send a draft for review',
+	'date_fmt' => 'j F Y',
 	'dr_lead' => 'Three drafts that passed across the desk. Each note says what changed on the page. None of them is a claim about the jury’s decision.',
 	'dr_n1' => 'MARKED',
 	'dr_n2' => 'DRAFTS.',
@@ -244,6 +245,7 @@ return array(
 	'rv_s6_h' => 'Year retainer',
 	'rv_s6_p' => 'A retainer is four reviews in the year, booked into the monthly windows. The fee is €3,200 per year, excluding VAT. Each review is still a five-working-day place and still follows the week: send, cold read, redline and letter, call and clean copy. Five places exist in each window. A retainer holds a place in four of those windows. It does not add a fifth review and it does not change the page limits of the row you use. Write to hello@shitagaki-desk.example to ask which windows are still open.',
 	'rv_ttl' => 'What each review returns',
+	'search_results' => 'Search results for: %s',
 	'sr_lead' => 'What the desk has written that matches.',
 	'sr_n1' => 'SEARCH',
 	'sr_n2' => 'RESULTS.',
