@@ -18,7 +18,7 @@
 <p class="sa-head__r"><a href="/"><?php echo esc_html( shanai_academy_t( 'wm_r' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sa-head__bar","layout":{"type":"default"}} -->
-<div class="wp-block-group sa-head__bar"><!-- wp:navigation {"overlayMenu":"mobile","className":"sa-nav","layout":{"type":"flex","orientation":"horizontal"}} /--><!-- wp:paragraph {"className":"sa-tab"} -->
+<div class="wp-block-group sa-head__bar"><!-- wp:navigation {"overlayMenu":"mobile","hasIcon":false,"className":"sa-nav","layout":{"type":"flex","orientation":"horizontal"}} /--><!-- wp:paragraph {"className":"sa-tab"} -->
 <p class="sa-tab"><a href="/enrol/"><?php echo esc_html( shanai_academy_t( 'tab_enrol' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
