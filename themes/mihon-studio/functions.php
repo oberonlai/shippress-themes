@@ -54,3 +54,8 @@ function mihon_studio_pattern_categories() {
 	);
 }
 add_action( 'init', 'mihon_studio_pattern_categories' );
+
+// The second (duplicate) marquee run is decorative; the block markup can't carry aria-hidden without failing block validation.
+add_action( 'wp_footer', function () {
+	echo '<script>document.querySelectorAll(".sp-marquee>.wp-block-group:nth-child(n+2)").forEach(function(e){e.setAttribute("aria-hidden","true")})</script>' . "\n";
+}, 30 );

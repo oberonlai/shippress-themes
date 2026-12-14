@@ -50,7 +50,7 @@
 <p class="mh-tape__t"><?php echo esc_html( mihon_studio_t( 'tape_r2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group" aria-hidden="true"><!-- wp:paragraph {"className":"mh-tape__t"} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"mh-tape__t"} -->
 <p class="mh-tape__t"><?php echo esc_html( mihon_studio_t( 'tape_r2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
@@ -62,7 +62,7 @@
 <p class="mh-tape__t"><?php echo esc_html( mihon_studio_t( 'in_tape_studio_2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"layout":{"type":"default"}} -->
-<div class="wp-block-group" aria-hidden="true"><!-- wp:paragraph {"className":"mh-tape__t"} -->
+<div class="wp-block-group"><!-- wp:paragraph {"className":"mh-tape__t"} -->
 <p class="mh-tape__t"><?php echo esc_html( mihon_studio_t( 'in_tape_studio_2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
