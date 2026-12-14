@@ -48,6 +48,7 @@ return array(
 	'city_toronto' => 'Toronto',
 	'city_zurich' => 'Zurich',
 	'contact_email' => 'Email the society',
+	'contact_mail_subject' => 'Message to Kekka Society',
 	'cta_apply' => 'Apply to join',
 	'cta_apply2' => 'Apply to join',
 	'cta_apply3' => 'Apply to join',
