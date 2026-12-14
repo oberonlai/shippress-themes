@@ -21,8 +21,8 @@
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sa-in sa-pshot","layout":{"type":"default"}} -->
 <div class="wp-block-group sa-in sa-pshot"><!-- wp:group {"className":"sa-fig sa-fig--p","layout":{"type":"default"}} -->
-<div class="wp-block-group sa-fig sa-fig--p"><!-- wp:image {"aspectRatio":"5/2","scale":"cover","sizeSlug":"full","linkDestination":"none","className":"sa-frame"} -->
-<figure class="wp-block-image size-full sa-frame"><img src="<?php echo shanai_academy_img( 'tutors-desk.webp' ); ?>" alt="<?php echo shanai_academy_a( 'alt_p08' ); ?>" style="aspect-ratio:5/2;object-fit:cover;object-position:50% 35%"/></figure>
+<div class="wp-block-group sa-fig sa-fig--p"><!-- wp:image {"aspectRatio":"5/2","scale":"cover","sizeSlug":"full","linkDestination":"none","className":"sa-frame sa-frame--desk"} -->
+<figure class="wp-block-image size-full sa-frame sa-frame--desk"><img src="<?php echo shanai_academy_img( 'tutors-desk.webp' ); ?>" alt="<?php echo shanai_academy_a( 'alt_p08' ); ?>" style="aspect-ratio:5/2;object-fit:cover"/></figure>
 <!-- /wp:image --><!-- wp:group {"className":"sa-band8","layout":{"type":"default"}} -->
 <div class="wp-block-group sa-band8"></div>
 <!-- /wp:group --><!-- wp:group {"className":"sa-badge sa-badge--md","layout":{"type":"default"}} -->
