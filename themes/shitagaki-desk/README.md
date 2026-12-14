@@ -15,3 +15,23 @@ A landing theme for an independent proposal writer who reviews competition and b
 - Optional contact and newsletter form slots; the theme works without any form plugin.
 - Menu: anchor links on the home page plus About and Journal; the header pill goes to Contact.
 - Palette: white ground, near-black ink, one deep band, red-pencil accent used for marks only.
+
+<!-- screenshots:start -->
+## Screenshots
+
+<table>
+<tr>
+<td valign="top"><img src="https://shots.codotx.com/shitagaki-desk/home-desktop.webp" width="640" alt="Shitagaki Desk home page on desktop"></td>
+<td valign="top"><img src="https://shots.codotx.com/shitagaki-desk/home-mobile.webp" width="200" alt="Shitagaki Desk home page on mobile"></td>
+</tr>
+</table>
+
+- About: [desktop](https://shots.codotx.com/shitagaki-desk/about-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/about-mobile.webp)
+- News: [desktop](https://shots.codotx.com/shitagaki-desk/news-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/news-mobile.webp)
+- Article: [desktop](https://shots.codotx.com/shitagaki-desk/article-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/article-mobile.webp)
+- Category: [desktop](https://shots.codotx.com/shitagaki-desk/category-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/category-mobile.webp)
+- Tag: [desktop](https://shots.codotx.com/shitagaki-desk/tag-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/tag-mobile.webp)
+- Newsletter: [desktop](https://shots.codotx.com/shitagaki-desk/newsletter-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/newsletter-mobile.webp)
+- Contact: [desktop](https://shots.codotx.com/shitagaki-desk/contact-desktop.webp) · [mobile](https://shots.codotx.com/shitagaki-desk/contact-mobile.webp)
+- Other languages (home page): [zh-TW](https://shots.codotx.com/shitagaki-desk/zh-TW/home-desktop.webp) · [ja](https://shots.codotx.com/shitagaki-desk/ja/home-desktop.webp) · [fr](https://shots.codotx.com/shitagaki-desk/fr/home-desktop.webp) · [de](https://shots.codotx.com/shitagaki-desk/de/home-desktop.webp)
+<!-- screenshots:end -->
