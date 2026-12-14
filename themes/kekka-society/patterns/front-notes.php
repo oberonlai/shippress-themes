@@ -33,14 +33,16 @@
 <p class="kk-tab"><?php echo esc_html( kekka_society_t( 'tab_letter' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph -->
 <p><?php echo esc_html( kekka_society_t( 'letter_p' ) ); ?></p>
-<!-- /wp:paragraph --><div class="kk-form"><?php echo shippress_form_slot( array(
+<!-- /wp:paragraph --><!-- wp:html -->
+<div class="kk-form"><?php echo shippress_form_slot( array(
 	'kind'    => 'newsletter',
 	'email'   => 'hello@kekka-society.example',
 	'label'   => kekka_society_t( 'forms_email' ),
 	'submit'  => kekka_society_t( 'forms_subscribe' ),
 	'notice'  => kekka_society_t( 'forms_mail_notice' ),
 	'subject' => kekka_society_t( 'forms_mail_subject' ),
-) ); ?></div></div>
+) ); ?></div>
+<!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
