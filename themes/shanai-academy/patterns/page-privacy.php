@@ -5,7 +5,7 @@
  * Categories: shanai-academy
  * Inserter: no
  * Viewport Width: 1440
- * Description: Ruled split head with a lead line (inner page, built out in stage 2).
+ * Description: Single-cell ruled head and plain legal text; no motion.
  */
 ?>
 <!-- wp:group {"className":"sa-phead sa-phead--one","tagName":"section","align":"full","layout":{"type":"default"}} -->
@@ -19,4 +19,70 @@
 <div class="wp-block-group sa-in sa-phead__lead"><!-- wp:paragraph {"className":"sa-lead sa-lead--dark"} -->
 <p class="sa-lead sa-lead--dark"><?php echo esc_html( shanai_academy_t( 'lead_privacy' ) ); ?></p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sa-sec sa-lf","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sa-sec sa-lf"><!-- wp:group {"className":"sa-in sa-lf__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-in sa-lf__in"><!-- wp:group {"className":"sa-lf__h","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__h"><!-- wp:heading {"level":2,"className":"sa-h2s sa-lf__t"} -->
+<h2 class="wp-block-heading sa-h2s sa-lf__t"><?php echo esc_html( shanai_academy_t( 'privacy_s0_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sa-lf__b","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__b"><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s0_p1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s0_p2' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s0_p3' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"sa-sec sa-lf sa-sec--paper","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sa-sec sa-lf sa-sec--paper"><!-- wp:group {"className":"sa-in sa-lf__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-in sa-lf__in"><!-- wp:group {"className":"sa-lf__h","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__h"><!-- wp:heading {"level":2,"className":"sa-h2s sa-lf__t"} -->
+<h2 class="wp-block-heading sa-h2s sa-lf__t"><?php echo esc_html( shanai_academy_t( 'privacy_s1_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sa-lf__b","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__b"><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s1_p1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s1_p2' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s1_p3' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"sa-sec sa-lf","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sa-sec sa-lf"><!-- wp:group {"className":"sa-in sa-lf__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-in sa-lf__in"><!-- wp:group {"className":"sa-lf__h","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__h"><!-- wp:heading {"level":2,"className":"sa-h2s sa-lf__t"} -->
+<h2 class="wp-block-heading sa-h2s sa-lf__t"><?php echo esc_html( shanai_academy_t( 'privacy_s2_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sa-lf__b","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__b"><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s2_p1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s2_p2' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s2_p3' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s2_p4' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"sa-sec sa-lf sa-sec--paper","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sa-sec sa-lf sa-sec--paper"><!-- wp:group {"className":"sa-in sa-lf__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-in sa-lf__in"><!-- wp:group {"className":"sa-lf__h","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__h"><!-- wp:heading {"level":2,"className":"sa-h2s sa-lf__t"} -->
+<h2 class="wp-block-heading sa-h2s sa-lf__t"><?php echo esc_html( shanai_academy_t( 'privacy_s3_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sa-lf__b","layout":{"type":"default"}} -->
+<div class="wp-block-group sa-lf__b"><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s3_p1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s3_p2' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph -->
+<p><?php echo esc_html( shanai_academy_t( 'privacy_s3_p3' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
 <!-- /wp:group -->
