@@ -42,7 +42,9 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/img-12.webp: One printed slide on a table with a red-pen cross and a magenta sticky tab. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-13.webp: Dim rehearsal room, founder by a projected slide, two people seated in silhouette. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/img-14.webp: Two people in side view moving printed slides on a wall, faces turned away. Photograph generated for this theme, released under GPL v2 or later.
-* assets/images/demo/*.webp: photographs generated for this theme, released under GPL v2 or later.
+* assets/images/demo/slide-nine.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/one-chart.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/run-throughs.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 

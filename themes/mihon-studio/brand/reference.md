@@ -16,7 +16,7 @@ Charcoal `#17171B` 55% / white `#FFFFFF` 25% / magenta `#E11D6A` 15% / tint `#FF
 ref/chroma-first.png, ref/scroll-chroma-900.png, -1800.png, -2700.png, -3600.png, ref/kicets-first.png.
 
 ## Product mapping (filled at design stage)
-| Reference element | Source | 成品對應 (final mapping, see design-spec.md) |
+| Reference element | Source | Our counterpart (final mapping, see design-spec.md) |
 |---|---|---|
 | Electric-blue grain field | chromatica first screen | Charcoal #17171B field + SVG film grain .09 on every page |
 | Arch halftone portrait | chromatica first screen | Centre tile of the hero deck grid, arch-topped, magenta duotone + 5px dot screen (img-04), sp-parallax 8%; also Studio and Commission grid heads |
