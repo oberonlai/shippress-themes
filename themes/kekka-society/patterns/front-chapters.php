@@ -1,0 +1,33 @@
+<?php
+/**
+ * Title: Home: chapter marquee and next meetings
+ * Slug: kekka-society/front-chapters
+ * Categories: kekka-society
+ * Inserter: no
+ * Viewport Width: 1440
+ * Description: White ground: a linear marquee of the eleven chapter cities, then a tabbed sheet of three dashed meeting rows with a NEW chip beside a photograph.
+ */
+?>
+<!-- wp:group {"tagName":"section","anchor":"chapters","align":"full","className":"kk-sec kk-sec--chap","layout":{"type":"default"}} -->
+<section id="chapters" class="wp-block-group alignfull kk-sec kk-sec--chap"><!-- wp:html -->
+<div class="wp-block-group kk-marq sp-marquee"><div class="kk-marq__run"><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_ghent' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_amsterdam' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_berlin' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_lyon' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_zurich' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_london' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_dublin' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_toronto' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_singapore' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_taipei' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span><span class="kk-city"><?php echo esc_html( kekka_society_t( 'city_tokyo' ) ); ?></span><span class="kk-dot" aria-hidden="true"></span></div><div class="kk-marq__run" aria-hidden="true"><span class="kk-city">Ghent</span><span class="kk-dot"></span><span class="kk-city">Amsterdam</span><span class="kk-dot"></span><span class="kk-city">Berlin</span><span class="kk-dot"></span><span class="kk-city">Lyon</span><span class="kk-dot"></span><span class="kk-city">Zurich</span><span class="kk-dot"></span><span class="kk-city">London</span><span class="kk-dot"></span><span class="kk-city">Dublin</span><span class="kk-dot"></span><span class="kk-city">Toronto</span><span class="kk-dot"></span><span class="kk-city">Singapore</span><span class="kk-dot"></span><span class="kk-city">Taipei</span><span class="kk-dot"></span><span class="kk-city">Tokyo</span><span class="kk-dot"></span></div></div>
+<!-- /wp:html --><!-- wp:group {"className":"kk-in kk-chap","layout":{"type":"default"}} -->
+<div class="wp-block-group kk-in kk-chap"><!-- wp:group {"className":"kk-chap__head","layout":{"type":"default"}} -->
+<div class="wp-block-group kk-chap__head"><!-- wp:heading {"level":2,"className":"kk-h2"} -->
+<h2 class="wp-block-heading kk-h2"><?php echo esc_html( kekka_society_t( 'chap_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"kk-lead"} -->
+<p class="kk-lead"><?php echo esc_html( kekka_society_t( 'chap_p' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:group {"className":"kk-chap__grid","layout":{"type":"default"}} -->
+<div class="wp-block-group kk-chap__grid"><!-- wp:group {"className":"kk-sheet kk-sheet--plain sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group kk-sheet kk-sheet--plain sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"kk-tab"} -->
+<p class="kk-tab"><?php echo esc_html( kekka_society_t( 'tab_meetings' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:html -->
+<ul class="kk-meets"><li class="kk-meet"><span class="kk-new"><?php echo esc_html( kekka_society_t( 'chip_new' ) ); ?></span><h3 class="kk-meet__t"><?php echo esc_html( kekka_society_t( 'm1_t' ) ); ?></h3><dl class="kk-meet__dl"><div><dt><?php echo esc_html( kekka_society_t( 'lbl_date' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm1_d' ) ); ?></dd></div><div><dt><?php echo esc_html( kekka_society_t( 'lbl_format' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm1_f' ) ); ?></dd></div><div><dt><?php echo esc_html( kekka_society_t( 'lbl_venue' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm1_v' ) ); ?></dd></div></dl><a class="kk-pill" href="/events/"><svg class="kk-tri" viewBox="0 0 6 10" aria-hidden="true" focusable="false"><path d="M0 0 L6 5 L0 10 Z"/></svg><span><?php echo esc_html( kekka_society_t( 'pill_details' ) ); ?></span></a></li><li class="kk-meet"><h3 class="kk-meet__t"><?php echo esc_html( kekka_society_t( 'm2_t' ) ); ?></h3><dl class="kk-meet__dl"><div><dt><?php echo esc_html( kekka_society_t( 'lbl_date' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm2_d' ) ); ?></dd></div><div><dt><?php echo esc_html( kekka_society_t( 'lbl_format' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm2_f' ) ); ?></dd></div><div><dt><?php echo esc_html( kekka_society_t( 'lbl_venue' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm2_v' ) ); ?></dd></div></dl><a class="kk-pill" href="/events/"><svg class="kk-tri" viewBox="0 0 6 10" aria-hidden="true" focusable="false"><path d="M0 0 L6 5 L0 10 Z"/></svg><span><?php echo esc_html( kekka_society_t( 'pill_details' ) ); ?></span></a></li><li class="kk-meet"><h3 class="kk-meet__t"><?php echo esc_html( kekka_society_t( 'm3_t' ) ); ?></h3><dl class="kk-meet__dl"><div><dt><?php echo esc_html( kekka_society_t( 'lbl_date' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm3_d' ) ); ?></dd></div><div><dt><?php echo esc_html( kekka_society_t( 'lbl_format' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm3_f' ) ); ?></dd></div><div><dt><?php echo esc_html( kekka_society_t( 'lbl_venue' ) ); ?></dt><dd><?php echo esc_html( kekka_society_t( 'm3_v' ) ); ?></dd></div></dl><a class="kk-pill" href="/events/"><svg class="kk-tri" viewBox="0 0 6 10" aria-hidden="true" focusable="false"><path d="M0 0 L6 5 L0 10 Z"/></svg><span><?php echo esc_html( kekka_society_t( 'pill_details' ) ); ?></span></a></li></ul>
+<!-- /wp:html --></div>
+<!-- /wp:group --><!-- wp:html -->
+<figure class="kk-fig kk-fig--45 kk-fig--cut"><img src="<?php echo kekka_society_img( 'event-chapter.webp' ); ?>" alt="<?php echo kekka_society_a( 'alt_chap' ); ?>" width="832" height="1040" loading="lazy"/></figure>
+<!-- /wp:html --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
