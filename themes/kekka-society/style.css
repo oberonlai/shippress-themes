@@ -151,7 +151,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .kk-find { font: 600 .9375rem/1.4 var(--kk-body); color: var(--kk-sky-deep); text-decoration: none; }
 .kk-find:hover { text-decoration: underline; }
 .kk-gate { position: relative; z-index: 3; margin: 32px 0 0; padding: 0; }
-.kk-gate ul { list-style: none; margin: 0; padding: 0 20px 8px; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; }
+.kk-gate ul { list-style: none; margin: 0; padding: 0 20px 8px; display: flex; gap: 12px; overflow-x: auto; scroll-snap-type: x mandatory; scroll-padding-inline: 20px; box-sizing: border-box; }
 .kk-gate li { flex: 0 0 200px; scroll-snap-align: start; margin: 0; }
 .kk-card { position: relative; display: grid; grid-template-columns: 1fr 24px; grid-template-rows: 46px 1fr auto; height: 184px; padding: 18px 18px 16px; background: #fff; border: 1px solid var(--kk-grid); box-sizing: border-box; text-decoration: none; clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 60px, 100% 100%, 0 100%); transition: transform var(--kk-slow), border-color var(--kk-slow); }
 .kk-card::after { content: ""; position: absolute; top: 0; right: 0; width: 22px; height: 60px; background: linear-gradient(to top right, transparent calc(50% - .5px), var(--kk-grid) calc(50% - .5px), var(--kk-grid) calc(50% + .5px), transparent calc(50% + .5px)); transition: background var(--kk-slow); }
@@ -170,7 +170,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 	.kk-card { height: 208px; }
 }
 @media (min-width: 1024px) {
-	.kk-stage { height: clamp(520px, 70vh, 560px); --name: clamp(3rem, 5.6vw, 4.5rem); --aw: clamp(220px, 21vw, 300px); --bw: clamp(320px, 28vw, 400px); --seal: clamp(200px, 17vw, 260px); }
+	.kk-stage { height: 584px; --name: clamp(3rem, 5.6vw, 4.5rem); --aw: clamp(220px, 21vw, 300px); --bw: clamp(320px, 28vw, 400px); --seal: clamp(200px, 17vw, 260px); }
 	.kk-stage .kk-panes { position: absolute; inset: 0; height: auto; }
 	.kk-ident { position: absolute; inset: 0; display: block; padding: 0; pointer-events: none; }
 	.kk-ident a { pointer-events: auto; }
@@ -179,8 +179,8 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 	.kk-name { position: static; }
 	.kk-split-a, .kk-split-b { position: absolute; background: #fff; box-sizing: border-box; }
 	.kk-split-a { top: 204px; width: var(--aw); left: calc(51.6% - 36px - var(--aw)); padding: 20px 32px 24px; text-align: right; }
-	.kk-split-b { top: 280px; margin: 0; width: var(--bw); left: calc(50.4% + 28px); padding: 20px 32px 6px; }
-	.kk-promise { position: absolute; top: calc(306px + var(--name)); width: var(--bw); left: calc(50.4% + 28px); margin: 0; padding: 0 32px 16px; background: #fff; box-sizing: border-box; }
+	.kk-split-b { top: 264px; margin: 0; width: var(--bw); left: calc(50.4% + 28px); padding: 20px 32px 6px; }
+	.kk-promise { position: absolute; top: calc(290px + var(--name)); width: var(--bw); left: calc(50.4% + 28px); margin: 0; padding: 0 32px 12px; background: #fff; box-sizing: border-box; }
 	.kk-promise p { margin-bottom: 4px; }
 	.kk-gate { margin-top: -64px; }
 	.kk-hero { padding-bottom: 24px; }
@@ -192,7 +192,7 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 	background-image: linear-gradient(rgba(255, 255, 255, .5) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .5) 1px, transparent 1px), linear-gradient(rgba(255, 255, 255, .32) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, .32) 1px, transparent 1px);
 	background-size: 120px 120px, 120px 120px, 24px 24px, 24px 24px; }
 .kk-ground > .wp-block-group.kk-in { position: relative; z-index: 1; }
-.kk-wm { position: absolute; right: -40px; top: 40px; width: 46%; opacity: .22; fill: none; stroke: #fff; stroke-width: 1.5; pointer-events: none; }
+.kk-wm { position: absolute; right: -40px; top: 40px; width: 46%; opacity: .34; fill: none; stroke: #fff; stroke-width: 1.5; pointer-events: none; }
 .kk-sheet, .kk-path { position: relative; background: #fff; border: 1px solid var(--kk-grid); box-shadow: 12px 12px 0 0 rgba(255, 255, 255, .55); box-sizing: border-box; padding: 24px; }
 .kk-sheet { margin-top: 22px; }
 .kk-sheet--plain { box-shadow: none; }
@@ -260,12 +260,12 @@ a { text-underline-offset: 3px; text-decoration-thickness: 1px; }
 .kk-marq .kk-marq__run { animation-duration: 48s; }
 .kk-city { padding-inline: 28px; font: 500 2rem/1 var(--kk-display); color: var(--kk-navy); font-variation-settings: "opsz" 48, "SOFT" 0, "WONK" 0; }
 .kk-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--kk-grid); flex: none; }
-html.sp-no-motion .kk-marq { height: auto; padding-block: 20px; }
-html.sp-no-motion .kk-marq__run { flex: 0 0 100%; flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 12px; }
+html.sp-no-motion .kk-marq { height: 88px; overflow-x: auto; scrollbar-width: none; }
+html.sp-no-motion .kk-marq__run { flex: 0 0 auto; min-width: 100%; flex-wrap: nowrap; justify-content: flex-start; white-space: nowrap; }
 html.sp-no-motion .kk-marq__run[aria-hidden] { display: none; }
 @media (prefers-reduced-motion: reduce) {
-	.kk-marq { height: auto; padding-block: 20px; }
-	.kk-marq__run { flex: 0 0 100%; flex-wrap: wrap; justify-content: center; white-space: normal; row-gap: 12px; animation: none !important; }
+	.kk-marq { height: 88px; overflow-x: auto; scrollbar-width: none; }
+	.kk-marq__run { flex: 0 0 auto; min-width: 100%; flex-wrap: nowrap; justify-content: flex-start; white-space: nowrap; animation: none !important; }
 	.kk-marq__run[aria-hidden] { display: none; }
 }
 .kk-chap { padding-top: clamp(56px, 7vw, 96px); }
@@ -313,7 +313,7 @@ html.sp-no-motion .kk-marq__run[aria-hidden] { display: none; }
 /* apply band */
 .kk-apply-wrap { padding: 0; }
 .wp-block-cover.kk-apply { min-height: 64vh; padding: 80px 0; align-items: center; justify-content: flex-start; }
-.wp-block-cover.kk-apply > .wp-block-cover__inner-container { position: static; width: 100%; max-width: 1200px; margin-left: max(0px, calc((100% - 1200px) / 2)); margin-right: auto; padding-inline: 20px; box-sizing: border-box; }
+.wp-block-cover.kk-apply.has-custom-content-position.has-custom-content-position > .wp-block-cover__inner-container { position: static; width: 100%; max-width: 1200px; margin-left: max(0px, calc((100% - 1200px) / 2)); margin-right: auto; padding-inline: 20px; box-sizing: border-box; }
 .kk-apply .kk-sheet--apply { max-width: 520px; box-shadow: none; }
 .kk-apply .kk-sheet--apply p { margin-bottom: 1em; }
 .kk-steps { margin: 0 0 1em; font: 600 .9375rem/1.5 var(--kk-body); color: var(--kk-navy); letter-spacing: .04em; }
@@ -323,9 +323,9 @@ html.sp-no-motion .kk-marq__run[aria-hidden] { display: none; }
 .kk-btn--apply .wp-block-button__link:hover { background: var(--kk-coral-deep); }
 .kk-ring { display: none; }
 @media (min-width: 782px) {
-	.wp-block-cover.kk-apply > .wp-block-cover__inner-container { padding-inline: 40px; }
+	.wp-block-cover.kk-apply.has-custom-content-position.has-custom-content-position > .wp-block-cover__inner-container { padding-inline: 40px; }
 	.kk-apply .kk-sheet--apply { margin-top: 22px; }
-	.kk-ring { display: block; position: absolute; right: -260px; top: 50%; margin-top: -260px; width: 520px; height: 520px; fill: none; stroke: #fff; stroke-width: 1; opacity: .75; pointer-events: none; }
+	.kk-ring { display: block; position: absolute; right: -260px; top: 50%; margin-top: -260px; width: 520px; height: 520px; fill: none; stroke: #fff; stroke-width: 1.5; opacity: .9; pointer-events: none; }
 	.wp-block-cover.kk-apply { min-height: 70vh; }
 }
 
