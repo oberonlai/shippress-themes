@@ -39,6 +39,9 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/story-freight.webp: Logistics dispatch office where a manager reads a printed sheet beside screens. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/story-hospital.webp: Hospital staff room where a comms officer talks with two nurses in scrubs. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/story-energy.webp: Speechwriter at a window desk with drafts spread and industry outside. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/about-room.webp: Empty-feeling Dublin workroom by tall windows with tables and a wall of pinned drafts. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/course-head.webp: Overhead view of six people writing on printed memos in a row on a white table. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/fees-pages.webp: Top-down printed memos with pen marks, mugs and plants on a white desk. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/p1.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/p2.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/p3.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
