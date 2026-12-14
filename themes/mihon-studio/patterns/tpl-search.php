@@ -1,0 +1,43 @@
+<?php
+/**
+ * Title: Template: search
+ * Slug: mihon-studio/tpl-search
+ * Categories: mihon-studio
+ * Inserter: no
+ * Viewport Width: 1440
+ * Description: Search results with the page head.
+ */
+?>
+<!-- wp:group {"tagName":"section","align":"full","className":"mh-sec mh-sec--head","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull mh-sec mh-sec--head"><!-- wp:group {"className":"mh-in","layout":{"type":"default"}} -->
+<div class="wp-block-group mh-in"><!-- wp:html -->
+<div class="mh-strip"><figure><img src="<?php echo mihon_studio_img( 'img-05.webp' ); ?>" alt="<?php echo mihon_studio_a( 'alt_img05' ); ?>" width="1400" height="1050" loading="eager"/></figure></div>
+<!-- /wp:html --><!-- wp:group {"className":"mh-pagehead","layout":{"type":"default"}} -->
+<div class="wp-block-group mh-pagehead"><!-- wp:heading {"level":1,"className":"mh-h1 mh-h1--inner","fontSize":"xx-large"} -->
+<h1 class="wp-block-heading mh-h1 mh-h1--inner has-xx-large-font-size"><?php echo esc_html( mihon_studio_t( 'tpl_search_h' ) ); ?></h1>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"mh-lede","fontSize":"lead"} -->
+<p class="mh-lede has-lead-font-size"><?php echo esc_html( mihon_studio_t( 'tpl_search_lede' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"tagName":"section","align":"full","className":"mh-sec mh-listing","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull mh-sec mh-listing"><!-- wp:group {"className":"mh-in","layout":{"type":"default"}} -->
+<div class="wp-block-group mh-in"><!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"className":"mh-qrows"} -->
+<div class="wp-block-query mh-qrows"><!-- wp:post-template -->
+<!-- wp:group {"className":"mh-note-row","layout":{"type":"default"}} -->
+<div class="wp-block-group mh-note-row"><!-- wp:post-date {"format":"Y-m-d","className":"mh-note-row__d"} /--><!-- wp:post-terms {"term":"category","className":"mh-note-row__c"} /--><!-- wp:post-title {"isLink":true,"level":3,"className":"mh-note-row__t"} /--></div>
+<!-- /wp:group -->
+<!-- /wp:post-template -->
+<!-- wp:query-pagination -->
+<!-- wp:query-pagination-previous /-->
+<!-- wp:query-pagination-numbers /-->
+<!-- wp:query-pagination-next /-->
+<!-- /wp:query-pagination -->
+<!-- wp:query-no-results -->
+<!-- wp:paragraph {"className":"mh-prose"} -->
+<p class="mh-prose"><?php echo esc_html( mihon_studio_t( 'tpl_none' ) ); ?></p>
+<!-- /wp:paragraph -->
+<!-- /wp:query-no-results --></div>
+<!-- /wp:query --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
