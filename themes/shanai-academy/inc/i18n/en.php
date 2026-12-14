@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns and templates (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'ab_badge_n' => '2017',
 	'ab_badge_t' => 'FOUNDED|IN DUBLIN',
@@ -128,6 +128,7 @@ return array(
 	'ct_v4' => 'Within one working day',
 	'ct_v5' => 'None listed; email is the way in',
 	'cta_enrol' => 'Enrol in cohort 42',
+	'date_fmt' => 'j F Y',
 	'en_b1_l' => 'WHAT TO INCLUDE',
 	'en_b1_p' => 'Include your name, your team, your role, and one memo you sent recently. If a company is paying, include the company name and the team size.',
 	'en_b2_l' => 'WHAT HAPPENS NEXT',
@@ -399,6 +400,7 @@ return array(
 	'privacy_s3_p1' => 'If you take a seat, we issue an invoice. It may be a company invoice. It shows the format and the price you booked, excluding VAT, and it is payable within 30 days.',
 	'privacy_s3_p2' => 'The seat is held for 14 days after the invoice. Those records exist so both sides know what was booked: an open cohort seat at €1,450, a team of four at €5,200, a private team cohort at €14,800, a town-hall clinic at €3,900, a memo review at €180, or an alumni evening refresher at €120. For a question about what we hold, email hello@shanai-academy.example.',
 	'privacy_s3_p3' => 'Jonah Feld answers admissions questions within 1 working day during Monday to Friday, 09:00 to 17:30 Dublin time. Ask him about a draft, the newsletter, or an invoice and he will direct it to the right person at the academy.',
+	'search_results' => 'Search results for: %s',
 	'st1_badge' => '01',
 	'st1_f' => 'Memo: 1,400 → 420 words, written in one hour',
 	'st1_h' => 'A weekly memo cut from 1,400 words to 420',
