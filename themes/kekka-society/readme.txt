@@ -44,6 +44,7 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/demo/path-clinic.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/hero-whiteboard.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/path-course.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/apply-hall.webp: photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 
