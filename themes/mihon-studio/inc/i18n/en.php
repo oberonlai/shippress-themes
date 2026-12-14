@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_img01' => 'Hand pinning one more printed slide on a wall of pages with magenta tabs',
 	'alt_img02' => 'Open laptop beside printed slides covered in red-pen marks on a desk',
@@ -64,6 +64,7 @@ return array(
 	'crumb_studio' => 'Mihon Studio / Studio',
 	'crumb_work' => 'Mihon Studio / Work',
 	'cta_commission' => 'Commission a deck',
+	'date_fmt' => 'j F Y',
 	'fee1_d' => '90 minutes and a marked-up PDF',
 	'fee1_p' => '$1,200',
 	'fee1_t' => 'Deck audit',
@@ -291,6 +292,8 @@ return array(
 	'in_work_r7_c' => 'Corriemoor Foods',
 	'in_work_r7_s' => 'Food',
 	'in_work_r7_y' => '2020',
+	'k59cf018b' => 'commission@mihon-studio.example',
+	'kca49fa7a' => 'studio@mihon-studio.example',
 	'letter_p' => 'Every other Tuesday: one slide from a real round, what was wrong with it, and the rewrite.',
 	'letter_tag' => 'The Redline',
 	'logo_1' => 'Kestrel Grid',
@@ -402,6 +405,7 @@ return array(
 	'rounds_label' => '[ Case wall ]',
 	'rounds_more' => 'See every round on the case wall',
 	'rounds_sectors' => 'Climate (1) · Health (1) · Fintech (1) · Devtools (1)',
+	'search_results' => 'Search results for: %s',
 	'step1_d' => 'We mark up the deck you have. You get a slide order and a fixed quote.',
 	'step1_dur' => '90 minutes',
 	'step1_n' => '01',
