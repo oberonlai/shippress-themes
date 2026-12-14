@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'alt_apply' => 'A bright congress hall seen from behind, with rows of pale chairs.',
 	'alt_chap' => 'Rows of chairs, a pale flip chart and blank badges on a side table.',
@@ -52,6 +52,7 @@ return array(
 	'cta_apply' => 'Apply to join',
 	'cta_apply2' => 'Apply to join',
 	'cta_apply3' => 'Apply to join',
+	'date_fmt' => 'j F Y',
 	'due1_p' => '€120 / year',
 	'due1_t' => 'Newcomer membership',
 	'due1_x' => 'Annual dues for newcomers under 2 years in the role. VAT included.',
@@ -97,6 +98,17 @@ return array(
 	'hero_find' => 'Find your path',
 	'hero_p' => 'Peers who run the same numbers, comparing forecasts openly under one charter.',
 	'hero_tab' => 'Revenue operations · since 2019',
+	'k2b29c573' => 'Zurich',
+	'k3eb8670d' => 'Amsterdam',
+	'k458e4cbc' => 'Singapore',
+	'k50fefb5e' => 'Dublin',
+	'k59ead8d1' => 'London',
+	'k62413a57' => 'Tokyo',
+	'k7a4e1add' => 'Taipei',
+	'k948ce72b' => 'Toronto',
+	'kdebecab9' => 'Lyon',
+	'kee1611b6' => 'Berlin',
+	'kf641cddf' => 'Ghent',
 	'lang_en' => 'EN',
 	'lbl_date' => 'Date:',
 	'lbl_format' => 'Format:',
@@ -166,6 +178,7 @@ return array(
 	'seal_label' => 'Kekka Society charter seal, chartered 2019',
 	'seal_no' => 'Charter No. 1',
 	'seal_ring' => 'KEKKA SOCIETY · CHARTERED 2019 · REVENUE OPERATIONS · ',
+	'search_results' => 'Search results for: %s',
 	'tab_apply' => 'Apply',
 	'tab_charter' => 'Our charter',
 	'tab_dues' => 'Membership & dues',
