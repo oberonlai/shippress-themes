@@ -21,7 +21,7 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 * Inter Tight (OFL 1.1): headings, the wordmark, chips and prices, variable, Latin subset.
 * Figtree (OFL 1.1): body text, labels, navigation, tapes and buttons, variable roman and italic, Latin subset.
-* Noto Sans TC (OFL 1.1): Traditional Chinese headings and text, CJK subset, 400 and 700.
+* Noto Sans TC (OFL 1.1): Traditional Chinese headings, CJK subset, 400 and 700. Body text uses the system Traditional Chinese faces.
 * Noto Sans JP (OFL 1.1): Japanese headings and text, CJK subset, 400 and 700.
 
 == Images ==

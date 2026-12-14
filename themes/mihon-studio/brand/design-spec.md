@@ -215,11 +215,11 @@ theme-meta `pages`: home, about (→ studio), news (→ journal), article (→ p
 ## 7. Type (font_direction: sans)
 
 - **Latin display:** **Inter Tight** (800, 700, 600) — the grotesque for the wordmark, section words, word wall, tapes-free headings (kicets wordmark, chromatica wall weight). **Latin body / UI / labels / tapes:** **Figtree** (variable 300–900, roman + italic). Both self-hosted woff2 in `assets/fonts/`, declared in theme.json `settings.typography.fontFamilies` with `fontFace` (editor iframe and front end load the same files), OFL, listed in theme-meta `fonts[].files` + `licenseFile`, named in readme.txt. No serif anywhere; no third family (the revision note is Figtree 700 italic).
-- **CJK (gothic sans, not mincho serif):** **Noto Sans TC** (zh-TW subset) and **Noto Sans JP** (ja subset), weights 400 and 900, subset woff2 declared in theme.json fontFace for headings, wall and body (Hokuto/Hada workaround; the zh subset script is broken). No Japanese font in the zh stack and vice versa. style.css uses `:lang(` rules → copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it so the editor gets the same lang class.
+- **CJK (gothic sans, not mincho serif):** **Noto Sans TC** (zh-TW subset) and **Noto Sans JP** (ja subset), weights 400 and 700, subset woff2 declared in theme.json fontFace. zh-TW headings and the word wall use Noto Sans TC; zh-TW body uses system Traditional Chinese faces (PingFang TC, Microsoft JhengHei), not the bundled display face. Japanese headings and body use Noto Sans JP. No Japanese font in the zh stack and vice versa. style.css uses `:lang(` rules → copy `shared/inc/editor-lang.php` to `inc/editor-lang.php` and `require_once` it so the editor gets the same lang class.
 - **Stacks:**
   - display en/fr/de: `"Inter Tight", "Inter", "Helvetica Neue", Arial, sans-serif`
   - body en/fr/de: `"Figtree", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif`
-  - `:root:lang(zh-TW)` display: `"Inter Tight", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif`; body: `"Figtree", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif`
+  - `:root:lang(zh)` display: `"Inter Tight", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", sans-serif`; body: `"Figtree", "PingFang TC", "Microsoft JhengHei", sans-serif`
   - `:root:lang(ja)` display: `"Inter Tight", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif`; body: `"Figtree", "Noto Sans JP", "Hiragino Sans", "Yu Gothic", sans-serif`
 - **Scale** (16px root; source token in brackets):
   | Use | Size / weight / line-height / tracking |
