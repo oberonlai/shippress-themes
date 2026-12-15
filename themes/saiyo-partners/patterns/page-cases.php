@@ -5,17 +5,25 @@
  * Categories: saiyo-partners
  * Inserter: no
  * Viewport Width: 1440
- * Description: Standard page cases.
+ * Description: Cases page: intro, case wall, one account per case.
  */
 ?>
 <!-- wp:group {"className":"sy-phead","tagName":"section","align":"full","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull sy-phead"><!-- wp:group {"className":"sy-in","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-in"><!-- wp:paragraph {"className":"sy-label"} -->
-<p class="sy-label"><?php echo esc_html( saiyo_partners_t( 'pg_cases_k' ) ); ?></p>
+<p class="sy-label"><?php echo esc_html( saiyo_partners_t( 'c_cases_k' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"sy-h1 sy-h1--page"} -->
-<h1 class="wp-block-heading sy-h1 sy-h1--page"><?php echo esc_html( saiyo_partners_t( 'pg_cases_h' ) ); ?></h1>
+<h1 class="wp-block-heading sy-h1 sy-h1--page"><?php echo esc_html( saiyo_partners_t( 'c_cases_t' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"sy-lead"} -->
-<p class="sy-lead"><?php echo esc_html( saiyo_partners_t( 'pg_cases_lead' ) ); ?></p>
+<p class="sy-lead"><?php echo esc_html( saiyo_partners_t( 'c_cases_lead' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-nbar","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-nbar"><!-- wp:paragraph {"className":"sy-chip sy-chip--line"} -->
+<p class="sy-chip sy-chip--line"><?php echo esc_html( saiyo_partners_t( 'nx_chip' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-nbar__t"} -->
+<p class="sy-nbar__t"><a href="/cases/halden-robotics/"><?php echo esc_html( saiyo_partners_t( 'nx_cases' ) ); ?></a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-bar__go"} -->
+<p class="sy-bar__go"><a class="sy-disc" href="/cases/halden-robotics/" aria-label="<?php echo saiyo_partners_a( 'nx_go' ); ?>">→</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"sy-cases sp-parallax","tagName":"section","align":"full","layout":{"type":"default"}} -->
@@ -63,7 +71,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__lab"} -->
 <p class="sy-card__lab"><?php echo esc_html( saiyo_partners_t( 'case1_l' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__go"} -->
-<p class="sy-card__go"><a class="sy-disc" href="/cases/" aria-label="<?php echo saiyo_partners_a( 'a_case1' ); ?>">→</a></p>
+<p class="sy-card__go"><a class="sy-disc" href="/cases/halden-robotics/" aria-label="<?php echo saiyo_partners_a( 'a_case1' ); ?>">→</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-card__pic","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-card__pic"><!-- wp:group {"className":"sy-card__bg","layout":{"type":"default"}} -->
@@ -83,7 +91,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__lab"} -->
 <p class="sy-card__lab"><?php echo esc_html( saiyo_partners_t( 'case2_l' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__go"} -->
-<p class="sy-card__go"><a class="sy-disc" href="/cases/" aria-label="<?php echo saiyo_partners_a( 'a_case2' ); ?>">→</a></p>
+<p class="sy-card__go"><a class="sy-disc" href="#corvid" aria-label="<?php echo saiyo_partners_a( 'a_case2' ); ?>">→</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-card__pic","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-card__pic"><!-- wp:group {"className":"sy-card__bg","layout":{"type":"default"}} -->
@@ -103,7 +111,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__lab"} -->
 <p class="sy-card__lab"><?php echo esc_html( saiyo_partners_t( 'case3_l' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__go"} -->
-<p class="sy-card__go"><a class="sy-disc" href="/cases/" aria-label="<?php echo saiyo_partners_a( 'a_case3' ); ?>">→</a></p>
+<p class="sy-card__go"><a class="sy-disc" href="#ashgrove" aria-label="<?php echo saiyo_partners_a( 'a_case3' ); ?>">→</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-card__pic","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-card__pic"><!-- wp:group {"className":"sy-card__bg","layout":{"type":"default"}} -->
@@ -123,7 +131,7 @@
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__lab"} -->
 <p class="sy-card__lab"><?php echo esc_html( saiyo_partners_t( 'case4_l' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-card__go"} -->
-<p class="sy-card__go"><a class="sy-disc" href="/cases/" aria-label="<?php echo saiyo_partners_a( 'a_case4' ); ?>">→</a></p>
+<p class="sy-card__go"><a class="sy-disc" href="#tessel" aria-label="<?php echo saiyo_partners_a( 'a_case4' ); ?>">→</a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-card__pic","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-card__pic"><!-- wp:group {"className":"sy-card__bg","layout":{"type":"default"}} -->
@@ -135,7 +143,59 @@
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
-<!-- wp:group {"className":"sy-cta","layout":{"type":"default"}} -->
+<!-- wp:group {"className":"sy-csw","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sy-csw"><!-- wp:group {"className":"sy-in","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-in"><!-- wp:group {"className":"sy-cs__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__in"><!-- wp:group {"className":"sy-cs__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__l"><!-- wp:heading {"level":2,"className":"sy-h2 sy-h2--s"} -->
+<h2 class="wp-block-heading sy-h2 sy-h2--s"><?php echo esc_html( saiyo_partners_t( 'c_cases_s0_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__r sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__r sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s0_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s0_b2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__in","anchor":"corvid","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__in" id="corvid"><!-- wp:group {"className":"sy-cs__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__l"><!-- wp:heading {"level":2,"className":"sy-h2 sy-h2--s"} -->
+<h2 class="wp-block-heading sy-h2 sy-h2--s"><?php echo esc_html( saiyo_partners_t( 'c_cases_s1_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__r sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__r sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s1_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s1_b2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__in","anchor":"ashgrove","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__in" id="ashgrove"><!-- wp:group {"className":"sy-cs__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__l"><!-- wp:heading {"level":2,"className":"sy-h2 sy-h2--s"} -->
+<h2 class="wp-block-heading sy-h2 sy-h2--s"><?php echo esc_html( saiyo_partners_t( 'c_cases_s2_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__r sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__r sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s2_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s2_b2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__in","anchor":"tessel","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__in" id="tessel"><!-- wp:group {"className":"sy-cs__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__l"><!-- wp:heading {"level":2,"className":"sy-h2 sy-h2--s"} -->
+<h2 class="wp-block-heading sy-h2 sy-h2--s"><?php echo esc_html( saiyo_partners_t( 'c_cases_s3_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__r sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__r sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s3_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_cases_s3_b2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cta","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-cta"><!-- wp:group {"className":"sy-in sy-cta__in","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-in sy-cta__in"><!-- wp:paragraph {"className":"sy-cta__t"} -->
 <p class="sy-cta__t"><a href="/contact/"><?php echo esc_html( saiyo_partners_t( 'cta_t' ) ); ?><svg class="sy-arrow" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M7 21 21 7M10 7h11v11" fill="none" stroke="currentColor" stroke-width="3"/></svg></a></p>

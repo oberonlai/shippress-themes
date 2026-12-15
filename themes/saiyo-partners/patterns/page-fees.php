@@ -5,26 +5,42 @@
  * Categories: saiyo-partners
  * Inserter: no
  * Viewport Width: 1440
- * Description: Standard page fees.
+ * Description: Fees page: six prices, what is included, payment terms.
  */
 ?>
 <!-- wp:group {"className":"sy-phead","tagName":"section","align":"full","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull sy-phead"><!-- wp:group {"className":"sy-in","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-in"><!-- wp:paragraph {"className":"sy-label"} -->
-<p class="sy-label"><?php echo esc_html( saiyo_partners_t( 'pg_fe_k' ) ); ?></p>
+<p class="sy-label"><?php echo esc_html( saiyo_partners_t( 'c_fees_k' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:heading {"level":1,"className":"sy-h1 sy-h1--page"} -->
-<h1 class="wp-block-heading sy-h1 sy-h1--page"><?php echo esc_html( saiyo_partners_t( 'pg_fe_h' ) ); ?></h1>
+<h1 class="wp-block-heading sy-h1 sy-h1--page"><?php echo esc_html( saiyo_partners_t( 'c_fees_t' ) ); ?></h1>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"sy-lead"} -->
-<p class="sy-lead"><?php echo esc_html( saiyo_partners_t( 'pg_fe_lead' ) ); ?></p>
+<p class="sy-lead"><?php echo esc_html( saiyo_partners_t( 'c_fees_lead' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-nbar","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-nbar"><!-- wp:paragraph {"className":"sy-chip sy-chip--line"} -->
+<p class="sy-chip sy-chip--line"><?php echo esc_html( saiyo_partners_t( 'nx_chip' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-nbar__t"} -->
+<p class="sy-nbar__t"><a href="/about/"><?php echo esc_html( saiyo_partners_t( 'nx_fees' ) ); ?></a></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-bar__go"} -->
+<p class="sy-bar__go"><a class="sy-disc" href="/about/" aria-label="<?php echo saiyo_partners_a( 'nx_go' ); ?>">→</a></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"sy-fint","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sy-fint"><!-- wp:group {"className":"sy-in","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-in"><!-- wp:heading {"level":2,"className":"sy-h2 sp-reveal sp-reveal--wipe"} -->
+<h2 class="wp-block-heading sy-h2 sp-reveal sp-reveal--wipe"><?php echo esc_html( saiyo_partners_t( 'c_fees_s0_h' ) ); ?></h2>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"sy-cs__b sy-cs__b--w"} -->
+<p class="sy-cs__b sy-cs__b--w"><?php echo esc_html( saiyo_partners_t( 'c_fees_s0_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b sy-cs__b--w"} -->
+<p class="sy-cs__b sy-cs__b--w"><?php echo esc_html( saiyo_partners_t( 'c_fees_s0_b2' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group --><!-- wp:group {"className":"sy-fees","tagName":"section","align":"full","layout":{"type":"default"}} -->
 <section class="wp-block-group alignfull sy-fees"><!-- wp:group {"className":"sy-in","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-in"><!-- wp:paragraph {"className":"sy-label"} -->
 <p class="sy-label"><?php echo esc_html( saiyo_partners_t( 'fees_k' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:heading {"level":2,"className":"sy-h2"} -->
-<h2 class="wp-block-heading sy-h2"><?php echo esc_html( saiyo_partners_t( 'fees_h' ) ); ?></h2>
-<!-- /wp:heading --><!-- wp:group {"className":"sy-fees__list","layout":{"type":"default"}} -->
+<!-- /wp:paragraph --><!-- wp:group {"className":"sy-fees__list","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fees__list"><!-- wp:group {"className":"sy-fee","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fee"><!-- wp:group {"className":"sy-fee__l","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fee__l"><!-- wp:paragraph {"className":"sy-fee__n"} -->
@@ -89,13 +105,38 @@
 <!-- /wp:group --><!-- wp:group {"className":"sy-fees__foot","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fees__foot"><!-- wp:paragraph {"className":"sy-fees__note"} -->
 <p class="sy-fees__note"><?php echo esc_html( saiyo_partners_t( 'fees_note' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-link"} -->
-<p class="sy-link"><a href="/fees/"><?php echo esc_html( saiyo_partners_t( 'fees_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></section>
-<!-- /wp:group -->
-<!-- wp:group {"className":"sy-cta","layout":{"type":"default"}} -->
+<!-- /wp:group --><!-- wp:group {"className":"sy-csw","tagName":"section","align":"full","layout":{"type":"default"}} -->
+<section class="wp-block-group alignfull sy-csw"><!-- wp:group {"className":"sy-in","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-in"><!-- wp:group {"className":"sy-cs__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__in"><!-- wp:group {"className":"sy-cs__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__l"><!-- wp:heading {"level":2,"className":"sy-h2 sy-h2--s"} -->
+<h2 class="wp-block-heading sy-h2 sy-h2--s"><?php echo esc_html( saiyo_partners_t( 'c_fees_s1_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__r sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__r sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_fees_s1_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_fees_s1_b2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__in","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__in"><!-- wp:group {"className":"sy-cs__l","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__l"><!-- wp:heading {"level":2,"className":"sy-h2 sy-h2--s"} -->
+<h2 class="wp-block-heading sy-h2 sy-h2--s"><?php echo esc_html( saiyo_partners_t( 'c_fees_s2_h' ) ); ?></h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cs__r sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
+<div class="wp-block-group sy-cs__r sp-reveal sp-reveal--up"><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_fees_s2_b1' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cs__b"} -->
+<p class="sy-cs__b"><?php echo esc_html( saiyo_partners_t( 'c_fees_s2_b2' ) ); ?></p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --><!-- wp:group {"className":"sy-cta","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-cta"><!-- wp:group {"className":"sy-in sy-cta__in","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-in sy-cta__in"><!-- wp:paragraph {"className":"sy-cta__t"} -->
 <p class="sy-cta__t"><a href="/contact/"><?php echo esc_html( saiyo_partners_t( 'cta_t' ) ); ?><svg class="sy-arrow" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M7 21 21 7M10 7h11v11" fill="none" stroke="currentColor" stroke-width="3"/></svg></a></p>
