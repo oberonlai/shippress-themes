@@ -85,7 +85,7 @@
 <div class="wp-block-group gk-wrap gk-bookform"><?php
 ob_start(); ?>
 <!-- wp:buttons {"className":"gk-btns"} -->
-<div class="wp-block-buttons gk-btns"><!-- wp:button {"className":"gk-btn gk-btn--ink"} -->
+<div class="wp-block-buttons gk-btns"><!-- wp:button -->
 <div class="wp-block-button gk-btn gk-btn--ink"><a class="wp-block-button__link wp-element-button" href="mailto:hello@genko-coach.example?subject=<?php echo rawurlencode( genko_coach_t( 'forms_booking_subject' ) ); ?>"><?php echo esc_html( genko_coach_t( 'contact_email' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons -->

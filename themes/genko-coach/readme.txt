@@ -47,6 +47,13 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/demo/n1.webp (sample post image, copy of story-ops.webp); GPL-2.0-or-later / CC0
 - assets/images/demo/n2.webp (sample post image, copy of story-clinic.webp); GPL-2.0-or-later / CC0
 - assets/images/demo/n3.webp (sample post image, copy of card-read.webp); GPL-2.0-or-later / CC0
+- assets/images/about-studio.webp (about page head: the studio room); GPL-2.0-or-later / CC0
+- assets/images/method-board.webp (method page head: chapter cards on a cork board); GPL-2.0-or-later / CC0
+- assets/images/fees-proof.webp (fees page head: typeset proof pages); GPL-2.0-or-later / CC0
+- assets/images/booking-desk.webp (booking page head: notebook, pen and coffee); GPL-2.0-or-later / CC0
+- assets/images/faq-clip.webp (questions page head: a manuscript with a bulldog clip); GPL-2.0-or-later / CC0
+- assets/images/letter-envelope.webp (newsletter page head: envelopes on a windowsill); GPL-2.0-or-later / CC0
+- assets/images/demo/n4.webp (sample post image, copy of story-coauthors.webp); GPL-2.0-or-later / CC0
 
 == Copyright ==
 
