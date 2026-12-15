@@ -1,6 +1,6 @@
 # Mihari Photograph
 
-A quiet block theme (type business) for an independent architecture photographer who makes plates for practice portfolios, websites and competition boards. Home page (English) in this release; inner pages and other languages follow.
+A quiet block theme (type business) for an independent architecture photographer who makes plates for practice portfolios, websites and competition boards. Home page and inner pages (English) in this release; other languages follow.
 
 ## Signature
 - A film-grain 4:5 plate on a white mat with a 1px rebate, crossfading through three buildings beside the headline.

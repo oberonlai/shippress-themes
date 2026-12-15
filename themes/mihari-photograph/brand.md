@@ -64,3 +64,9 @@ First screen from an architecture-gallery reference: one building on a white mat
 
 ## Words and numbers
 38 buildings, 21 practices, 9 cities, 12 years (2014-2026); delivery in 5 working days; competition sets in 72 hours; replies within 2 working days. Every fee, time and date on any page matches the lists above. No awards, no real media, no real brands or people, no guaranteed results.
+
+## Inner pages (en)
+- About: the 2014 switch from architecture, a five-tick studio hairline (2014 founded, 2016 first competition set, 2018 medium-format film, 2021 Harbour Library, 2026 38th building), the team of four on hairlines, Studio 4, 17 Calder Lane, Northmere.
+- Work: featured plates and an index of all 38 commissions grouped by year (year, building, practice, city). The first three timeline buildings carry no practice or city, as on the home page. Fictional buildings, practices and cities.
+- Process: five stages on one hairline, delivery formats (16-bit TIFF, web set, contact-sheet PDF), turnaround of 5 working days, what to prepare. Fees: the same six prices as the home page, licence, booking (40% / 60%), free weather reschedule up to 48 h. Licensing: four included uses, third-party licences, credit line, 10-year archive.
+- Journal (posts page), one field note (Why we grade every plate the same), three short case stories, the plate letter page and Contact (form slot with mailto fallback).
