@@ -18,7 +18,7 @@ Main slate #4E5C64 ~20%, light slate #7C8A91 ~8%, ground #F7F8F8 and white ~65%,
 ## Scroll effects
 See stage-a.md "Scroll effect candidates". Recurse has none; Sovereign has ScrollTrigger appear + stagger.
 
-## Our mapping (成品對應; spec: brand/design-spec.md)
+## Our mapping (spec: brand/design-spec.md)
 | Reference element | Ours | Where |
 |---|---|---|
 | Recurse two-weight H1 (light green clause + bold ink clause) | T1 lockup "Mentena Academy / trains the maintainers your company already depends on." #23A050 w400 + #2A2D2D w700, max 4.25rem | Home hero below the photo; every inner page title (Programme, Cohorts, Plans, Mentors, Stories, About, Enrol, Contact, Newsletter) |

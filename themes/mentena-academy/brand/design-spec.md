@@ -140,7 +140,7 @@ No beige/cream anywhere. Dark sections: only the slate enrol band (and footer st
 - Headings (Latin): **Plus Jakarta Sans** (weights 200, 400, 600, 700; variable file OK). Body/UI (Latin): **DM Sans** (400, 500, 600 + 400 italic).
 - zh-TW stack: headings `"Plus Jakarta Sans", "Noto Sans TC", sans-serif`; body `"DM Sans", "PingFang TC", "Microsoft JhengHei", sans-serif` (body must not include the bundled zh family or any JP family - repo contract).
 - ja stack: headings `"Plus Jakarta Sans", "Noto Sans JP", sans-serif`; body `"DM Sans", "Hiragino Sans", "Yu Gothic", "Meiryo", sans-serif`.
-- All sans (黑體); no Noto Serif anywhere.
+- All sans (gothic/hei style for CJK); no Noto Serif anywhere.
 - Load every face through `theme.json` `fontFamilies[].fontFace` (Latin woff2 + zh-TW and ja subset woff2), so editor iframe and front end match. If style.css uses `:lang(`, copy `shared/inc/editor-lang.php` to `inc/` and require it. Use the Hokuto/Hada subset workaround (the shared zh subset script is broken).
 
 | Token (theme.json slug) | Value | Use | Source |
