@@ -41,6 +41,13 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/post-photo-shoot.webp: Photographer framing an engineer at a lab bench. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/post-hands-board.webp: Hands wiring a breadboard. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/post-site-tour.webp: Candidates in hard hats on a site tour. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/p1.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/p2.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/demo/p3.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
+
+== Copyright ==
+
+Saiyo Partners, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see the Fonts section and assets/fonts). Photographs are generated for this theme.
 
 == Changelog ==
 
