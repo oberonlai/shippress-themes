@@ -10,7 +10,7 @@
 ?>
 <!-- wp:group {"tagName":"section","align":"full","className":"kk-sec kk-sec--paper kk-notes","anchor":"notes","layout":{"type":"default"}} -->
 <section id="notes" class="wp-block-group alignfull kk-sec kk-sec--paper kk-notes"><!-- wp:html -->
-<svg class="kk-wave kk-wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 80V40C240 0 480 0 720 40S1200 80 1440 40V80z" fill="currentColor"/></svg>
+<svg class="kk-wave kk-wave--top" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true" focusable="false"><path d="M0 0V40C240 80 480 80 720 40S1200 0 1440 40V0z" fill="currentColor"/></svg>
 <!-- /wp:html --><!-- wp:group {"className":"kk-in kk-notes__in","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-in kk-notes__in"><!-- wp:group {"className":"kk-notes__l","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-notes__l"><!-- wp:heading {"level":2,"className":"kk-caps kk-caps--deep"} -->
