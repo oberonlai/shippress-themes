@@ -373,3 +373,60 @@ html.sp-js:not(.sp-no-motion) .sp-reveal--wipe > * { transition-duration: 1.4s; 
 :is(:lang(zh), :lang(ja)) :is(.kk-caps, .kk-statement) { letter-spacing: .04em; line-height: 1.35; }
 :is(:lang(fr), :lang(de)) :is(p, h1, h2, h3, li, summary) { hyphens: auto; overflow-wrap: break-word; }
 :is(:lang(fr), :lang(de)) :is(.kk-h1) { font-size: clamp(2.25rem, 4.6vw, 4.25rem); }
+
+/* ---------- inner pages ---------- */
+.kk-fx--inner .kk-tile--w .kk-wm { font-size: 1.25rem; overflow-wrap: anywhere; }
+.kk-fx--inner { background: #FCFBFF; }
+.kk-library:has(#kk-f-design:checked) .kk-tile:not(.kk-type-design),
+.kk-library:has(#kk-f-light:checked) .kk-tile:not(.kk-type-light),
+.kk-library:has(#kk-f-signage:checked) .kk-tile:not(.kk-type-signage),
+.kk-library:has(#kk-f-rollout:checked) .kk-tile:not(.kk-type-rollout),
+.kk-library:has(#kk-f-production:checked) .kk-tile:not(.kk-type-production) { opacity: .18; }
+.kk-discs--nav .kk-dlabel { text-decoration: none; }
+.kk-discs--nav { margin: 40px 0 0; }
+.kk-discs--nav .kk-dlabel:hover .kk-disc { background: var(--kk-deep); color: var(--kk-white); border-color: var(--kk-deep); }
+.kk-discs--nav .kk-dlabel:focus-visible { outline: 3px solid var(--kk-acid); outline-offset: 6px; border-radius: 12px; }
+.kk-faq--page { padding: 72px 0; }
+.kk-faq--page .kk-faq__l .kk-caps { margin: 0; }
+.kk-split { display: grid; grid-template-columns: 7fr 5fr; gap: 72px; align-items: start; }
+.kk-split__t > :last-child { margin-bottom: 0; }
+.kk-split__fig { margin: 0; aspect-ratio: 4 / 5; background: var(--kk-violet); overflow: clip; }
+.kk-split__fig img { width: 100%; height: 100%; object-fit: cover; }
+.kk-facts { padding: 72px 0; }
+.kk-facts__in { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
+.kk-fact { border-top: 2px solid var(--kk-deep); padding-top: 16px; }
+.kk-fact__n { margin: 0 0 6px; font-family: var(--kk-display); font-weight: 800; font-size: clamp(2.5rem, 4vw, 3.5rem); line-height: 1; color: var(--kk-violet); }
+.kk-fact__l { margin: 0; font-size: .9375rem; line-height: 1.45; color: var(--kk-night); }
+.kk-about-how, .kk-fees-x { padding: 96px 0; }
+.kk-cols3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; margin-bottom: 8px; }
+.kk-col { border-top: 1px dotted var(--kk-deep); padding-top: 20px; margin: 0; }
+.kk-col__h { margin: 0 0 10px; font-family: var(--kk-display); font-weight: 800; font-size: 1.375rem; color: var(--kk-night); }
+.kk-col__p { margin: 0; line-height: 1.7; }
+.kk-cases { position: relative; padding: 120px 0 96px; }
+.kk-cases .kk-wave--top { color: #FCFBFF; }
+.kk-fx--inner + .kk-cases .kk-wave--top { color: #FCFBFF; }
+.kk-case { display: grid; grid-template-columns: 260px 1fr; gap: 40px; padding: 28px 0; border-bottom: 1px dotted var(--kk-rule); margin: 0; align-items: start; }
+.kk-case__m > * { margin: 0 0 10px; }
+.kk-case__d { font-size: .875rem; color: var(--kk-muted); }
+.kk-case__h { margin: 0 0 8px; font-family: var(--kk-display); font-weight: 800; font-size: 1.5rem; line-height: 1.15; color: var(--kk-night); }
+.kk-case__p { margin: 0; max-width: 64ch; line-height: 1.7; }
+.kk-legal__h { margin: 40px 0 10px; font-family: var(--kk-display); font-weight: 800; font-size: 1.5rem; color: var(--kk-deep); }
+.kk-legal .kk-prose { max-width: 66ch; }
+.kk-btn--ghost .wp-block-button__link { height: 52px; padding: 0 28px; background: transparent; border: 1px solid var(--kk-deep); color: var(--kk-deep); font-size: 1rem; }
+.kk-btn--ghost .wp-block-button__link:hover { background: var(--kk-deep); color: var(--kk-white); }
+.kk-btns-row { display: flex; gap: 16px; flex-wrap: wrap; }
+.kk-bar { margin-top: 0; }
+.kk-sec--page + .kk-bar, .kk-faq + .kk-bar, .kk-fees-x + .kk-bar, .kk-cases + .kk-bar { margin-top: 0; }
+@media (max-width: 1079px) {
+	.kk-split { grid-template-columns: 1fr; gap: 40px; }
+	.kk-facts__in { grid-template-columns: repeat(2, 1fr); }
+	.kk-cols3 { grid-template-columns: 1fr; gap: 28px; }
+}
+@media (max-width: 781px) {
+	.kk-case { grid-template-columns: 1fr; gap: 12px; }
+	.kk-faq--page { padding: 48px 0; }
+	.kk-faq--page .kk-faq__in { gap: 12px; }
+}
+.kk-fx--inner .kk-arc { display: none; }
+.kk-fx--inner .kk-fx__in { padding-top: 72px; padding-bottom: 72px; }
+.kk-case__m .kk-chip { position: static; display: inline-block; }
