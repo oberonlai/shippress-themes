@@ -31,19 +31,11 @@
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"gk-flink"} -->
-<p class="gk-flink"><a href="<?php echo genko_coach_url( '/#windows' ); ?>"><?php echo esc_html( genko_coach_t( 'tab_windows' ) ); ?></a></p>
+<p class="gk-flink"><a href="<?php echo genko_coach_url( '/windows/' ); ?>"><?php echo esc_html( genko_coach_t( 'tab_windows' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"gk-flink"} -->
-<p class="gk-flink"><a href="<?php echo genko_coach_url( '/#method' ); ?>"><?php echo esc_html( genko_coach_t( 'tab_method' ) ); ?></a></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"gk-flink"} -->
-<p class="gk-flink"><a href="<?php echo genko_coach_url( '/#fees' ); ?>"><?php echo esc_html( genko_coach_t( 'nav_fees' ) ); ?></a></p>
-<!-- /wp:paragraph -->
-
-<!-- wp:paragraph {"className":"gk-flink"} -->
-<p class="gk-flink"><a href="<?php echo genko_coach_url( '/#coach' ); ?>"><?php echo esc_html( genko_coach_t( 'nav_coach' ) ); ?></a></p>
+<p class="gk-flink"><a href="<?php echo genko_coach_url( '/about/' ); ?>"><?php echo esc_html( genko_coach_t( 'nav_coach' ) ); ?></a></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"gk-flink"} -->

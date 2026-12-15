@@ -3,7 +3,7 @@ Theme Name: Genko Coach
 Theme URI: https://github.com/oberonlai/shippress-themes/tree/main/themes/genko-coach
 Author: ShipPress
 Author URI: https://github.com/oberonlai/shippress-themes
-Description: Genko Coach is a booking-led WordPress theme for an independent book coach for first-time business authors. A diagonal hero splits a marked-up manuscript from a bound galley held in a U-shaped window on a white sheet, with the coach name below and a stone info bar for the next coaching window. Pale sky grounds, square tabbed cards and hairline rows lead from the drawer to one draft-call booking path.
+Description: Genko Coach is a booking-led WordPress theme for an independent book coach for first-time business authors. A diagonal hero splits a marked-up manuscript from a bound galley held in a U-shaped window on a white sheet, with the coach name below and a stone info bar for the next coaching window. Pale sky grounds, square tabbed cards and hairline rows lead from the drawer to one draft-call booking path, closing on a sky band with a white sheet.
 Version: 1.0.0
 Requires at least: 6.6
 Tested up to: 7.1
@@ -193,23 +193,25 @@ a { text-underline-offset: 4px; }
 /* ---------- 5. the long table: parallax band with a white sheet outside the moving layer ---------- */
 .wp-block-cover.gk-longtable { box-sizing: border-box; min-height: max(420px, 64vh); padding: 48px 0; --sp-par: 10%; }
 .gk-longtable .wp-block-cover__inner-container { width: var(--gk-wrap); margin: 0 auto; }
-.gk-sheet2 { box-sizing: border-box; max-width: 30rem; padding: 40px; background: var(--gk-base); color: var(--gk-ink); }
+.gk-sheet2 { box-sizing: border-box; max-width: 30rem; margin-left: auto; padding: 40px 40px 32px; background: var(--gk-base); color: var(--gk-ink); border-top: 6px solid #C9A34A; }
+.gk-sheet2 .gk-principle { box-sizing: border-box; padding: 28px 28px 84px; border: 1px solid #477682; border-top: 0; border-radius: 0 0 150px 150px; }
 .gk-sheet2 .gk-label { margin-bottom: 24px; }
 .gk-principle { margin: 0; font-family: var(--gk-display); font-size: 1.5rem; line-height: 1.5; color: var(--gk-ink); }
-.gk-attrib { margin: 20px 0 0; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; color: var(--gk-deep); }
+.gk-attrib { margin: 20px 0 0; text-align: center; font-size: 0.875rem; font-weight: 700; letter-spacing: 0.04em; color: var(--gk-deep); }
 
 /* ---------- 6. method: four columns, U-outline numerals ---------- */
 .gk-method { background: var(--gk-sky); }
 .gk-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; }
-.gk-step { border-top: 1px solid var(--gk-ink); padding-top: 28px; }
-.gk-num { box-sizing: border-box; display: flex; align-items: center; justify-content: center; width: 64px; height: 80px; margin: 0 0 24px; border: 1px solid var(--gk-ink); border-radius: 0 0 32px 32px; font-family: var(--gk-display); font-size: 2.5rem; line-height: 1; color: var(--gk-ink); }
+.gk-step { position: relative; border-top: 1px solid var(--gk-ink); padding-top: 28px; }
+.gk-step::before { content: ""; position: absolute; left: 0; top: -2px; width: 48px; height: 3px; background: #C9A34A; }
+.gk-num { box-sizing: border-box; display: flex; align-items: center; justify-content: center; width: 64px; height: 80px; margin: 0 0 24px; border: 1px solid var(--gk-ink); border-radius: 0 0 32px 32px; background: var(--gk-base); font-family: var(--gk-display); font-size: 2.5rem; line-height: 1; color: var(--gk-ink); }
 .gk-step__t { margin: 0 0 12px; font-size: 1.375rem; font-weight: 400; line-height: 1.4; }
 .gk-step__d { margin: 0 0 16px; font-size: 0.9375rem; line-height: 1.7; }
 .gk-step__len { margin: 0; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gk-deep); }
 
 /* ---------- 7. the coach: sheet + U-window portrait, bench rows ---------- */
 .gk-coach__grid { box-sizing: border-box; width: var(--gk-wrap); margin: 0 auto; display: grid; grid-template-columns: 5fr 7fr; gap: 72px; align-items: start; }
-.gk-coach__panel { padding: 40px 0; background: var(--gk-band); display: flex; flex-direction: column; align-items: center; }
+.gk-coach__panel { position: sticky; top: 104px; padding: 40px 0; background: var(--gk-band); display: flex; flex-direction: column; align-items: center; }
 .gk-sheet--coach { width: min(100%, 302px); }
 .gk-bench { margin-top: 40px; }
 .gk-bench__h { margin: 0 0 8px; font-size: 0.8125rem; font-family: var(--wp--preset--font-family--body); font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--gk-deep); }
@@ -235,17 +237,18 @@ a { text-underline-offset: 4px; }
 .gk-q > p { margin: 0 0 22px; padding-right: 40px; font-size: 0.9375rem; line-height: 1.75; }
 .gk-q summary:focus-visible { outline: 2px solid var(--gk-deep); outline-offset: 2px; }
 
-/* ---------- 10. book: stone ground, newsletter slot on dark tokens ---------- */
-.gk-book { background: var(--gk-stone); color: var(--gk-paper); --sp-form-accent: #FFFFFF; --sp-form-on-accent: #35454E; --sp-form-focus: #F4F3F1; --sp-form-surface: #4A4642; --sp-form-text: #F4F3F1; --sp-form-border: #8A837B; }
-.gk-book .gk-h2 { color: var(--gk-paper); }
-.gk-book__grid { box-sizing: border-box; width: var(--gk-wrap); margin: 0 auto; display: grid; grid-template-columns: 7fr 5fr; gap: 72px; align-items: start; }
+/* ---------- 10. book: sky band, white sheet, newsletter slot on light tokens ---------- */
+.gk-book { background: var(--gk-band); color: var(--gk-ink); --sp-form-accent: #35454E; --sp-form-on-accent: #FFFFFF; --sp-form-focus: #477682; --sp-form-surface: #FFFFFF; --sp-form-text: #35454E; --sp-form-border: #8FA8B2; }
+.gk-book__grid { box-sizing: border-box; width: var(--gk-wrap); margin: 0 auto; display: grid; grid-template-columns: 7fr 5fr; gap: 48px; align-items: start; }
+.gk-book__main { box-sizing: border-box; padding: 48px 48px 56px; background: var(--gk-base); border-top: 6px solid #C9A34A; }
+.gk-book__main .gk-btns { margin-top: 8px; }
 .gk-book__main > p { max-width: 36rem; }
-.gk-book__facts { margin: 28px 0 32px; max-width: 36rem; border-top: 1px solid rgba(244, 243, 241, 0.22); }
-.gk-fact { display: flex; gap: 16px; margin: 0; padding: 12px 0; border-bottom: 1px solid rgba(244, 243, 241, 0.22); font-size: 0.9375rem; font-weight: 700; }
-.gk-fact span { flex: 0 0 8rem; font-size: 0.6875rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gk-stone-light); line-height: 1.9; }
-.gk-letter { box-sizing: border-box; padding: 32px; background: #4A4642; }
-.gk-letter__t { margin: 0 0 8px; font-size: 1.375rem; color: var(--gk-paper); }
-.gk-letter__d { margin: 0 0 24px; font-size: 0.9375rem; color: var(--gk-stone-light); }
+.gk-book__facts { margin: 28px 0 32px; max-width: 36rem; border-top: 1px solid var(--gk-sky); }
+.gk-fact { display: flex; gap: 16px; margin: 0; padding: 12px 0; border-bottom: 1px solid var(--gk-sky); font-size: 0.9375rem; font-weight: 700; }
+.gk-fact span { flex: 0 0 8rem; font-size: 0.6875rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gk-deep); line-height: 1.9; }
+.gk-letter { box-sizing: border-box; padding: 40px 32px 56px; background: var(--gk-base); border: 1px solid #477682; border-top: 0; border-radius: 0 0 140px 140px; }
+.gk-letter__t { margin: 0 0 8px; font-size: 1.375rem; color: var(--gk-ink); }
+.gk-letter__d { margin: 0 0 24px; font-size: 0.9375rem; color: var(--gk-muted); }
 .sp-newsletter-fallback { display: grid; grid-template-columns: 1fr; gap: 8px; font-size: 0.875rem; }
 .sp-newsletter-fallback label { margin: 0; font-size: 0.875rem; font-weight: 700; }
 .sp-newsletter-fallback input[type="email"] { height: 48px; padding: 0 14px; }
@@ -306,7 +309,7 @@ a { text-underline-offset: 4px; }
 	.gk-essay { grid-column: 1 / -1; }
 	.gk-drawer__fig { grid-column: 1 / -1; max-width: 30rem; margin-top: 32px; }
 	.gk-coach__grid, .gk-faq__grid, .gk-book__grid { grid-template-columns: 1fr; gap: 40px; }
-	.gk-coach__panel { max-width: 30rem; }
+	.gk-coach__panel { position: static; max-width: 30rem; }
 	.gk-grid3 { grid-template-columns: repeat(2, 1fr); }
 }
 @media (max-width: 781px) {
@@ -323,7 +326,9 @@ a { text-underline-offset: 4px; }
 	.gk-info__btn { padding: 12px 20px; }
 	.gk-info__btn .gk-btn .wp-block-button__link { height: 48px; }
 	.gk-tabs { justify-content: flex-start; margin-bottom: 36px; }
-	.gk-tab { min-width: 7.5rem; }
+	.gk-tabs { overflow-x: visible; }
+	.gk-tab { flex: 1 1 0; min-width: 0; }
+	.gk-tab a { padding: 0 6px; height: 44px; font-size: 0.8125rem; letter-spacing: 0.02em; }
 	.gk-cardrow > .gk-card { flex-basis: 78vw; }
 	.wp-block-table.gk-feetable thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 	.wp-block-table.gk-feetable table, .wp-block-table.gk-feetable tbody { display: block; }

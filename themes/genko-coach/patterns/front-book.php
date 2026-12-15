@@ -34,8 +34,8 @@
 <!-- /wp:group -->
 
 <!-- wp:buttons {"className":"gk-btns"} -->
-<div class="wp-block-buttons gk-btns"><!-- wp:button {"className":"gk-btn gk-btn--white"} -->
-<div class="wp-block-button gk-btn gk-btn--white"><a class="wp-block-button__link wp-element-button" href="<?php echo genko_coach_url( '/booking/' ); ?>"><?php echo esc_html( genko_coach_t( 'cta_arrow' ) ); ?></a></div>
+<div class="wp-block-buttons gk-btns"><!-- wp:button {"className":"gk-btn gk-btn--ink"} -->
+<div class="wp-block-button gk-btn gk-btn--ink"><a class="wp-block-button__link wp-element-button" href="<?php echo genko_coach_url( '/booking/' ); ?>"><?php echo esc_html( genko_coach_t( 'cta_arrow' ) ); ?></a></div>
 <!-- /wp:button --></div>
 <!-- /wp:buttons --></div>
 <!-- /wp:group -->
