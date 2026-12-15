@@ -12,7 +12,9 @@
 <section class="wp-block-group alignfull hs-sec hs-sec--paper hs-sec--page"><!-- wp:group {"className":"hs-in","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-in"><!-- wp:heading {"level":1,"className":"hs-h1 hs-h1--inner"} -->
 <h1 class="wp-block-heading hs-h1 hs-h1--inner"><?php echo esc_html( hatsugen_studio_t( 'tpl_notes_h' ) ); ?></h1>
-<!-- /wp:heading --><!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"className":"hs-qrows"} -->
+<!-- /wp:heading --><!-- wp:paragraph {"className":"hs-notes-intro"} -->
+<p class="hs-notes-intro"><?php echo esc_html( hatsugen_studio_t( 'tpl_notes_p' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:query {"queryId":1,"query":{"perPage":10,"pages":0,"offset":0,"postType":"post","order":"desc","orderBy":"date","inherit":true},"className":"hs-qrows"} -->
 <div class="wp-block-query hs-qrows"><!-- wp:post-template -->
 <!-- wp:group {"className":"hs-note-row","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-note-row"><!-- wp:post-date {"format":"Y-m-d","className":"hs-note-row__d"} /--><!-- wp:post-title {"isLink":true,"level":3,"className":"hs-note-row__t"} /--></div>
