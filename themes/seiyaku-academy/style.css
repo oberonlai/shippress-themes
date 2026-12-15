@@ -62,7 +62,7 @@ body { background: var(--sy-ground); color: var(--sy-ink); font-family: var(--sy
 .sy-main { margin: 0; }
 .sy-main > * { margin-block: 0; }
 .editor-styles-wrapper .sy-main > * { margin-block: 0; }
-.wp-site-blocks p, .wp-site-blocks h1, .wp-site-blocks h2, .wp-site-blocks h3 { margin-block: 0; }
+:where(.wp-site-blocks) :where(p, h1, h2, h3, h4, ul, figure) { margin-block: 0; }
 .sy-wrap { width: var(--sy-wrap); margin-inline: auto; }
 .sy-wrap > * + * { margin-block-start: 0; }
 
@@ -138,7 +138,7 @@ body { background: var(--sy-ground); color: var(--sy-ink); font-family: var(--sy
 .sy-chip--c { background: var(--sy-slate-d); }
 .sy-chip--n { background: var(--sy-night); }
 .sy-chip--light { background: rgba(0, 0, 0, .22); }
-.sy-chip--c.sy-chip { display: block; width: fit-content; margin: 0 auto 24px; }
+.sy-chip--mid.sy-chip { display: block; width: fit-content; margin: 0 auto 24px; }
 .sy-main p.sy-chip { margin-bottom: 20px; }
 .sy-photo { margin: 0; border-radius: 24px; overflow: hidden; }
 .sy-photo img { display: block; width: 100%; height: 100%; object-fit: cover; }
@@ -180,7 +180,7 @@ body { background: var(--sy-ground); color: var(--sy-ink); font-family: var(--sy
 @media (min-width: 1280px) {
 	.sy-hero__panel { position: absolute; top: 220px; left: max(24px, calc((100% - 1185px) / 2)); width: 680px; }
 	.sy-stats { padding-left: 753px; }
-	.sy-sheet--peek { display: block; position: absolute; z-index: 4; top: 620px; left: max(24px, calc((100% - 1185px) / 2 + 513px)); width: 240px; height: 200px; }
+	.sy-sheet--peek { display: block; position: absolute; z-index: 4; top: 620px; left: max(24px, calc((100% - 1185px) / 2 + 489px)); width: 240px; height: 200px; }
 }
 @media (min-width: 782px) and (max-width: 1279px) {
 	.sy-hero__panel { width: 72%; margin: -200px 0 0 max(24px, calc((100% - 1185px) / 2)); }
@@ -268,6 +268,7 @@ body { background: var(--sy-ground); color: var(--sy-ink); font-family: var(--sy
 .sy-bandwrap { padding: 0; }
 .sy-band.wp-block-cover { min-height: 640px; padding: 0; }
 .sy-band .wp-block-cover__inner-container { width: var(--sy-wrap); margin-inline: auto; padding-block: 48px; }
+.sy-band .wp-block-cover__inner-container > * { max-width: none; margin-inline: 0; }
 .sy-quote { box-sizing: border-box; width: 560px; max-width: 100%; padding: 40px; border-radius: 24px; background: var(--sy-cobalt); color: #fff; }
 .sy-quote__t { font-family: var(--sy-display); font-size: 1.75rem; font-weight: 500; line-height: 1.4; color: #fff; margin: 0 0 20px; }
 .sy-quote__n { font-weight: 700; margin: 0 0 12px; color: #fff; }
@@ -319,7 +320,7 @@ body { background: var(--sy-ground); color: var(--sy-ink); font-family: var(--sy
 .sy-fee:last-child { border-bottom: 0; }
 .sy-fee__n { font-size: 1.0625rem; font-weight: 500; margin: 0; }
 .sy-fee__d { font-size: .875rem; color: var(--sy-slate-d); margin: 2px 0 0; line-height: 1.5; }
-.sy-fee__p { font-family: var(--sy-display); font-size: 1.25rem; font-weight: 700; white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; margin: 0; }
+.sy-fee__p { font-family: var(--sy-display); font-size: 1.25rem; font-weight: 700; white-space: nowrap; text-align: right; margin: 0; }
 .sy-fees .sy-btns { margin-top: 0; }
 
 /* ----- FAQ ----- */
@@ -407,3 +408,14 @@ body { background: var(--sy-ground); color: var(--sy-ink); font-family: var(--sy
 	.sy-track .wp-block-button { width: 100%; max-width: 280px; }
 }
 @media print { .sy-head-part { position: static; } }
+
+/* ----- forms (contract v1): theme tokens mapped above; class-scoped only ----- */
+:is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .wp-block-form, .wp-block-jetpack-contact-form, .sp-newsletter-fallback) :is(label, legend) { font-size: .875rem; font-weight: 600; }
+:is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .wp-block-form, .wp-block-jetpack-contact-form, .sp-newsletter-fallback) :is(input:not([type="submit"]):not([type="checkbox"]):not([type="radio"]):not([type="hidden"]), textarea, select) { border-color: var(--sp-form-border); }
+:is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .wp-block-form, .wp-block-jetpack-contact-form, .sp-newsletter-fallback) :is(button[type="submit"], input[type="submit"], .wpforms-submit) { min-height: 48px; margin-top: 12px; padding: 0 32px; border-color: transparent; border-radius: 999px; font-weight: 600; transition: background .3s var(--sy-ease), color .3s var(--sy-ease); }
+:is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .wp-block-form, .wp-block-jetpack-contact-form, .sp-newsletter-fallback) :is(button[type="submit"], input[type="submit"], .wpforms-submit):hover { background: var(--sy-cobalt-d); color: #fff; }
+.sy-footer :is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .sp-newsletter-fallback) :is(button[type="submit"], input[type="submit"], .wpforms-submit):hover { background: #DCE8FF; color: var(--sy-night); }
+:is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .wp-block-form, .wp-block-jetpack-contact-form) :is(.wpcf7-not-valid-tip, .wpforms-error, .mailpoet_validate_error, .contact-form__error) { color: #B3261E; }
+.sy-footer :is(.wpcf7-not-valid-tip, .wpforms-error, .mailpoet_validate_error, .contact-form__error) { color: #FF8A80; }
+:is(.wpcf7, .wpforms-container, .mailpoet_form, .mc4wp-form, .wp-block-form, .wp-block-jetpack-contact-form) :is(input[type="checkbox"], input[type="radio"]) { accent-color: var(--sy-cobalt); }
+.sp-newsletter-fallback .sp-newsletter-fallback__notice, .sp-newsletter-fallback p { font-size: .875rem; }

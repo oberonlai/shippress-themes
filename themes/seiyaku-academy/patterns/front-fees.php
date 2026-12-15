@@ -12,8 +12,8 @@
 <section id="fees" class="wp-block-group alignfull sy-sec sy-sec--ground sy-fees"><!-- wp:group {"className":"sy-wrap","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-wrap"><!-- wp:heading {"className":"sy-h2 sy-h2--c"} -->
 <h2 class="wp-block-heading sy-h2 sy-h2--c"><?php echo esc_html( seiyaku_academy_t( 'k006300ef' ) ); ?></h2>
-<!-- /wp:heading --><!-- wp:paragraph {"className":"sy-chip sy-chip--a sy-chip--c"} -->
-<p class="sy-chip sy-chip--a sy-chip--c"><?php echo esc_html( seiyaku_academy_t( 'k38537c73' ) ); ?></p>
+<!-- /wp:heading --><!-- wp:paragraph {"className":"sy-chip sy-chip--a sy-chip--mid"} -->
+<p class="sy-chip sy-chip--a sy-chip--mid"><?php echo esc_html( seiyaku_academy_t( 'k38537c73' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-body sy-body--c"} -->
 <p class="sy-body sy-body--c"><?php echo esc_html( seiyaku_academy_t( 'k5c6eec50' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:group {"className":"sy-feelist","layout":{"type":"default"}} -->
