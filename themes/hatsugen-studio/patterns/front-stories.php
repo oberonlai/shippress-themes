@@ -31,7 +31,7 @@
 <p class="hs-scard__p"><?php echo esc_html( hatsugen_studio_t( 'story1_p' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
-<a class="hs-slot" href="/stories/"><span class="hs-slot__label"><?php echo esc_html( hatsugen_studio_t( 'slot_run' ) ); ?></span><span class="hs-slot__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="hs-slot__track" aria-hidden="true"><i></i></span><span class="hs-slot__go"><?php echo esc_html( hatsugen_studio_t( 'slot_go_run' ) ); ?></span></a>
+<a class="hs-slot" href="/category/stories/"><span class="hs-slot__label"><?php echo esc_html( hatsugen_studio_t( 'slot_run' ) ); ?></span><span class="hs-slot__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="hs-slot__track" aria-hidden="true"><i></i></span><span class="hs-slot__go"><?php echo esc_html( hatsugen_studio_t( 'slot_go_run' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"hs-scard sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-scard sp-reveal sp-reveal--up"><!-- wp:group {"className":"hs-scard__art hs-scard__art--text","layout":{"type":"default"}} -->
@@ -47,7 +47,7 @@
 <p class="hs-scard__p"><?php echo esc_html( hatsugen_studio_t( 'story2_p' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
-<a class="hs-slot" href="/stories/"><span class="hs-slot__label"><?php echo esc_html( hatsugen_studio_t( 'slot_run' ) ); ?></span><span class="hs-slot__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="hs-slot__track" aria-hidden="true"><i></i></span><span class="hs-slot__go"><?php echo esc_html( hatsugen_studio_t( 'slot_go_run' ) ); ?></span></a>
+<a class="hs-slot" href="/category/stories/"><span class="hs-slot__label"><?php echo esc_html( hatsugen_studio_t( 'slot_run' ) ); ?></span><span class="hs-slot__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="hs-slot__track" aria-hidden="true"><i></i></span><span class="hs-slot__go"><?php echo esc_html( hatsugen_studio_t( 'slot_go_run' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:group {"className":"hs-scard sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-scard sp-reveal sp-reveal--up"><!-- wp:group {"className":"hs-scard__art hs-scard__art--text","layout":{"type":"default"}} -->
@@ -63,7 +63,7 @@
 <p class="hs-scard__p"><?php echo esc_html( hatsugen_studio_t( 'story3_p' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:html -->
-<a class="hs-slot" href="/stories/"><span class="hs-slot__label"><?php echo esc_html( hatsugen_studio_t( 'slot_run' ) ); ?></span><span class="hs-slot__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="hs-slot__track" aria-hidden="true"><i></i></span><span class="hs-slot__go"><?php echo esc_html( hatsugen_studio_t( 'slot_go_run' ) ); ?></span></a>
+<a class="hs-slot" href="/category/stories/"><span class="hs-slot__label"><?php echo esc_html( hatsugen_studio_t( 'slot_run' ) ); ?></span><span class="hs-slot__disc" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20" focusable="false"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span><span class="hs-slot__track" aria-hidden="true"><i></i></span><span class="hs-slot__go"><?php echo esc_html( hatsugen_studio_t( 'slot_go_run' ) ); ?></span></a>
 <!-- /wp:html --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --></div>

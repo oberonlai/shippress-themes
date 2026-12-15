@@ -20,7 +20,7 @@
 <div class="wp-block-group hs-foot__col"><!-- wp:paragraph {"className":"hs-foot__h"} -->
 <p class="hs-foot__h"><?php echo esc_html( hatsugen_studio_t( 'foot_pages_h' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"hs-foot__p hs-foot__links"} -->
-<p class="hs-foot__p hs-foot__links"><a href="/#day"><?php echo esc_html( hatsugen_studio_t( 'nav_day' ) ); ?></a><br><a href="/#fees"><?php echo esc_html( hatsugen_studio_t( 'nav_fees' ) ); ?></a><br><a href="/#coaches"><?php echo esc_html( hatsugen_studio_t( 'nav_coaches' ) ); ?></a><br><a href="/#faq"><?php echo esc_html( hatsugen_studio_t( 'nav_faq' ) ); ?></a><br><a href="/newsletter/"><?php echo esc_html( hatsugen_studio_t( 'nav_newsletter' ) ); ?></a></p>
+<p class="hs-foot__p hs-foot__links"><a href="/#day"><?php echo esc_html( hatsugen_studio_t( 'nav_day' ) ); ?></a><br><a href="/#fees"><?php echo esc_html( hatsugen_studio_t( 'nav_fees' ) ); ?></a><br><a href="/#coaches"><?php echo esc_html( hatsugen_studio_t( 'nav_coaches' ) ); ?></a><br><a href="/#faq"><?php echo esc_html( hatsugen_studio_t( 'nav_faq' ) ); ?></a><br><a href="/category/stories/"><?php echo esc_html( hatsugen_studio_t( 'nav_stories' ) ); ?></a><br><a href="/booking/"><?php echo esc_html( hatsugen_studio_t( 'nav_book' ) ); ?></a><br><a href="/newsletter/"><?php echo esc_html( hatsugen_studio_t( 'nav_newsletter' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"hs-foot__col","layout":{"type":"default"}} -->
 <div class="wp-block-group hs-foot__col"><!-- wp:paragraph {"className":"hs-foot__h"} -->

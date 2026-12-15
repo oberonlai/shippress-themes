@@ -16,7 +16,7 @@
 <!-- /wp:heading --><!-- wp:paragraph {"className":"hs-head__sub"} -->
 <p class="hs-head__sub"><?php echo esc_html( hatsugen_studio_t( 'coaches_sub' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"hs-head__link"} -->
-<p class="hs-head__link"><a href="/coaches/"><?php echo esc_html( hatsugen_studio_t( 'coaches_link' ) ); ?></a></p>
+<p class="hs-head__link"><a href="/about/"><?php echo esc_html( hatsugen_studio_t( 'coaches_link' ) ); ?></a></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"hs-tiles-wrap sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
