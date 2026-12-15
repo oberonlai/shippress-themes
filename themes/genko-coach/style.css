@@ -281,6 +281,67 @@ a { text-underline-offset: 4px; }
 .gk-tags a { display: inline-block; margin: 0 8px 8px 0; padding: 4px 12px; border: 1px solid var(--gk-line); font-size: 0.8125rem; text-decoration: none; color: var(--gk-ink); }
 .gk-post-nav { display: flex; justify-content: space-between; gap: 24px; margin-top: 24px; font-size: 0.9375rem; }
 
+/* ---------- inner pages: page sheet head (S1) with the vertical pair (S2), hairline rows, cards, steps ---------- */
+.gk-phead { background: var(--gk-base); }
+.gk-phead__band { position: relative; box-sizing: border-box; min-height: 360px; background: var(--gk-band); overflow: clip; }
+.gk-phead__txt { box-sizing: border-box; width: var(--gk-wrap); margin: 0 auto; padding: 60px 300px 56px 0; }
+.gk-phead__txt .gk-eyebrow { margin-bottom: 12px; }
+.gk-phead__txt .gk-h1 { margin: 0 0 18px; }
+.gk-phead__txt .gk-lead { max-width: 40rem; margin: 0; }
+.gk-phead .gk-sheet--p { position: absolute; right: max(24px, calc((100% - 1240px) / 2)); top: 14px; width: 228px; }
+.gk-phead .gk-vert { font-size: 1.75rem; }
+.gk-phead .gk-pairline { padding-bottom: 4px; }
+.gk-phead--plain .gk-sheet--p { width: 168px; }
+.gk-uline { position: absolute; left: 20px; right: 20px; top: 18px; bottom: 36px; border: 1px solid var(--gk-cloud); border-radius: 0 0 999px 999px; }
+.gk-phead--single .gk-phead__txt .gk-label { margin-bottom: 20px; }
+.gk-phead--single .gk-phead__txt .gk-meta { margin-top: 14px; color: var(--gk-ink); }
+.gk-phead--single .gk-phead__txt .gk-label a { color: var(--gk-deep); }
+
+.gk-rows { padding: 72px 0; background: var(--gk-base); }
+.gk-rows--mist { background: var(--gk-mist); }
+.gk-prow { box-sizing: border-box; display: grid; grid-template-columns: 4fr 8fr; gap: 0 72px; padding: 36px 0 40px; border-top: 1px solid var(--gk-line); }
+.gk-prow:last-child { border-bottom: 1px solid var(--gk-line); }
+.gk-prow__h { margin: 0; font-size: var(--wp--preset--font-size--xl); line-height: 1.2; }
+.gk-prow__b > p { max-width: 42rem; font-size: 1rem; line-height: 1.8; }
+.gk-prow__b > p + p, .gk-prow__b > p + .gk-figure { margin-top: 1.1em; }
+.gk-prow__l .gk-bench__r { margin-top: 10px; text-align: left; }
+.gk-rows .gk-label { margin-bottom: 8px; }
+.gk-figure { max-width: 30rem; margin: 28px 0 0; }
+.gk-figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.gk-infowrap { padding: 0 0 72px; background: var(--gk-base); }
+.gk-rows + .gk-infowrap, .gk-stories + .gk-infowrap, .gk-faq + .gk-infowrap { padding-top: 0; }
+.gk-faq + .gk-infowrap { padding-top: 24px; }
+.gk-sec + .gk-infowrap.alignfull { margin-top: 0; }
+
+.gk-windows-p { background: var(--gk-mist); }
+.gk-grid2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+.gk-grid2 .gk-card__d { font-size: 1rem; }
+.gk-cal { padding: 72px 0; }
+.gk-cal .gk-prow { margin-bottom: 40px; border-bottom: 0; }
+.gk-feetable.gk-caltable :is(th, td):nth-child(2) { width: 15rem; text-align: left; white-space: nowrap; font-weight: 400; }
+.gk-feetable.gk-caltable :is(th, td):nth-child(3) { width: 8.5rem; }
+.gk-feetable.gk-caltable td:nth-child(3) { font-weight: 700; }
+.gk-fees--page { padding: 72px 0; }
+
+.gk-method--page { padding-top: 72px; }
+.gk-steps--rows { display: block; }
+.gk-step--row { display: grid; grid-template-columns: 4fr 8fr; gap: 0 72px; padding: 36px 0 44px; }
+.gk-step--row .gk-prow__h { margin: 0; }
+.gk-step--row .gk-prow__b > p { max-width: 42rem; line-height: 1.8; }
+.gk-step--row .gk-step__len { margin-top: 20px; }
+.gk-step--row:last-child { border-bottom: 1px solid var(--gk-ink); }
+.gk-stories { padding: 72px 0; background: var(--gk-mist); }
+.gk-stories .gk-card__d { font-size: 1rem; }
+.gk-stories .gk-card .gk-textlink { margin: 4px 0 22px; }
+
+.gk-article { background: var(--gk-base); }
+.gk-prose { padding: 56px 0 56px; }
+.gk-article__foot { padding-bottom: 72px; }
+.gk-list { padding-top: 56px; }
+.gk-bookform, .gk-letter-page { max-width: 46rem; margin-left: max(24px, calc((100% - 1240px) / 2)); margin-right: auto; }
+.wp-site-blocks :is(.gk-phead__band, .gk-prow, .gk-step--row, .gk-grid2, .gk-step__l, .gk-prow__l) > * { margin-block-start: 0; margin-block-end: 0; }
+.wp-site-blocks .gk-prow__b > .gk-textlink { margin-top: 1.4em; }
+
 /* post-content children (cover band) carry no flow gap */
 .wp-site-blocks .wp-block-post-content > *, .wp-site-blocks .gk-main > * { margin-block-start: 0; margin-block-end: 0; }
 /* children of grid/flex containers keep zero flow margins */
@@ -311,6 +372,7 @@ a { text-underline-offset: 4px; }
 	.gk-coach__grid, .gk-faq__grid, .gk-book__grid { grid-template-columns: 1fr; gap: 40px; }
 	.gk-coach__panel { position: static; max-width: 30rem; }
 	.gk-grid3 { grid-template-columns: repeat(2, 1fr); }
+	.gk-phead__txt { padding-right: 270px; }
 }
 @media (max-width: 781px) {
 	:root { --gk-sec: 64px; }
@@ -349,4 +411,16 @@ a { text-underline-offset: 4px; }
 	.gk-fact { flex-direction: column; gap: 0; }
 	.gk-letter { padding: 24px; }
 	.gk-pageblock { margin-left: 24px; margin-right: 24px; }
+	.gk-phead__band { min-height: 0; display: flex; flex-direction: column; }
+	.gk-phead__txt { padding: 32px 0 24px; }
+	.gk-phead__txt .gk-h1 { font-size: 2.5rem; }
+	.gk-phead .gk-sheet--p, .gk-phead--plain .gk-sheet--p { position: relative; right: auto; top: auto; width: 44%; margin: 0 6% 24px auto; }
+	.gk-phead--plain .gk-sheet--p { width: 30%; }
+	.gk-prow, .gk-step--row { grid-template-columns: 1fr; gap: 16px; padding: 28px 0 32px; }
+	.gk-rows, .gk-cal, .gk-stories, .gk-fees--page { padding: 40px 0; }
+	.gk-grid2 { grid-template-columns: 1fr; }
+	.gk-method--page { padding-top: 40px; }
+	.gk-infowrap { padding-bottom: 40px; }
+	.gk-feetable.gk-caltable :is(th, td):nth-child(2) { width: auto; }
+	.gk-bookform, .gk-letter-page { margin-left: 24px; margin-right: 24px; }
 }
