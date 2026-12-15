@@ -41,6 +41,10 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/case-freight.webp: A buyer on the phone at a window with containers in a port outside. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/case-motor.webp: An electric motor component on a meeting table beside a spec sheet. Photograph generated for this theme, released under GPL v2 or later.
 
+== Copyright ==
+
+Kaitsugi Academy, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see the Fonts section and assets/fonts). Photographs are generated for this theme.
+
 == Changelog ==
 
 = 1.0.0 =
