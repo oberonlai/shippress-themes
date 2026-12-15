@@ -15,7 +15,7 @@
 <!-- wp:group {"className":"ka-in ka-band__chips","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-in ka-band__chips"><!-- wp:group {"className":"ka-chip ka-chip--supplier ka-chip--big","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-chip ka-chip--supplier ka-chip--big"><!-- wp:paragraph {"className":"ka-chip__l"} -->
-<p class="ka-chip__l"><?php echo esc_html( kaitsugi_academy_t( 'chip_supplier' ) ); ?></p>
+<p class="ka-chip__l"><?php echo esc_html( kaitsugi_academy_t( 'chip_seats' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ka-chip__pic ka-chip__pic--cobalt ka-ic--truck","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-chip__pic ka-chip__pic--cobalt ka-ic--truck"></div>
@@ -29,7 +29,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"ka-chip ka-chip--coach ka-chip--big","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-chip ka-chip--coach ka-chip--big"><!-- wp:paragraph {"className":"ka-chip__l"} -->
-<p class="ka-chip__l"><?php echo esc_html( kaitsugi_academy_t( 'chip_coach' ) ); ?></p>
+<p class="ka-chip__l"><?php echo esc_html( kaitsugi_academy_t( 'chip_rounds' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ka-chip__pic ka-chip__pic--cobalt ka-ic--stopwatch","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-chip__pic ka-chip__pic--cobalt ka-ic--stopwatch"></div>
@@ -43,7 +43,7 @@
 <!-- /wp:group -->
 <!-- wp:group {"className":"ka-chip ka-chip--buyer ka-chip--big","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-chip ka-chip--buyer ka-chip--big"><!-- wp:paragraph {"className":"ka-chip__l"} -->
-<p class="ka-chip__l"><?php echo esc_html( kaitsugi_academy_t( 'chip_buyer' ) ); ?></p>
+<p class="ka-chip__l"><?php echo esc_html( kaitsugi_academy_t( 'chip_minutes' ) ); ?></p>
 <!-- /wp:paragraph -->
 <!-- wp:group {"className":"ka-chip__pic ka-chip__pic--amber ka-ic--tag","layout":{"type":"default"}} -->
 <div class="wp-block-group ka-chip__pic ka-chip__pic--amber ka-ic--tag"></div>
