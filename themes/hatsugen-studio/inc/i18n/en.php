@@ -78,7 +78,7 @@ return array(
 	'fee6_p' => '$380',
 	'fee_col1' => 'Format',
 	'fee_col2' => 'Length',
-	'fee_col3' => 'Price (USD, excl. tax)',
+	'fee_col3' => 'Price (USD)',
 	'fees_h' => 'FORMATS & FEES',
 	'fees_sub' => '_ six formats, plain figures',
 	'fees_note' => 'Fees are in US dollars and exclude tax. Each price is the rehearsal you booked: the time, the people for that format, and what is filmed. Wording help from Priya Raman, when she sits in, is plain language, not legal advice. A fee is not linked to any public result, any headline or any movement in a share price. The thirty-minute briefing call at fourteen days out is free and sits outside this table.',
