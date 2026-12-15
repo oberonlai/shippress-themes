@@ -164,12 +164,15 @@ html.sp-no-motion .hp-hero__panel > * { animation: none; }
 .hp-list li::before { content: ""; position: absolute; left: 0; top: 1em; width: 6px; height: 6px; background: var(--hp-red); }
 
 /* section 4: rank trio */
-.hp-tiers { display: grid; grid-template-columns: 5fr 4fr 3fr; gap: 24px; align-items: end; }
-.hp-tile { display: flex; flex-direction: column; }
+.hp-tiers { display: grid; grid-template-columns: 5fr 4fr 3fr; grid-template-rows: auto auto 1fr; column-gap: 24px; row-gap: 0; align-items: start; }
+.hp-tile { display: grid; grid-row: span 3; grid-template-rows: subgrid; align-content: start; }
+.hp-tile > .hp-photo { align-self: end; }
+.hp-tile > .hp-tile__rank { align-self: end; }
+.hp-tile__rest { display: block; }
 .hp-tile__rank { margin-bottom: 8px; }
 .hp-tile__word { margin: 0; font: 700 .8125rem/1 var(--hp-display); letter-spacing: .08em; text-transform: uppercase; color: var(--hp-ink); }
-.hp-tile__num { display: flex; align-items: center; gap: 12px; margin: 4px 0 0; font: 800 clamp(4.5rem, 9vw, 7.5rem)/.9 var(--hp-display); letter-spacing: -.03em; color: var(--hp-red); }
-.hp-crown { flex: none; width: 28px; height: 28px; align-self: flex-start; margin-top: .35em; color: var(--hp-red); }
+.hp-tile__num { display: flex; flex-direction: column; align-items: flex-start; gap: 6px; margin: 4px 0 0; font: 800 clamp(4.5rem, 9vw, 7.5rem)/.9 var(--hp-display); letter-spacing: -.03em; color: var(--hp-red); }
+.hp-crown { flex: none; width: 32px; height: 32px; margin: 0; color: var(--hp-red); }
 .hp-photo--t1, .hp-photo--t2, .hp-photo--t3 { border-radius: 4px; overflow: hidden; margin-bottom: 16px; }
 .hp-photo--t1 { aspect-ratio: 1 / 1.05; }
 .hp-photo--t2 { aspect-ratio: 1 / .85; }
@@ -282,7 +285,8 @@ html.sp-no-motion .hp-hero__panel > * { animation: none; }
 }
 @media (max-width: 900px) {
 	.hp-hero__panel { padding: 40px 32px 80px; }
-	.hp-tiers { grid-template-columns: 1fr; gap: 56px; }
+	.hp-tiers { grid-template-columns: 1fr; grid-template-rows: none; gap: 56px; }
+	.hp-tile { display: flex; flex-direction: column; grid-row: auto; }
 	.hp-tile .hp-photo { width: 100%; }
 	.hp-two { grid-template-columns: 1fr; }
 }
