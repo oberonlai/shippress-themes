@@ -44,7 +44,13 @@ All photographs are AI-generated for this theme and licensed GPL-2.0-or-later / 
 - assets/images/story-ops.webp (home note: reading a bound proof); GPL-2.0-or-later / CC0
 - assets/images/story-clinic.webp (home note: marking a printout in a café); GPL-2.0-or-later / CC0
 - assets/images/story-coauthors.webp (home note: two co-authors reading aloud); GPL-2.0-or-later / CC0
-- assets/images/demo/n1.webp, n2.webp, n3.webp (sample post images, copies of the photographs above); GPL-2.0-or-later / CC0
+- assets/images/demo/n1.webp (sample post image, copy of story-ops.webp); GPL-2.0-or-later / CC0
+- assets/images/demo/n2.webp (sample post image, copy of story-clinic.webp); GPL-2.0-or-later / CC0
+- assets/images/demo/n3.webp (sample post image, copy of card-read.webp); GPL-2.0-or-later / CC0
+
+== Copyright ==
+
+Genko Coach, Copyright 2026 ShipPress. Licensed GPL-2.0-or-later. Bundled fonts are under the SIL Open Font License 1.1 (assets/fonts/OFL-*.txt). Photographs: see Photographs above.
 
 == Changelog ==
 
