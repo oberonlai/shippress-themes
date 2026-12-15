@@ -45,11 +45,7 @@
 <!-- /wp:heading -->
 <?php
 ob_start(); ?>
-<!-- wp:buttons {"className":"hs-btns"} -->
-<div class="wp-block-buttons hs-btns"><!-- wp:button {"className":"hs-btn hs-btn--paper"} -->
-<div class="wp-block-button hs-btn hs-btn--paper"><a class="wp-block-button__link wp-element-button" href="mailto:studio@hatsugen-studio.example?subject=<?php echo rawurlencode( hatsugen_studio_t( 'forms_booking_subject' ) ); ?>"><?php echo esc_html( hatsugen_studio_t( 'contact_email' ) ); ?></a></div>
-<!-- /wp:button --></div>
-<!-- /wp:buttons -->
+<div class="wp-block-buttons hs-btns"><div class="wp-block-button hs-btn hs-btn--paper"><a class="wp-block-button__link wp-element-button" href="mailto:studio@hatsugen-studio.example?subject=<?php echo rawurlencode( hatsugen_studio_t( 'forms_booking_subject' ) ); ?>"><?php echo esc_html( hatsugen_studio_t( 'contact_email' ) ); ?></a></div></div>
 <?php
 $fallback = ob_get_clean();
 echo shippress_form_slot( array( 'kind' => 'contact', 'fallback' => $fallback ) );
