@@ -1,14 +1,5 @@
 <?php
-/**
- * Kukan Studio: theme strings in English (source dictionary).
- *
- * @package kukan-studio
- */
-
-if ( ! defined( 'ABSPATH' ) ) {
-	exit;
-}
-
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'a_top' => 'Back to top',
 	'about_c1' => 'Every bay, table, and counter in the branch is photographed and counted before a drawing is started. The count is the source and the drawing follows it.',
@@ -113,6 +104,7 @@ return array(
 	'cm_site-no12' => 'SITE 12 · STATION · ROTTERDAM',
 	'contact_email' => 'Email the studio',
 	'cta_book' => 'Book a site walk',
+	'date_fmt' => 'j F Y',
 	'fa_data1' => 'The record we keep is the photo log, the fixture count, and the fascia sheet. Sales and footfall sit outside that file, and we do not ask for them.',
 	'fa_data2' => 'The branch lead and the contacts you name. We keep a copy in the studio for the length of the project and delete it when you tell us the project is closed.',
 	'fa_fees1' => 'One branch is a half day at €1,800. An extra branch, same city and same week, is €950. A walk plus a measured fixture plan is €3,200. Prices are in euro and exclude VAT and travel outside the EU.',
@@ -233,6 +225,7 @@ return array(
 	'hero_h1b' => 'Studio',
 	'hero_lead' => 'Every branch opens like the first. We walk the site with you before the doors open, then hand back one plan for the next twelve.',
 	'hero_link' => 'See how a walk runs',
+	'k25d359fb' => 'walk@kukan-studio.example',
 	'nav_faq' => 'FAQ',
 	'nav_fees' => 'Fees',
 	'nav_fixtures' => 'Fixtures',
@@ -323,6 +316,7 @@ return array(
 	'sd_s10' => 'Walked 30 Sep 2026',
 	'sd_s11' => 'Walked 21 Oct 2026',
 	'sd_s12' => 'Walked 18 Nov 2026',
+	'search_results' => 'Search results for: %s',
 	'sites_e' => 'Five branches since September',
 	'sites_fxline' => 'Station, pop-up, flagship, mall, and outlet: the branches walked since September.',
 	'sites_h' => 'Sites walked',
