@@ -150,7 +150,7 @@ Grain: one shared texture `assets/img/grain.webp` (≤40 KB, 400×400 tile, gene
 
 ### Type (font_direction: serif)
 - Latin display: **Fraunces** (variable, opsz/wght; ship 600–900 woff2 latin subset). Latin body/UI: **Source Sans 3** (400, 600, 700).
-- zh-TW headings: `"Fraunces", "Noto Serif TC", serif` (Noto Serif TC 700 subset, 明體). ja headings: `"Fraunces", "Noto Serif JP", serif` (Noto Serif JP 700 subset).
+- zh-TW headings: `"Fraunces", "Noto Serif TC", serif` (Noto Serif TC 700 subset, Mincho/Ming style). ja headings: `"Fraunces", "Noto Serif JP", serif` (Noto Serif JP 700 subset).
 - Body stacks: en/fr/de `"Source Sans 3", system-ui, sans-serif`; zh-TW `"Source Sans 3", "PingFang TC", "Microsoft JhengHei", sans-serif`; ja `"Source Sans 3", "Hiragino Sans", "Yu Gothic", sans-serif`. Body stacks contain no bundled zh/ja font (repo gate).
 - All loaded via theme.json `fontFamilies` + `fontFace` (editor = front end), with zh-TW/ja subsets built the Hokuto/Hada way. Copy shared/inc/editor-lang.php → inc/editor-lang.php and require it (the theme uses `:lang()`).
 - Scale (theme.json fontSizes): xs 0.75rem (labels, caps, ls 1px) · sm 0.875rem (dash category 700, tok f 14px) · base 1rem/1.8 (tok b prose 1.8) · md 1.25rem (H3, Fraunces 800, tok b 20px 900 → 800 in Fraunces) · lg 1.875rem (H2, Fraunces 700, tok b 30px) · xl 2.75rem (page titles) · xxl **4.5rem** (hero H1; max ≥4.25rem ✓).

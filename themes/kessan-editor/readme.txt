@@ -28,6 +28,19 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 All photographs are generated for this theme and released under GPL v2 or later.
 
+* assets/images/hero-spread.webp: An open printed report spread covered in pencil marks and sticky flags, with a pencil lying across it. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/hero-proofs.webp: A stack of loose proof pages held by a bulldog clip on a grey desk in side light. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/hero-bound.webp: Close view of the spine and fore-edge of a freshly bound report lying on a desk. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/hero-hands.webp: Hands holding a pencil over a printed table of figures, with a ruler beside it. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/cover-01.webp: A plain bound report cover in deep slate board with a blind-embossed line, standing upright. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/cover-02.webp: A plain bound report cover in pale stone with a thin ink stripe, standing upright. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/cover-03.webp: A plain bound report cover in muted sage linen, standing upright. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/cover-04.webp: A plain bound report cover in warm grey with a small debossed square, standing upright. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/problem-draft.webp: A thick ring-bound printed draft with dozens of coloured sticky tabs on a meeting table. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/method-desk.webp: An editor seen from the shoulders down reading a printed proof at a wooden desk beside a window. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/band-press.webp: Printed sheets coming off an offset press in a print shop. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/portrait-editor.webp: A woman in her forties, the principal editor, seated at a desk with proofs and looking calmly off camera. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/grain.webp: Film-grain paper texture tile, generated procedurally for this theme (noise only), released under GPL v2 or later.
 
 == Copyright ==
 
