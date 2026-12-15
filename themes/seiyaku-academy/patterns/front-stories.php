@@ -15,21 +15,21 @@
 <!-- /wp:heading --><!-- wp:group {"className":"sy-facts","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-facts"><!-- wp:group {"className":"sy-fact","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fact"><!-- wp:paragraph {"className":"sy-fact__n sp-reveal sp-count"} -->
-<p class="sy-fact__n sp-reveal sp-count"><?php echo esc_html( seiyaku_academy_t( 'kc9f0f895' ) ); ?></p>
+<p class="sy-fact__n sp-reveal sp-count"><?php echo esc_html( seiyaku_academy_t( 'kfact0001' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-fact__c"} -->
-<p class="sy-fact__c"><?php echo esc_html( seiyaku_academy_t( 'k099af5c9' ) ); ?></p>
+<p class="sy-fact__c"><?php echo esc_html( seiyaku_academy_t( 'kfact0002' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-fact","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fact"><!-- wp:paragraph {"className":"sy-fact__n sp-reveal sp-count"} -->
-<p class="sy-fact__n sp-reveal sp-count"><?php echo esc_html( seiyaku_academy_t( 'k9872ed9f' ) ); ?></p>
+<p class="sy-fact__n sp-reveal sp-count"><?php echo esc_html( seiyaku_academy_t( 'kfact0003' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-fact__c"} -->
-<p class="sy-fact__c"><?php echo esc_html( seiyaku_academy_t( 'kd396cebb' ) ); ?></p>
+<p class="sy-fact__c"><?php echo esc_html( seiyaku_academy_t( 'kfact0004' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-fact","layout":{"type":"default"}} -->
 <div class="wp-block-group sy-fact"><!-- wp:paragraph {"className":"sy-fact__n sp-reveal sp-count"} -->
-<p class="sy-fact__n sp-reveal sp-count"><?php echo esc_html( seiyaku_academy_t( 'k3416a75f' ) ); ?></p>
+<p class="sy-fact__n sp-reveal sp-count"><?php echo esc_html( seiyaku_academy_t( 'kfact0005' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-fact__c"} -->
-<p class="sy-fact__c"><?php echo esc_html( seiyaku_academy_t( 'k50bc7f3c' ) ); ?></p>
+<p class="sy-fact__c"><?php echo esc_html( seiyaku_academy_t( 'kfact0006' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"sy-cards sp-stagger","layout":{"type":"default"}} -->

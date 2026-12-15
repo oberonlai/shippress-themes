@@ -32,7 +32,6 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/faculty-table.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/hero-redline-room.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/live-session.webp: photograph generated for this theme, released under GPL v2 or later.
-* assets/images/playbook-open.old.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/playbook-open.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/problem-spreadsheet.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/story-brightwater.webp: photograph generated for this theme, released under GPL v2 or later.
