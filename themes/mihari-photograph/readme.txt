@@ -38,6 +38,13 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/band-colonnade.webp: Long concrete colonnade with raking light and rhythmic shadows. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/portrait-photographer.webp: Photographer at a large-format view camera on a rooftop, face hidden. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/fees-lightbox.webp: Colour negatives in sleeves on a lightbox beside a loupe. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/process-scout.webp: Tape measure and notebook on a concrete ledge in an empty interior. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/about-studio.webp: Studio wall of pinned grey work prints, long table and north light. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/work-housing.webp: Mid-rise housing facade with loggias, frontal view under overcast noon. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/work-joinery.webp: Close detail of timber joinery and a steel bolt plate. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/journal-models.webp: White card architectural models on an office table in window light. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/contact-door.webp: Plain timber door set in a pale brick wall on a quiet street. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/newsletter-prints.webp: Stack of matted photographic prints interleaved with tissue paper on a table. Photograph generated for this theme, released under GPL v2 or later.
 
 == Copyright ==
 
