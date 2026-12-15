@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns (semantic keys; the other locales mirror them). */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'a1' => 'One sixty-minute session each week, the writing you do between sessions, and a chapter read every second week. Six authors are in the window; the session is yours alone. Windows run twelve weeks, three times a year, in January, May and September.',
 	'a2' => 'Clara Duval, on the bench, talks through publisher, hybrid and self-publishing paths. That conversation is advice about routes, not legal advice, and it is not a placement with any house. The studio does not promise publication. Coaching stays on the manuscript.',
@@ -69,6 +69,7 @@ return array(
 	'contact_email' => 'Email the studio',
 	'cta' => 'Book a draft call',
 	'cta_arrow' => 'Book a draft call →',
+	'date_fmt' => 'j F Y',
 	'drawer_cap' => 'A half-open drawer and a folder of chapters.',
 	'drawer_h' => 'Pages that already exist',
 	'drawer_p1' => 'Most manuscripts that reach Genko Coach have already been written once. They sit in a drawer as a folder of chapters, a shared document left unopened, or a stack of pages marked in pencil. Founders, operators and consultants start them between quarters and then stop, because a business book asks for a shape the working week does not give. The pages are usually further along than the author thinks. What is missing is a map: which chapter carries the argument, which one repeats it, and which one was written for a meeting that is already over.',
@@ -379,6 +380,7 @@ return array(
 	'read_story' => 'Read the story →',
 	's_btn' => 'Search',
 	's_label' => 'Search',
+	'search_results' => 'Search results for: %s',
 	'site_title' => 'Genko Coach',
 	'tab_all' => 'All',
 	'tab_book' => 'Book',
