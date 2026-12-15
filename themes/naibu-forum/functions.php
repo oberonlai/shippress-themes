@@ -1,0 +1,65 @@
+<?php
+/**
+ * Naibu Forum: functions and definitions.
+ *
+ * @package naibu-forum
+ */
+
+if ( ! defined( 'ABSPATH' ) ) {
+	exit;
+}
+
+require_once get_template_directory() . '/inc/demo-import.php';
+require_once get_template_directory() . '/inc/i18n.php';
+require_once get_template_directory() . '/inc/editor-lang.php';
+require_once get_template_directory() . '/inc/shippress-forms.php';
+
+define( 'NAIBU_FORUM_VERSION', wp_get_theme()->get( 'Version' ) );
+
+/**
+ * Theme supports and editor styles. WooCommerce support is declared either way; without the plugin it does nothing.
+ */
+function naibu_forum_setup() {
+	add_theme_support( 'wp-block-styles' );
+	add_theme_support( 'editor-styles' );
+	add_theme_support( 'responsive-embeds' );
+	add_theme_support( 'post-thumbnails' );
+	add_theme_support( 'woocommerce' );
+	add_editor_style( 'style.css' );
+	add_editor_style( 'assets/sp-scroll.css' );
+}
+add_action( 'after_setup_theme', 'naibu_forum_setup' );
+
+/**
+ * Front-end styles and scripts. The scroll script loads in the head, not deferred, so the hidden states only exist once
+ * it ran.
+ */
+function naibu_forum_enqueue() {
+	wp_enqueue_style( 'naibu-forum-sp-scroll', get_theme_file_uri( 'assets/sp-scroll.css' ), array(), NAIBU_FORUM_VERSION );
+	wp_enqueue_style( 'naibu-forum-style', get_stylesheet_uri(), array( 'naibu-forum-sp-scroll' ), NAIBU_FORUM_VERSION );
+	wp_enqueue_script( 'naibu-forum-sp-scroll', get_theme_file_uri( 'assets/sp-scroll.js' ), array(), NAIBU_FORUM_VERSION, false );
+}
+add_action( 'wp_enqueue_scripts', 'naibu_forum_enqueue' );
+
+/**
+ * Pattern category.
+ */
+function naibu_forum_pattern_categories() {
+	register_block_pattern_category(
+		'naibu-forum',
+		array(
+			'label'       => __( 'Naibu Forum', 'naibu-forum' ),
+			'description' => __( 'Sections for a members\' association home page: framed photo window with a stats row, notice feed, tonal membership pair, chapter portrait strip, ring ledger, a briefing day, parallax band, stories, questions and the Thursday notice.', 'naibu-forum' ),
+		)
+	);
+}
+add_action( 'init', 'naibu_forum_pattern_categories' );
+
+/* body class page-{slug} for singular pages (used for per-page footer tweaks) */
+function naibu_forum_body_class( $classes ) {
+	if ( is_page() ) {
+		$classes[] = 'page-' . sanitize_html_class( get_post_field( 'post_name', get_queried_object_id() ) );
+	}
+	return $classes;
+}
+add_filter( 'body_class', 'naibu_forum_body_class' );
