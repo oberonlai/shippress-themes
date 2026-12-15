@@ -47,6 +47,7 @@ return array(
 	'chip_finance' => 'FINANCE',
 	'chip_s1' => 'MOQ 20 t',
 	'chip_s2' => 'MOQ 15 t',
+	'chip_since' => 'since 2017',
 	'chip_supplier' => 'SUPPLIER',
 	'co_eyebrow' => 'Coaches',
 	'co_h2' => 'The people at the table',

@@ -26,7 +26,7 @@
 <div class="wp-block-group ka-chip__pic ka-chip__pic--cobalt ka-ic--stopwatch"></div>
 <!-- /wp:group -->
 <!-- wp:paragraph {"className":"ka-chip__v"} -->
-<p class="ka-chip__v"><span class="ka-o">since</span><span class="ka-s"> / </span><span class="ka-w">2017</span></p>
+<p class="ka-chip__v"><span class="ka-w"><?php echo esc_html( kaitsugi_academy_t( 'chip_since' ) ); ?></span></p>
 <!-- /wp:paragraph -->
 <!-- wp:paragraph {"className":"ka-chip__b"} -->
 <p class="ka-chip__b"><?php echo esc_html( kaitsugi_academy_t( 'chip_c3' ) ); ?></p>
