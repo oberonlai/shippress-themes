@@ -148,7 +148,7 @@ Every inner page: S1 mini product-grid head (except legal/thanks/newsletter/note
 | `muted` | #6B6590 | — | ref grey #878787 role — dates, captions on light |
 | `rule` | #C9BEF0 | — | ref #D9D9D9 dotted divider role |
 
-**Why the hue changes from the reference pink:** the plan row fixes palette 菫 `#6C3CE1` (vivid violet on night) and a pink retail palette would collide with the industry's B2B tone; we keep the reference's **relations and ratios** (one saturated brand colour ~25%, a lighter tint for dots, a deep shade for words, white ground, near-black poster ground). Contrast: white on `#6C3CE1` 6.2:1; `#3A1E96` on `#F4F1FF` 10.4:1; `#0D0A1C` on `#C8F542` 15.8:1; `#B49CF5` on night 8.3:1; `#6C3CE1` on night only for ≥24px decorative/large text (3.1:1).
+**Why the hue changes from the reference pink:** the plan row fixes the "sumire" (violet) palette `#6C3CE1` (vivid violet on night) and a pink retail palette would collide with the industry's B2B tone; we keep the reference's **relations and ratios** (one saturated brand colour ~25%, a lighter tint for dots, a deep shade for words, white ground, near-black poster ground). Contrast: white on `#6C3CE1` 6.2:1; `#3A1E96` on `#F4F1FF` 10.4:1; `#0D0A1C` on `#C8F542` 15.8:1; `#B49CF5` on night 8.3:1; `#6C3CE1` on night only for ≥24px decorative/large text (3.1:1).
 First-screen saturated target 38–45%, **cap 55%**. Never fall back to beige/grey.
 
 ### Type (font_direction = sans)
