@@ -11,7 +11,8 @@
 <!-- wp:group {"tagName":"section","align":"full","anchor":"coach","className":"gk-sec gk-coach","layout":{"type":"default"}} -->
 <section id="coach" class="wp-block-group alignfull gk-sec gk-coach"><!-- wp:group {"className":"gk-coach__grid","layout":{"type":"default"}} -->
 <div class="wp-block-group gk-coach__grid"><!-- wp:group {"className":"gk-coach__panel sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
-<div class="wp-block-group gk-coach__panel sp-reveal sp-reveal--up"><!-- wp:group {"className":"gk-sheet gk-sheet--coach","layout":{"type":"default"}} -->
+<div class="wp-block-group gk-coach__panel sp-reveal sp-reveal--up"><!-- wp:group {"className":"gk-coach__stick","layout":{"type":"default"}} -->
+<div class="wp-block-group gk-coach__stick"><!-- wp:group {"className":"gk-sheet gk-sheet--coach","layout":{"type":"default"}} -->
 <div class="wp-block-group gk-sheet gk-sheet--coach"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"gk-window"} -->
 <figure class="wp-block-image size-full gk-window"><img src="<?php echo genko_coach_img( 'coach-ilse.webp' ); ?>" alt="<?php echo genko_coach_a( 'alt_p09' ); ?>"/></figure>
 <!-- /wp:image -->
@@ -28,6 +29,7 @@
 <!-- wp:paragraph {"className":"gk-pairline gk-ring gk-pairline--coach"} -->
 <p class="gk-pairline gk-ring gk-pairline--coach"><?php echo esc_html( genko_coach_t( 'coach_pair_line' ) ); ?></p>
 <!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group -->
 
 <!-- wp:group {"className":"gk-coach__text sp-reveal sp-reveal--up","layout":{"type":"default"}} -->
