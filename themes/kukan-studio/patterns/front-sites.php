@@ -24,63 +24,83 @@
 <div class="wp-block-group kk-strip__g"><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
 <figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-station.webp' ); ?>" alt="<?php echo kukan_studio_a( 'alt_p05' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s12' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s12' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
 <figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-popup.webp' ); ?>" alt="<?php echo kukan_studio_a( 'alt_p06' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s11' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s11' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
 <figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-flagship.webp' ); ?>" alt="<?php echo kukan_studio_a( 'alt_p07' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s10' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s10' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
 <figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-mall.webp' ); ?>" alt="<?php echo kukan_studio_a( 'alt_p08' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s09' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s09' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
 <figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-outlet.webp' ); ?>" alt="<?php echo kukan_studio_a( 'alt_p09' ); ?>"/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s08' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s08' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-strip__g","layout":{"type":"default"}} -->
-<div class="wp-block-group kk-strip__g" aria-hidden="true"><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
+<div class="wp-block-group kk-strip__g"><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
-<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-station.webp' ); ?>" alt="Station kiosk in early morning with commuters as small blurred figures."/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-station.webp' ); ?>" alt=""/></figure>
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s12' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s12' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
-<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-popup.webp' ); ?>" alt="Plywood pop-up of modular cubes standing inside a covered shopping arcade."/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-popup.webp' ); ?>" alt=""/></figure>
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s11' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s11' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
-<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-flagship.webp' ); ?>" alt="Double-height flagship interior with an open stair and wall bays of shelving."/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-flagship.webp' ); ?>" alt=""/></figure>
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s10' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s10' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
-<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-mall.webp' ); ?>" alt="Mall shop unit with the shutter half raised and work lights on inside."/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-mall.webp' ); ?>" alt=""/></figure>
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s09' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s09' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --><!-- wp:group {"className":"kk-stile","layout":{"type":"default"}} -->
 <div class="wp-block-group kk-stile"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"kk-stile__img"} -->
-<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-outlet.webp' ); ?>" alt="Long outlet aisle lined with garment rails and low display tables."/></figure>
-<!-- /wp:image --><!-- wp:paragraph {"className":"kk-chip"} -->
+<figure class="wp-block-image size-full kk-stile__img"><img src="<?php echo kukan_studio_img( 'site-outlet.webp' ); ?>" alt=""/></figure>
+<!-- /wp:image --><!-- wp:paragraph {"className":"kk-stile__d"} -->
+<p class="kk-stile__d"><?php echo esc_html( kukan_studio_t( 'sd_s08' ) ); ?></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"kk-chip"} -->
 <p class="kk-chip"><?php echo esc_html( kukan_studio_t( 'chip_s08' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
