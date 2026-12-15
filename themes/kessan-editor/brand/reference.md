@@ -1,4 +1,4 @@
-# Reference notes — Kessan Editor (draft; "ours" column filled at build)
+# Reference notes — Kessan Editor (ours column filled at spec)
 Industry: independent annual-report editor for listed-company boards. Track personal-brand, archetype card-mosaic, hero collage / on-solid-panel / card-row.
 
 Primary: https://www.iwanami.co.jp/ — a long-established book publisher. Why: a quiet ink-and-grain palette, serif section titles, a cover shelf with soft-shadowed covers on grey mats, and a paper-grain page ground. The nearest real-world match for an editor who sells finished printed books.
@@ -15,4 +15,11 @@ Hero (iwanami): five-slide strip of poster banners, centred 720x400 slide with d
 None on the reference besides Swiper slide transition (0.3s ease) and 0.2s image hover. Ours: sp-stagger on cover cards, sp-reveal--up on band cards, sp-parallax on the grain band photo.
 
 Screenshots: ref/iwanami-first-2.png, ref/scroll-iwanami-{900,1800,2700,3600}.png, ref/heibon-first.png, ref/scroll-heibon-{900,1800}.png. Tokens: reference-tokens.md.
-Ours column (to fill at build): T1 = ?, T2 = ?, T3 = ?.
+## Ours (finished mapping, see design-spec.md)
+| Reference | Ours (home) | Ours (inner pages) |
+|---|---|---|
+| T1 cover-mat card + docked date tab (iwanami new releases) | hero card row: 4 report covers on 120px #E9E9E9 mats, "Print 04 Dec" tabs; problem-block draft mat | About, Services, Reports (8 cards), Languages (5 editions), Notes archive |
+| T2 grain hump band, radius 200 (iwanami talk of the town) | "Reports that went to print": report+pencil icon between 320px hairlines, white radius-20 case card, band-press photo with sp-parallax 8%, sp-count figures | About, Method, Fees, Reports, Contact |
+| T3 dome-tab pair (iwanami news/events) | Notes / Print calendar half-discs over a 3x2 sheet of dated notes | Notes archive, Fees (Single / Retainer), Booking |
+| Support: navy title bar + series list (heibonsha) | ink #2C2A28 title bar above the fee list | Fees, Booking, Services series list |
+| Hero: centred lit slide + dimmed neighbours + release shelf | three-equal-column film-grain collage, lit centre spread (sp-parallax 6%), ink name panel, card row | — |
