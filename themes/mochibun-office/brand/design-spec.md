@@ -211,7 +211,7 @@ Row hex `#F5B400` is not used: the reference value `#FFA900` wins under the simi
 
 - Latin display: **Newsreader** (variable, 400–700, opsz) — headings at 700 to keep Workman's heavy-weight contrast (tok-b).
 - Latin body / UI: **Karla** (400, 500, 700) — tok-b body is a humanist sans (Lato); Karla keeps that.
-- zh-TW headings: `"Newsreader", "Noto Serif TC", serif` (明體, bundled subset); ja headings: `"Newsreader", "Noto Serif JP", serif` (bundled subset).
+- zh-TW headings: `"Newsreader", "Noto Serif TC", serif` (Ming/Mincho serif, bundled subset); ja headings: `"Newsreader", "Noto Serif JP", serif` (bundled subset).
 - zh-TW body: `"Karla", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif` (system Chinese, **no** bundled zh family, no JP font). ja body: `"Karla", "Hiragino Sans", "Yu Gothic", "Noto Sans CJK JP", sans-serif`.
 - All faces via **theme.json `fontFamilies` + `fontFace`** (Newsreader, Karla, Noto Serif TC subset, Noto Serif JP subset) so editor and front end match; `:lang()` rules → copy `shared/inc/editor-lang.php`. Subset with the Hokuto/Hada workaround.
 - Scale (theme.json fontSizes): small 0.875rem · base 1.125rem (tok-b 17.78px) · medium 1.25rem (tile captions, tok-b ~20px) · large 1.75rem · x-large 2.75rem · xx-large 3.25rem · **huge 4.5rem** (H1; max ≥4.25rem ✔).
