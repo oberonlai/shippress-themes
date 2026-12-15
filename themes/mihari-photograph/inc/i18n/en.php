@@ -1,5 +1,5 @@
 <?php
-/** en strings of the theme's patterns. */
+/** en strings of the theme's patterns (keys are hashes of the English text). */
 return array(
 	'a_top' => 'Back to top',
 	'ab_cap' => 'Mira Hallett — view camera, Northmere',
@@ -93,6 +93,7 @@ return array(
 	'ct_form_h' => 'Send an enquiry',
 	'ct_label' => 'Enquiries',
 	'cta_enquire' => 'Enquire',
+	'date_fmt' => 'j F Y',
 	'dy1' => 'We are on site before the street is busy. At 05:40 the camera stands on the tripod in the empty plaza, long shadows across the stone, the building still quiet. This is the exterior plate: soft overcast light, true verticals, and no one posed in the frame. We make it while the shadows are still long and the rooms indoors are not yet needed.',
 	'dy1_h' => 'First light',
 	'dy1_t' => '05:40',
@@ -182,6 +183,7 @@ return array(
 	'jr_h_cat' => 'Filed under',
 	'jr_intro' => 'The journal is the archive of case stories and field notes from the studio. It is filed by category and by tag.',
 	'jr_label' => 'Case stories and field notes',
+	'k4e464a24' => 'studio@mihari-photograph.example',
 	'lic_ex' => 'Harbour Library, Northmere, 2021, Mihari Photograph',
 	'lic_ex_cap' => 'The credit line, as set beside a plate',
 	'lic_ex_h' => 'Example',
@@ -281,6 +283,7 @@ return array(
 	's_n2' => '21',
 	's_n3' => '9',
 	's_n4' => '12',
+	'search_results' => 'Search results for: %s',
 	'st_cap' => 'Shot list — Harbour Library, Northmere — 2021',
 	'st_label' => '01 — The story',
 	'st_p1' => 'In 2021 Priya Natarajan, partner at Natarajan Lowe Architects, wrote about Harbour Library. The building was finished and sitting at the water, but the practice portfolio still mixed 40 phone snaps with renders. A competition board was due, and the three uses — portfolio, website, board — did not look like the same office. She asked Mihari to photograph the library as one set of plates.',
