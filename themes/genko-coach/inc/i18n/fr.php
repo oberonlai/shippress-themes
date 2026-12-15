@@ -122,6 +122,7 @@ return array(
 	'hero_lead' => 'Des fenêtres de coaching de douze semaines pour les fondateurs, dirigeants et consultants qui écrivent leur premier livre. Une coach, six auteurs par fenêtre, et un plan que vous pouvez garder sur votre bureau.',
 	'home_go' => 'Retour à la page d’accueil',
 	'info_k1' => 'Prochaine fenêtre',
+	'fact_k1' => 'Prochaine fenêtre',
 	'info_k2' => 'Places',
 	'info_k3' => 'Première étape',
 	'info_v2' => '6 auteurs par fenêtre',

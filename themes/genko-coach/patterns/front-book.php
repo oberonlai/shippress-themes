@@ -21,7 +21,7 @@
 
 <!-- wp:group {"className":"gk-book__facts","layout":{"type":"default"}} -->
 <div class="wp-block-group gk-book__facts"><!-- wp:paragraph {"className":"gk-fact"} -->
-<p class="gk-fact"><span><?php echo esc_html( genko_coach_t( 'info_k1' ) ); ?></span> <?php echo esc_html( genko_coach_t( 'next_window' ) ); ?></p>
+<p class="gk-fact"><span><?php echo esc_html( genko_coach_t( 'fact_k1' ) ); ?></span> <?php echo esc_html( genko_coach_t( 'next_window' ) ); ?></p>
 <!-- /wp:paragraph -->
 
 <!-- wp:paragraph {"className":"gk-fact"} -->

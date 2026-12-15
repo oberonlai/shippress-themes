@@ -122,6 +122,7 @@ return array(
 	'hero_lead' => 'Zwölfwöchige Coaching-Fenster für Gründerinnen, Führungskräfte und Beraterinnen, die ihr erstes Buch schreiben. Eine Coachin, sechs Autorinnen und Autoren pro Fenster und ein Plan, den Sie auf dem Schreibtisch behalten können.',
 	'home_go' => 'Zurück zur Startseite',
 	'info_k1' => 'Nächstes Fenster',
+	'fact_k1' => 'Nächstes Fenster',
 	'info_k2' => 'Plätze',
 	'info_k3' => 'Erster Schritt',
 	'info_v2' => '6 Autorinnen und Autoren pro Fenster',

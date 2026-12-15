@@ -122,6 +122,7 @@ return array(
 	'hero_lead' => 'Twelve-week coaching windows for founders, operators and consultants writing their first book. One coach, six authors per window, and a plan you can keep on your desk.',
 	'home_go' => 'Back to the home page',
 	'info_k1' => 'Next window',
+	'fact_k1' => 'Next window',
 	'info_k2' => 'Seats',
 	'info_k3' => 'First step',
 	'info_v2' => '6 authors per window',
