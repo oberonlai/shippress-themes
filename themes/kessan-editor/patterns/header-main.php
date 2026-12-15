@@ -14,7 +14,9 @@
 <div class="wp-block-group ke-brand"><!-- wp:html -->
 <svg class="ke-brand__pencil" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true" focusable="false"><path d="M4 20l1-4L16 5l3 3L8 19z M14 7l3 3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>
 <!-- /wp:html --><!-- wp:site-title {"level":0,"className":"ke-brand__t"} /--></div>
-<!-- /wp:group --><!-- wp:navigation {"overlayMenu":"mobile","className":"ke-nav","layout":{"type":"flex","orientation":"horizontal","justifyContent":"center"}} /--></div>
+<!-- /wp:group --><!-- wp:html -->
+<span class="ke-lang" aria-label="Language">EN</span>
+<!-- /wp:html --><!-- wp:navigation {"overlayMenu":"mobile","className":"ke-nav","layout":{"type":"flex","orientation":"horizontal","justifyContent":"center"}} /--></div>
 <!-- /wp:group --><!-- wp:group {"align":"full","className":"ke-bar","layout":{"type":"default"}} -->
 <div class="wp-block-group alignfull ke-bar"><!-- wp:group {"className":"ke-in ke-bar__in","layout":{"type":"default"}} -->
 <div class="wp-block-group ke-in ke-bar__in"><!-- wp:paragraph {"className":"ke-bar__l"} -->

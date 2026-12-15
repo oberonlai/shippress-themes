@@ -32,8 +32,8 @@
 <!-- /wp:image --></div>
 <!-- /wp:group --><!-- wp:group {"className":"ke-in ke-figs","layout":{"type":"default"}} -->
 <div class="wp-block-group ke-in ke-figs"><!-- wp:group {"className":"ke-fig","layout":{"type":"default"}} -->
-<div class="wp-block-group ke-fig"><!-- wp:paragraph {"className":"ke-fig__n sp-count"} -->
-<p class="ke-fig__n sp-count">64</p>
+<div class="wp-block-group ke-fig"><!-- wp:paragraph {"className":"ke-fig__n"} -->
+<p class="ke-fig__n">92 → 64</p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"ke-fig__l"} -->
 <p class="ke-fig__l"><?php echo esc_html( kessan_editor_t( 'fig1_l' ) ); ?></p>
 <!-- /wp:paragraph --></div>
