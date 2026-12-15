@@ -15,11 +15,9 @@
 <p class="sy-cta__t"><a href="/contact/"><?php echo esc_html( saiyo_partners_t( 'cta_t' ) ); ?><svg class="sy-arrow" viewBox="0 0 28 28" width="28" height="28" aria-hidden="true"><path d="M7 21 21 7M10 7h11v11" fill="none" stroke="currentColor" stroke-width="3"/></svg></a></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cta__s"} -->
 <p class="sy-cta__s"><span><?php echo esc_html( saiyo_partners_t( 'cta_s' ) ); ?></span></p>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-cta__addr"} -->
+<p class="sy-cta__addr"><?php echo esc_html( saiyo_partners_t( 'final_p' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
-<!-- /wp:group --><!-- wp:group {"className":"sy-in sy-final__addr","layout":{"type":"default"}} -->
-<div class="wp-block-group sy-in sy-final__addr"><!-- wp:paragraph {"className":"sy-final__p"} -->
-<p class="sy-final__p"><?php echo esc_html( saiyo_partners_t( 'final_p' ) ); ?></p>
-<!-- /wp:paragraph --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->
