@@ -445,3 +445,21 @@ em { font-style: italic; }
 .hs-rail__date { text-transform: uppercase; }
 .hs-sec--band .hs-in--wide { padding-bottom: 36px; }
 .hs-sec--coaches .hs-in--wide { padding-bottom: 56px; }
+
+/* ===== Languages: zh-TW / ja use a bundled Noto Serif subset for display text (CJK only; Latin and figures stay in Instrument Serif / Source Sans 3); fr / de get hyphenation and shorter display sizes ===== */
+:root:lang(zh) {
+	--wp--preset--font-family--display: "Instrument Serif", "Noto Serif TC", "Noto Serif CJK TC", serif;
+	--wp--preset--font-family--body: "Source Sans 3", "PingFang TC", "Microsoft JhengHei", "Noto Sans CJK TC", sans-serif;
+}
+:root:lang(ja) {
+	--wp--preset--font-family--display: "Instrument Serif", "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+	--wp--preset--font-family--body: "Source Sans 3", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", Meiryo, sans-serif;
+}
+:is(:lang(zh), :lang(ja)) body { line-height: 1.85; letter-spacing: 0.03em; line-break: strict; }
+:lang(ja) :is(h1, h2, h3, p, li) { word-break: auto-phrase; }
+:is(:lang(zh), :lang(ja)) :is(.hs-h1, .hs-h1--inner, .hs-h1--page) { font-size: clamp(2.2rem, 7vw, 5.5rem); line-height: 1.2; letter-spacing: 0.02em; }
+:is(:lang(zh), :lang(ja)) :is(h2, h3, .hs-fee__n, .hs-faq__item summary, .hs-pcard__hh) { line-height: 1.4; letter-spacing: 0.03em; }
+:is(:lang(zh), :lang(ja)) :is(.hs-fee__p, .hs-fee__n) { font-size: 1.5rem; }
+:is(:lang(fr), :lang(de)) :is(p, h1, h2, h3, li, summary) { hyphens: auto; overflow-wrap: break-word; }
+:is(:lang(fr), :lang(de)) :is(.hs-h1, .hs-h1--inner, .hs-h1--page) { font-size: clamp(2rem, 7vw, 5.5rem); }
+:lang(de) :is(h2, .hs-faq__item summary) { font-size: clamp(1.35rem, 1.05rem + 1.2vw, 2rem); }

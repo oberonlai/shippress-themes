@@ -21,6 +21,8 @@ Contact and newsletter forms use an optional form slot: Contact Form 7 or WPForm
 
 * Instrument Serif (OFL 1.1): headings, clock numerals, card titles and prices, regular and italic, Latin subset.
 * Source Sans 3 (OFL 1.1): body text, labels, navigation, slot bars and buttons, variable, Latin subset.
+* Noto Serif TC (OFL 1.1): display text on zh-TW pages, subset to the characters used.
+* Noto Serif JP (OFL 1.1): display text on ja pages, subset to the characters used.
 
 == Images ==
 
