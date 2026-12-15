@@ -1,6 +1,6 @@
 # Reference — Kukan Studio (draft; "our version" column filled after the build)
 
-Primary: https://shibuya109.jp/ (SHIBUYA109 — bold-colour Japanese retail complex site; planned reference parco.jp returned a maintenance page (503) on 2026-12-15 so was not usable)
+Primary: https://shibuya109.jp/ (SHIBUYA109 — bold-colour Japanese retail complex site; planned reference (a major retail-mall brand site) returned a maintenance page (503) on 2026-12-15 so was not usable)
 Screens: ref/s109-0.png (first screen), ref/s109-900.png, ref/s109-1800.png, ref/s109-2700.png, ref/s109-3600.png, ref/s109-4500.png, ref/scroll-s109-mask-before.png, ref/scroll-s109-mask-after.png
 Tokens: reference-tokens.md. IMAGERY: photo.
 
