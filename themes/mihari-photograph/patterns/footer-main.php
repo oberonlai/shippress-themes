@@ -38,8 +38,8 @@
 <!-- /wp:group --><!-- wp:group {"className":"mp-in mp-foot__bar","layout":{"type":"default"}} -->
 <div class="wp-block-group mp-in mp-foot__bar"><!-- wp:paragraph {"className":"mp-foot__c"} -->
 <p class="mp-foot__c"><?php echo esc_html( mihari_photograph_t( 'foot_copy' ) ); ?></p>
-<!-- /wp:paragraph --><!-- wp:html -->
-<a class="mp-top" href="#top" aria-label="<?php echo mihari_photograph_a( 'a_top' ); ?>"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12l7-7 7 7" fill="none" stroke="currentColor" stroke-width="1"/></svg></a>
-<!-- /wp:html --></div>
+<!-- /wp:paragraph --><!-- wp:paragraph {"className":"mp-top"} -->
+<p class="mp-top"><a href="#top"><?php echo esc_html( mihari_photograph_t( 'a_top' ) ); ?></a></p>
+<!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
 <!-- /wp:group -->
