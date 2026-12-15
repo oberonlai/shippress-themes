@@ -69,11 +69,9 @@
 <div class="wp-block-group sy-bar__run"><!-- wp:paragraph {"className":"sy-names"} -->
 <p class="sy-names"><span><?php echo esc_html( saiyo_partners_t( 'logo0' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo1' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo2' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo3' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo4' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo5' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo6' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo7' ) ); ?></span></p>
 <!-- /wp:paragraph --></div>
-<!-- /wp:group --><!-- wp:group {"className":"sy-bar__run","layout":{"type":"default"}} -->
-<div class="wp-block-group sy-bar__run" aria-hidden="true"><!-- wp:paragraph {"className":"sy-names"} -->
-<p class="sy-names" aria-hidden="true"><span><?php echo esc_html( saiyo_partners_t( 'logo0' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo1' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo2' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo3' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo4' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo5' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo6' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo7' ) ); ?></span></p>
-<!-- /wp:paragraph --></div>
-<!-- /wp:group --></div>
+<!-- /wp:group --><!-- wp:html -->
+<div class="wp-block-group sy-bar__run" aria-hidden="true"><p class="sy-names" aria-hidden="true"><span><?php echo esc_html( saiyo_partners_t( 'logo0' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo1' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo2' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo3' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo4' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo5' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo6' ) ); ?></span> <span><?php echo esc_html( saiyo_partners_t( 'logo7' ) ); ?></span></p></div>
+<!-- /wp:html --></div>
 <!-- /wp:group --><!-- wp:paragraph {"className":"sy-bar__go"} -->
 <p class="sy-bar__go"><a class="sy-disc" href="/cases/" aria-label="<?php echo saiyo_partners_a( 'a_cases' ); ?>">→</a></p>
 <!-- /wp:paragraph --></div>

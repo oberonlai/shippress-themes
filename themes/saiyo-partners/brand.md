@@ -50,4 +50,4 @@ The daily routine does not change with the client. Morning is interviews on the 
 Founded 2016; 38 engineering employers briefed; 7 weeks from brief to launch; 4 cases, 36 interviews, 7 breakfasts across the published cases; breakfast up to 12 guests; rebuild up to 8 pages; half the fee at the brief and half at publish.
 
 ## Pages
-Home, Cases, Services, Hiring breakfasts, Process, Fees, About, Journal, Newsletter, Contact, Privacy, Terms.
+Home, Cases (with the Halden Robotics case page), Services (with Engineer interviews and Careers pages), Hiring breakfasts, Process, Fees, About, Journal (with one article, "Read the line back before you publish it"), Newsletter (Field notes, a standalone subscribe page), Contact (Brief a project, with the call times and what to prepare), Privacy, Terms. Every inner page head ends in the same charcoal Next bar, and every service, case and process page ends in the single Brief a project block.

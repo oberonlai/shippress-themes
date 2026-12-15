@@ -22,7 +22,7 @@
 <div class="wp-block-group sy-post sp-reveal sp-reveal--up"><!-- wp:image {"sizeSlug":"full","linkDestination":"none","className":"sy-post__img"} -->
 <figure class="wp-block-image size-full sy-post__img"><img src="<?php echo saiyo_partners_img( 'post-photo-shoot.webp' ); ?>" alt="<?php echo saiyo_partners_a( 'alt_p14' ); ?>"/></figure>
 <!-- /wp:image --><!-- wp:heading {"level":3,"className":"sy-h4"} -->
-<h3 class="wp-block-heading sy-h4"><a href="/framing-an-engineer-at-the-lab-bench/"><?php echo esc_html( saiyo_partners_t( 'post1_t' ) ); ?></a></h3>
+<h3 class="wp-block-heading sy-h4"><a href="/read-the-line-back-before-you-publish-it/"><?php echo esc_html( saiyo_partners_t( 'post1_t' ) ); ?></a></h3>
 <!-- /wp:heading --><!-- wp:paragraph {"className":"sy-post__meta"} -->
 <p class="sy-post__meta"><?php echo esc_html( saiyo_partners_t( 'post1_m' ) ); ?></p>
 <!-- /wp:paragraph --><!-- wp:paragraph {"className":"sy-post__x"} -->

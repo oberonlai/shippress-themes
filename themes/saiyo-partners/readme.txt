@@ -41,6 +41,10 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/post-photo-shoot.webp: Photographer framing an engineer at a lab bench. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/post-hands-board.webp: Hands wiring a breadboard. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/post-site-tour.webp: Candidates in hard hats on a site tour. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/founder-portrait.webp: Founder of the agency, half body by a bright window. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/studio-space.webp: The agency studio with plants and a long white table. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/case-halden-floor.webp: Engineers and a candidate on a factory floor tour. Photograph generated for this theme, released under GPL v2 or later.
+* assets/images/portrait-photographer.webp: Photographer with a camera strap in a bright studio. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/p1.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/p2.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/demo/p3.webp: Sample post image (copy of a theme photograph). Photograph generated for this theme, released under GPL v2 or later.
