@@ -47,6 +47,10 @@ All photographs are generated for this theme and released under GPL v2 or later.
 * assets/images/note-sample-board.webp: Material sample board showing laminate, steel, and terrazzo swatches with no labels. Photograph generated for this theme, released under GPL v2 or later.
 * assets/images/note-walkers.webp: Two people seen from behind walking a shop aisle with a clipboard in early light. Photograph generated for this theme, released under GPL v2 or later.
 
+== Copyright ==
+
+Kukan Studio, Copyright 2026 ShipPress. Licensed under GPL v2 or later. Bundled fonts are licensed under the SIL Open Font License 1.1 (see the Fonts section and assets/fonts). Photographs are generated for this theme.
+
 == Changelog ==
 
 = 1.0.0 =
