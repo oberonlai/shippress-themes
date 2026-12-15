@@ -26,6 +26,11 @@ Newsletter and contact forms use an optional form slot: Contact Form 7 or WPForm
 
 All photographs are generated for this theme and released under GPL v2 or later.
 
+* assets/images/about-founder.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/contact-studio.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/playbook-hands.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/teams-room.webp: photograph generated for this theme, released under GPL v2 or later.
+* assets/images/waitlist-book.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/band-deal-room.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/clinic-review.webp: photograph generated for this theme, released under GPL v2 or later.
 * assets/images/enrol-signing.webp: photograph generated for this theme, released under GPL v2 or later.
