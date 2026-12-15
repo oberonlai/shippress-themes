@@ -95,13 +95,11 @@
 <p class="mp-tick__n"><?php echo esc_html( mihari_photograph_t( 't6' ) ); ?></p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --></div>
-<!-- /wp:group --><!-- wp:group {"className":"mp-in mp-line__foot","layout":{"type":"default"}} -->
-<div class="wp-block-group mp-in mp-line__foot"><!-- wp:details {"className":"mp-index"} -->
+<!-- /wp:group --><!-- wp:details {"className":"mp-index"} -->
 <details class="wp-block-details mp-index"><summary><?php echo esc_html( mihari_photograph_t( 'idx' ) ); ?></summary><!-- wp:paragraph {"className":"mp-index__list"} -->
 <p class="mp-index__list"><a href="#c-2014"><?php echo esc_html( mihari_photograph_t( 't1y' ) ); ?> <?php echo esc_html( mihari_photograph_t( 't1' ) ); ?></a> · <a href="#c-2016"><?php echo esc_html( mihari_photograph_t( 't2y' ) ); ?> <?php echo esc_html( mihari_photograph_t( 't2' ) ); ?></a> · <a href="#c-2018"><?php echo esc_html( mihari_photograph_t( 't3y' ) ); ?> <?php echo esc_html( mihari_photograph_t( 't3' ) ); ?></a> · <a href="#c-2021"><?php echo esc_html( mihari_photograph_t( 't4y' ) ); ?> <?php echo esc_html( mihari_photograph_t( 't4' ) ); ?></a> · <a href="#c-2023"><?php echo esc_html( mihari_photograph_t( 't5y' ) ); ?> <?php echo esc_html( mihari_photograph_t( 't5' ) ); ?></a> · <a href="#c-2026"><?php echo esc_html( mihari_photograph_t( 't6y' ) ); ?> <?php echo esc_html( mihari_photograph_t( 't6' ) ); ?></a></p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details --></div>
+<!-- /wp:group --></div>
 <!-- /wp:group --></section>
 <!-- /wp:group -->

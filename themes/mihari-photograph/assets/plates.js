@@ -6,11 +6,13 @@
 	var plates = root.querySelectorAll('.mp-slide');
 	if (plates.length < 2) { return; }
 	var caps = root.querySelectorAll('.mp-cap');
+	plates.forEach(function (p) { var im = p.querySelector('img'); if (im) { im.loading = 'eager'; } });
 		var html = document.documentElement;
 	var n = plates.length, cur = 0, timer = null;
 	var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 	var off = function () { return reduce || html.classList.contains('sp-no-motion'); };
 	function show(i) {
+		root.classList.add('mp-anim');
 		cur = (i + n) % n;
 		for (var k = 0; k < n; k++) {
 			plates[k].classList.toggle('is-active', k === cur);
